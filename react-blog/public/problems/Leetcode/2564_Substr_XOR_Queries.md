@@ -14,11 +14,11 @@ If multiple options, give smallest range idx.
 
 Preprocess the queries:
 	val xor first xor first = second xor first = val
-Thus either 1: process val into binary str, match with s for 1st match, time O(q*n^2)
+Thus either 1: process val into binary str, match with s for 1st match, time O(q\*n^2)
 			2: preprocess s for all possible substr and their equivalent vals, time O(q + n^2)
 
 Considering constraint: first and second < 10^9 => len(binStr(val)) <= 30
-2nd method takes actually O(q + n*30) time
+2nd method takes actually O(q + n\*30) time
 
 ```python
 from typing import List

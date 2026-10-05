@@ -11,7 +11,7 @@ created: 2024-07-08
 Given edges of unique-node-number tree, and labels for each node number, find the # of same label nodes as root in each subtree
 
 Use post order traversal to count label appearances
-# of the same label as subtree root = label count after post order on root - label count before
+\# of the same label as subtree root = label count after post order on root - label count before
 
 ```python
 from typing import List

@@ -22,7 +22,7 @@ The left limit is the idx of last decided letter => use sorted letter idx list t
 Among the [left, right] limit, while excluding decided letters, => record decided letters in a set
 find the smallest letter, and decide it => greedily decide the left most idx of this letter, its next becomes new left limit
 
-Time O(log26 * (n + logn)) ~ O(n), Space O(n)
+Time O(log26 \* (n + logn)) \~ O(n), Space O(n)
 
 ```python
 import collections, bisect, heapq

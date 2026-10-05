@@ -8,7 +8,7 @@ created: 2025-10-06
 ---
 [Leetcode 778. Swim in Rising Water](https://leetcode.com/problems/swim-in-rising-water)
 
-In a grid of n*n of non-negative heights, at time t the water level is at t units
+In a grid of n\*n of non-negative heights, at time t the water level is at t units
 Any cell height <= t is in water and accessible
 A person can swim from top-left to bottom-right cell in no time, but only swim in accessible adjacent cells
 Find the min time that the person can reach bottom-right cell
@@ -26,7 +26,6 @@ since the cells' heights are limited
 Thus sort all elevations and binary search for min max cell, O(mnlog(mn))
 Inner O(mn) BFS validate if a path of this elevation exist from top-left to bottom-right
 Time O(mnlog(mn)), Space O(mn)
-
 
 Method 2, heap all cells and crawl on current smallest
 It seems greedily following the smallest neighbor of current cell and "crawl" to the end is viable
@@ -85,7 +84,6 @@ class Solution:
             else:
                 l = mid
         return values[r]
-
 
 
 	# method 2, heap accessible cell's neighbors

@@ -30,8 +30,8 @@ Since final uni-value will be one of the grid number, we iterate on each quotien
     [0,1,1,3,4,6,6,7] => [-,-,-,0,+,+,+,+]
 We don't care how many op needed, we care the position in distance arr that makes op min:
 	i.e. when switching to the next target distance:
-    	smaller dist each should increase m*x, adding m op (the difference between prev target distance to cur target distance)
-        larger dist each can relieve m*x, reduce m op
+    	smaller dist each should increase m\*x, adding m op (the difference between prev target distance to cur target distance)
+        larger dist each can relieve m\*x, reduce m op
     => 	favor larger distance if # of larger dist is dominant (> sum of 0 and negative distance)
 		favor smaller distance if # of smaller dist is dominant (because now smaller dist relieve from increasing too much)
 	Thus the counts of dist on both side of target dist matter

@@ -8,7 +8,7 @@ created: 2024-12-12
 ---
 [Leetcode 3372. Maximize the Number of Target Nodes After Connecting Trees I](https://leetcode.com/problems/maximize-the-number-of-target-nodes-after-connecting-trees-i)
 
-Given 2 trees represented by edge connections, nodes label 0 ~ n(m)
+Given 2 trees represented by edge connections, nodes label 0 \~ n(m)
 If to connect 2 trees, find the max # of target nodes within a result tree:
 	within k edge range of every node in tree1.
 For each query, reconnect these 2 trees as needed.

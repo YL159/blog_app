@@ -18,19 +18,16 @@ Since the 2 array are sorted, the result arr[0,median] must be the combination o
         Combination of nums1[0,m1] and nums2[0,m2] should produce no "holes" in final array
         i.e. nums2[m2] separates nums1 at m1 AND nums1[m1] separates nums2 at m2
 
-
 Method 2, great idea from discussion
 recursively cut smaller target//2 prefix numbers(compare tail numbers) from 1 of 2 lists.
 Initially Target = total//2, and it will reduce by half each iteration.
 This method guarantees both target removal AND tight prefix removal. Time O(log(m+n))
 
-
-Method 3, binary search nums1, in loop body bisect on nums2 with nums1[mid], O(log(m)*log(n))
+Method 3, binary search nums1, in loop body bisect on nums2 with nums1[mid], O(log(m)\*log(n))
 This method guarantees 2nd condition of no "holes", binary search by prefix number count.
 
-
 Method 4, similar to method 3, but we don't have to bisect nums2 repeatedly in loop body
-Total # of prefix removal (nums1[0,m1], nums2[0,m2]) is fixed, ~ total//2
+Total # of prefix removal (nums1[0,m1], nums2[0,m2]) is fixed, \~ total//2
 	=> find such m1, m2 pairs and maintain m1 + m2 + 2(idx start at 0) = total//2
 	=> m2 is determined once m1 is determined, thus degree of freedom is only m1
 Then check if m1, m2 are valid, as binary search criteria

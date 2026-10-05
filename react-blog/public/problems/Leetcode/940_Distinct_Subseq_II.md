@@ -23,20 +23,19 @@ i = 0, a, adding 1
     => dp[0] = 1 = pref[1]
 i = 1, new char b => { b, ab }, freely append to all existing subseq (pref[1])
     => dp[1] = 2 = pref[1] + 1 = pref[2] - pref[1]
-    => pref[2] = 2*pref[1] + 1
+    => pref[2] = 2\*pref[1] + 1
 i = 2, new char c => { c, ac, bc, abc }, also freely append to those in pref[2].
     => dp[2] = 4 = (1+2)+1 = (dp[0] + dp[1]) + 1 = (pref[2]) + 1
-    => pref[3] = pref[2] + dp[2] = 2*pref[2] + 1
+    => pref[3] = pref[2] + dp[2] = 2\*pref[2] + 1
 i = 3, seen char c => { cc, acc, bcc, abcc }, only append to last c's generated subseq, add 4 again
     => dp[3] = dp[2] = 4 = pref[3] - pref[2]
-    => pref[4] = pref[3] + dp[2] = 2*pref[3] - pref[2], pref[2] is # of subseq before last c
+    => pref[4] = pref[3] + dp[2] = 2\*pref[3] - pref[2], pref[2] is # of subseq before last c
 
 e.g. caba:
 i = 3, seen 'a' should only append unique subseq generated starting from prev 'a'
     => since last 'a', unique subseq end at last 'a': { a, ca }
         ending at last 'b': { cb, ab, cab, b }
     => 'a' can append these subseq, but not {c}, because it already created 'ca' with prev 'a'
-
 
 We can see the dp incremental rules:
 1. new unseen char can "inherit" # of unique subseq so far

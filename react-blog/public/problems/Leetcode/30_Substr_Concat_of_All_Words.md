@@ -14,7 +14,7 @@ Find list of start idx in s:
 Concat Str: each word exactly once, and no other irrelevant chars.
 
 let n = len(words), m = len(words[0])
-1. Use sliding window method: A concat str is fixed length of n*m. 
+1. Use sliding window method: A concat str is fixed length of n\*m. 
 2. Optimize sliding window by offset in range(m): A window shift by m
 	<=> each middle token/word of length m remains the same word, except for start/end word
 Thus we can use word frequency + hashmap to check valid window on the run
@@ -32,7 +32,7 @@ At offset 1, s => "w ordg oodg oodg oodb estw ord", omit offset prefix 'w'
         no subarr between two -1 are of length 4
 etc. for offset 2, 3
 
-Time O(m*n), space O(m*n)
+Time O(m\*n), space O(m\*n)
 
 ```python
 from typing import List

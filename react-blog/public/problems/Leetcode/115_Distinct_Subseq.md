@@ -16,10 +16,10 @@ At 1st 'g': needed by prev 'ba', thus # of 'bag' should increase # of cur 'ba' (
 At 2nd 'g': needed by 'ba' again, # of 'bag' should increase # of cur 'ba' (cur 3)
 	=> if cur char is needed by some unfinished prefix t[,x], promote it's count to t[,x+1]
 
-Thus we can use 2D DP array of (s*t), each row is for s[i], derive from only prev row
+Thus we can use 2D DP array of (s\*t), each row is for s[i], derive from only prev row
 Or we use only 1 array of length t, just propagate from right to left to avoid updating shorter prefix before using it
 	=> Use incremental count DP array of length t on each char of s
-Time O(s*t), Space O(t)
+Time O(s\*t), Space O(t)
 
 ```python
 class Solution:

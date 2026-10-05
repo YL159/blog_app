@@ -11,7 +11,7 @@ created: 2024-04-12
 Partition an array into contiguous subarrays with max length k, replace each subarray with its max value, get the max sum of array
 
 Use DP[i] to remember the max result of arr[:i]. Each new result comes from the max of k calculations:
-DP[i-j] + max(arr[i-j+1:i+1])*j, for j in [1...k]
+DP[i-j] + max(arr[i-j+1:i+1])\*j, for j in [1...k]
 
 ```python
 from typing import List

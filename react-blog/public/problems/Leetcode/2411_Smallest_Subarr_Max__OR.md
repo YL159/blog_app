@@ -24,15 +24,14 @@ When starting at arr[i+1]:
     if OR value not the same => arr[i] and right edge # both have different unique set bit
 		=> right edge shouldn't move left because of unique set bit
         => possibly move right to reach target OR value
-Thus the right pointer only goes right, time O(n*log(max))
+Thus the right pointer only goes right, time O(n\*log(max))
 Steps:
-1. from right to left, find target max OR for each arr[i:], O(n*log(max))
+1. from right to left, find target max OR for each arr[i:], O(n\*log(max))
 2. maintain set bit count for this max OR for each start i, initially count all #
 3. remove bit count from right until the total set bits changes
 4. remove arr[i] set bit count, increment i
 5. check if current set bit same as target, otherwise enlarge window untill target bits are met
 Time O(nlog(max)), Space O(n+log(max))
-
 
 Method 2, backward populating, 1 pass. suggested by hints
 Each set bit of a max OR value comes from some earliest # to the right

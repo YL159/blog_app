@@ -5,7 +5,6 @@ Given a string of letters, for each operation:
 	'z' replaced by 'ab'
 Return the length of string after t operations, mod (10^9+7)
 
-
 Each 26 cycle, a letter repeats itself, and add 1 freq to next letter
 but for 'z', it repeats itself, and add 1 freq to both 'a' & 'b'
 Time O(26*n + 26*rem) = O(t + 25*rem) = O(t)

@@ -8,7 +8,7 @@ created: 2024-12-11
 ---
 [Leetcode 2467. Most Profitable Path in a Tree](https://leetcode.com/problems/most-profitable-path-in-a-tree)
 
-A tree has 0~n-1 labeled nodes. Each node of a tree has a value amount[i].
+A tree has 0\~n-1 labeled nodes. Each node of a tree has a value amount[i].
 Alice starts at root 0 traveling to some leaf, and Bob starts at some node traveling to root 0.
 They start at the same time, travel 1 edge at a time towards their own target node.
 	If they meet, Alice got half of the amount.

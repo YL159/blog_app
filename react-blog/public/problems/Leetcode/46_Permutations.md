@@ -13,7 +13,7 @@ Given a list of unique ints, get all permutations of them.
 Method 1, incremental and insert
 For each new #, it can insert into all positions of each previous permutations
     => creating new permutations
-Time O(n!), sum(n*n!), Space O(n!)
+Time O(n!), sum(n\*n!), Space O(n!)
 
 Method 2, exchange and permute suffix
 Inspired by discussion

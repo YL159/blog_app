@@ -23,7 +23,7 @@ Use incremental idea, for each rem in arr, what is the longest previous sequence
     => +1 to the length of latest appeared "other remainder" at target value v
 Finding the latest appearance guarantees the longest previous subseq, because it is non-decreasing.
 
-Use 2D-DP of len(nums) * k size, populate each row by finding its matching other remainder and add 1 to its length
+Use 2D-DP of len(nums) \* k size, populate each row by finding its matching other remainder and add 1 to its length
 Result is the max number in the matrix.
 
 Time O(nk), Space O(nk)

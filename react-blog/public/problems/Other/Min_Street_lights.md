@@ -7,10 +7,10 @@ Hackerrank
 
 Given an arr of street light loc[] of length n. The street cover [1, n] range.
 Each light covers [(max(i-loc[i]), 1), min(i+loc[i], n)] range. All lights are off initially
-Find min \# of lights to turn on, in order to cover the whole street.
+Find min # of lights to turn on, in order to cover the whole street.
 
 First transform the array into intervals of lights as [start, end].
-And greedily record max end for the same starts, help with reduce \# of lights
+And greedily record max end for the same starts, help with reduce # of lights
 
 Starts with smallest interval start, find the next interval that links with this interval and reach farthest to the right
 If there is any break, return -1 meaning no solution.

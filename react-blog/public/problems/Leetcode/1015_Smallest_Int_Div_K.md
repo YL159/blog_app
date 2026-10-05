@@ -15,12 +15,12 @@ Method 1
 Try from 1, 11, 111, ... but this method actually test each 1...1 and divides k, storing bigger numbers in memory
 
 Method 2
-Let 1[n] be 1...1 int having n*1s
+Let 1[n] be 1...1 int having n\*1s
 Let k = 7, currently testing 111, fail. But we record its remainder 111 % 7 = 6
 Next 1[4] = 1[3] + 10^3, 1[4] % 7 = (1[3] % 7 + 10^3 % 7) % 7
 									known	   unknown
 And in future, it needs 10^t % 7. Thus we can generate 10^t % 7 by 10^(t-1) % 7:
-	10^t % 7 = ((10^(t-1) % 7) * 10) % 7
+	10^t % 7 = ((10^(t-1) % 7) \* 10) % 7
 				  known
 Thus we keep:
 1. 1[n] % k remainders and record seen remainders
@@ -28,7 +28,7 @@ Thus we keep:
 for the isomorphic structure in incremental iterations.
 
 Once we see 1[n+t] % k remainder is the same as 1[n] % k, that means:
-	1[t]*10^(n) % k = 0 => 1[t]*10^(m*n) % k = 0 for m >= 1
+	1[t]\*10^(n) % k = 0 => 1[t]\*10^(m\*n) % k = 0 for m >= 1
 i.e. concat mult of 1[t] to current 1[n] won't get any new remainders => loop detected
 If the repeated remainder is not 0, then no such 1[n] divides k
 

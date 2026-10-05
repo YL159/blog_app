@@ -28,8 +28,8 @@ Keeping 1 unit jump can always reach any stone
 Consider stone 1, keeping max jumps (always choose k+1) -> 3 -> 6 -> 10 -> 15 ...
 	=> 10, 11, 12, 13, 14 all have [1,2,3,4] prev jump units, 15 has [1,2,3,4,5]
 Thus the growth of the prev jump unit set for each stone is of O(n^0.5)
-	=> Time O(n*n^0.5) = O(n^1.5)
-    => Space O(sigma[(k*(k+1)/2)]) and k*(k+1)/2 ~ n => O(n^2)
+	=> Time O(n\*n^0.5) = O(n^1.5)
+    => Space O(sigma[(k\*(k+1)/2)]) and k\*(k+1)/2 \~ n => O(n^2)
 Time O(n^1.5), Space O(n^2)
 
 ```python

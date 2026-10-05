@@ -42,8 +42,8 @@ This is also worst case O(n^2), but with prefix sum, overall performance is some
 Method 3: Similar to method 2, using monotonic increasing stack.
 But we can indeed pop those on stack top that is > row[j], meanwhile also maintain the correct prefix sum the same as method 2.
 i.e. we should discard some matrices in prefix sum that are strictly taller than current height:
-	reduce prefix sum by (row[popped idx] - row[cur idx]) * (popped idx - stack top idx)
-                height diff between taller mat and cur mat * how many such mat
+	reduce prefix sum by (row[popped idx] - row[cur idx]) \* (popped idx - stack top idx)
+                height diff between taller mat and cur mat \* how many such mat
     => this many matrices can't extend 1 col to continue existing at current idx.
 Add prefix to result as well.
 This has the same effect as method 2, but time complexity is strict O(n) for the inner loop.

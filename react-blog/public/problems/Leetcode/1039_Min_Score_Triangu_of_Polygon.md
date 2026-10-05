@@ -31,7 +31,7 @@ Use edge(5--0) as base edge, for 3rd vertex k of (1,2,3,4), the polygon is separ
 Base edge(5--0) makes sure the smaller polygon (k,k+1,...5) has k <= 5 clock-wise increasing property
 	otherwise smaller polygon is (k,k+1,...5,0), a bit harder to represent in code.
 
-Use n*n memo table for min results. Only table's upper right half will be used.
+Use n\*n memo table for min results. Only table's upper right half will be used.
 Time O(n^3), each cell of the dp table takes O(n) time to iterate all options of 3rd vertex.
 Space O(n^2), filling half of the dp table.
 

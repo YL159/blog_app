@@ -25,7 +25,6 @@ Steps:
 5. check if current set bit same as target, otherwise enlarge window untill target bits are met
 Time O(nlog(max)), Space O(n+log(max))
 
-
 Method 2, backward populating, 1 pass. suggested by hints
 Each set bit of a max OR value comes from some earliest # to the right
 e.g. suppose subarr from idx i has max OR 1011, find 1st appearance of each set bit to the right of i

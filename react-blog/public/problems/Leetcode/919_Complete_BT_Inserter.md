@@ -15,7 +15,6 @@ and insert new nodes to the complete BT
 Time O(n) initialize, O(1) insertion. Space O(n)
 Maintain deque of the last full row & last row, queue left is the current parent.
 
-
 2. Here is candidate path based method:
 Time O(log(n)^2) initialize, O(log(n)) insertion. Space O(log(n))
 

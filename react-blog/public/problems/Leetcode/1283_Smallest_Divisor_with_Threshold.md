@@ -12,11 +12,11 @@ Given an array of numbers, find the smallest divisor, so that the sum(ceil(numbe
 
 Use double binary search.
 Outer loop binary search the divisor in [1, max(nums)] range.
-Result of a divisor can be obtained by counting the numbers within (divisor*mult, divisor*(mult+1)] range.
-Thus sort the nums beforehand, and bisect on current divisor*mult, count and add the same quotient quickly.
+Result of a divisor can be obtained by counting the numbers within (divisor\*mult, divisor\*(mult+1)] range.
+Thus sort the nums beforehand, and bisect on current divisor\*mult, count and add the same quotient quickly.
 Thus avoid inner O(n) time
 
-Time complexity: max(O(nlogn), O(logx*logn)), x is largest number in nums
+Time complexity: max(O(nlogn), O(logx\*logn)), x is largest number in nums
 Space complexity: O(1)
 
 ```python

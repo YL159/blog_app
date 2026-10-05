@@ -14,7 +14,7 @@ Method 1: Dictionary DP
 Maintain a dict of {possible volume: min count of glasses}
 Update the dict with each new glass capacity till N
 Get target K from dict, if not exist, return -1
-Time O(N^3) or O(NK) since viable K ~ O(N^2), Space O(N^2)
+Time O(N^3) or O(NK) since viable K \~ O(N^2), Space O(N^2)
 
 Method 2: Greedy choice
 Since glasses are "continuous", we can always find a glass with capacity <= K

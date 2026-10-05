@@ -31,7 +31,7 @@ for o: 1 left in 'po' and 1 left at stack top:
     then consume and print o in string s, because there are only greater letters entering stack
 		because all of smaller letters were consumed in previous iterations
 then deal with pvz.
-Time O(n+26*log26) = O(n), Space O(n)
+Time O(n+26\*log26) = O(n), Space O(n)
 
 ```python
 import collections

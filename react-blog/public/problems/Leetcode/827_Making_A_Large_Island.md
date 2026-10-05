@@ -8,7 +8,7 @@ created: 2025-02-01
 ---
 [Leetcode 827. Making A Large Island](https://leetcode.com/problems/making-a-large-island)
 
-Given a n*n grid of 0-1. 0 is water cell, and 1 is land cell.
+Given a n\*n grid of 0-1. 0 is water cell, and 1 is land cell.
 Change at most one water into land, find the area of largest island there can be.
 
 BFS on each island, assign labels to each island

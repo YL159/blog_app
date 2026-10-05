@@ -10,7 +10,6 @@ created: 2024-07-07
 
 return root of duplicate subtrees, 1 for each type of duplicate. Duplicate subtrees has the same sturcture & node values
 
-
 Post order traverse the tree, construct a string representation (1st hash) of each subtree using post order concatenation.
 Store these codes in dictionary for duplicate check (2nd hash)
 Include empty children of any valid nodes to break the undeterministic property of post order traversal alone.

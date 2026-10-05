@@ -20,7 +20,7 @@ Consider each meeting's take <-> not_take choices
 Naturally we should sort the meetings by start day, for efficiently finding the next non-overlapping meeting.
 And memo table is based on (meeting i, choosing x) tuple, or 2d-DP array.
 
-Time O(nlog(n) + n*k), Space O(n*k)
+Time O(nlog(n) + n\*k), Space O(n\*k)
 
 ```python
 import bisect

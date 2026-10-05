@@ -12,7 +12,7 @@ Given a series of weights and D days to ship them out, find the min capacity of 
 Weights should be loaded by their given order in any day.
 
 Similar CodeSignal question:
-Given a series of 1*width blocks, put them by given order into k*width1 box layer by layer.
+Given a series of 1\*width blocks, put them by given order into k\*width1 box layer by layer.
 Find min width1 of the box.
 
 This is to partition the weights arr into D non-empty subarr

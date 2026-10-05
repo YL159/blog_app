@@ -13,14 +13,14 @@ For each query, stating left-top and bottom-right coordinates of a submat:
 	increment all cells inside by 1
 Return the final matrix
 
-If we just process the queries as is, time complexity is O(q*n^2)
+If we just process the queries as is, time complexity is O(q\*n^2)
 
 Method 1, line sweep on each row
 Consider the queries gives increment of derivative of each row:
 	=> collect those increments/decrements at proper positions
 Then integrate each row by prefix sum.
 Use padding to conform the loop content.
-Time O(q*n + n^2)
+Time O(q\*n + n^2)
 
 Method 2, matrix sweep on each submatrix
 Upgrade from line sweep to matrix sweep, speed up for query processing

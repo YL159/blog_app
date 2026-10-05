@@ -12,7 +12,7 @@ Given string s1, s2, check if they can interleaving into string s3.
 Interleaving keeps letter order from each string.
 
 Method 1, s1-s2 matrix DP
-Use a matrix of n*m to transfer interleaving state: s1[:i] and s2[:j] into s3[:i+j]
+Use a matrix of n\*m to transfer interleaving state: s1[:i] and s2[:j] into s3[:i+j]
     to new state: s1[i] match s3[i+j] and dp[i-1][j] permits, or s2[j] match s3[i+j] and dp[i][j-1] permits
 
 Method 2, BFS and pruning

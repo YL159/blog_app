@@ -17,9 +17,9 @@ diff:	 2,2,2,2,1,-2,-2
 
 Though total 3 passes, time complexity is still O(n) and loop logic is simpler.
 
-# of zeros indicates # of arithmetic triplets.
+\# of zeros indicates # of arithmetic triplets.
 And the # of arithmetic subarrays in a grand arithmetic array is:
-triplets * (triplets + 1) / 2
+triplets \* (triplets + 1) / 2
 or
 1 + 2 + ... + triplets
 

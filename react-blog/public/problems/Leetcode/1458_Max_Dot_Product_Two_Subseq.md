@@ -15,14 +15,14 @@ Since the selected subseqs can start at any position in both array, the time com
 Thus consider using 2D table to track some best result of all possible suffix combinations of two arrays
 
 Method 1, 2D table best result DP[i][j] is: subseq starting at nums1[i] and nums2[j]
-The problem is, DP[i][j] = nums1[i]*nums2[j] + max(DP[i+x][j+y])) since we don't know the next dot product pair
-Time complexity O(n^2*m^2), with row max tracking still O(nm*min(m, n))
+The problem is, DP[i][j] = nums1[i]\*nums2[j] + max(DP[i+x][j+y])) since we don't know the next dot product pair
+Time complexity O(n^2\*m^2), with row max tracking still O(nm\*min(m, n))
 
 Method 2, 2D table best result DP[i][j] is: subseq selection range of nums1[i:] and nums2[j:]
 This provides soft constraint on DP compared to method 1, without forcing subseq starts with i-j
 The selection range expand from right to left for both array. At i-j position:
-    either i-j won't pair, thus inherit best result from nums1[i+1:] ~ nums2[j:] and nums1[i:] ~ nums2[j+1]
-    or i-j pair, and combine with best result from nums1[i+1:] ~ nums2[j+1:]
+    either i-j won't pair, thus inherit best result from nums1[i+1:] \~ nums2[j:] and nums1[i:] \~ nums2[j+1]
+    or i-j pair, and combine with best result from nums1[i+1:] \~ nums2[j+1:]
         since i-j are paired, remaining subseq can be empty, thus minimum 0
 Similar to LCS (longest common subsequence) state trasition logic, with different processing
 

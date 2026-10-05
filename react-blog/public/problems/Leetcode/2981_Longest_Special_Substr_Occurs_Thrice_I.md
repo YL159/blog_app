@@ -23,7 +23,7 @@ Process each char and find the global longest special substr length:
 Time O(n), space O(sqrt(n))
 Preprocessing string s takes O(n).
 For each letter, 26x, sort the substr frequency list is at worst O(sqrt(n)log(sqrt(n))),
-	O(26*sqrt(n)log(sqrt(n))) = O(sqrt(n)log(n)) = O(n)
+	O(26\*sqrt(n)log(sqrt(n))) = O(sqrt(n)log(n)) = O(n)
 
 ```python
 import collections

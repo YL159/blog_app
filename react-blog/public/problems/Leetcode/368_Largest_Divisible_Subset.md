@@ -16,7 +16,7 @@ if nums[i] % nums[i-k] == 0, dp[i] = max(dp[i], dp[i-k]+1) for all 0 <= k < i
 
 2. Record current opt result lists
 each new number append to or continue with the longest divisible prefix of current lists
-slower, still ~ O(n^2)
+slower, still \~ O(n^2)
 
 ```python
 from typing import List

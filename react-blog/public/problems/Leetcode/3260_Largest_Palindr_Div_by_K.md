@@ -13,7 +13,7 @@ Find the largest palindromic integer of length n that is divisible by k
 Checking each n/2 digit choice takes 10^n time
 
 Method 1, dp on available remainder with max choice of digits
-O(100*n) => O(n) iterations
+O(100\*n) => O(n) iterations
 head tail is the power factor of 10^head 10^tail at corresponding palindrome positions
 works for any k
 but tuple copying takes time, overall Time O(n^2) TLE

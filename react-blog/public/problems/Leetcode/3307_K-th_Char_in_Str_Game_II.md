@@ -14,7 +14,7 @@ Starting with 'a', for each operations[i]:
 Find kth char in final str after all operations.
 
 len(operations) < 100, k <= 10^14, final str length >= k
-100 op gives 2^100 ~ 10^30 length word, but k <= 10^14
+100 op gives 2^100 \~ 10^30 length word, but k <= 10^14
 thus k <= 10^14 < 2^50 << 2^100, we can only consider operation 49th or less
 
 Similar to #3304. Find the K-th Character in String Game I, but may copy current str directly.

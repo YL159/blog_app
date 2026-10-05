@@ -21,7 +21,7 @@ BFS expand from (0, 0) with cost grid[0][0]
 exhaust all cells of the same cost
 each BFS iteration increase cost by 1
 
-Time O(m*n), Space O(m*n)
+Time O(m\*n), Space O(m\*n)
 
 ```python
 from typing import List

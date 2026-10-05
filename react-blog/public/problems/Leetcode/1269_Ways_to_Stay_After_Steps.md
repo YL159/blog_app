@@ -18,7 +18,7 @@ At k+1 steps, slot i's new number of ways only come from k step's:
 	i-1 slot ways, i slot ways, i+1 slot ways
 	over boundary slots has default 0 ways
 Thus build from 0 steps to target steps in DP.
-Time O(steps*min(steps, arrLen)), Space O(min(steps, arrLen))
+Time O(steps\*min(steps, arrLen)), Space O(min(steps, arrLen))
 
 ```python
 class Solution:

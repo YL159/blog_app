@@ -14,7 +14,7 @@ Given a list of positive ints, find max sum of 2 int of different idx,
 Precompute digit sum of each #, greedily keep the largest # of some digit sum as dictionary
 If a future # gets a digits sum seen before, update global result for their sum
 
-Time O(n), but actually O(n*len(digit)), space O(n)
+Time O(n), but actually O(n\*len(digit)), space O(n)
 
 ```python
 from typing import List

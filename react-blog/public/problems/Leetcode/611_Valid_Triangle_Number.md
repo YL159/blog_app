@@ -10,7 +10,6 @@ created: 2025-09-25
 
 Given a list of non-negative ints, find # of triplets as side lengths that form a valid triangle.
 
-
 Basic idea is to fix 2 sides, and find all 3rd side.
 
 Brutal force traversing the array takes O(n^3) time.

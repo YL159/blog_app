@@ -14,7 +14,6 @@ and col_pref[j][i]-col_pref[j][i-a] = a (got 1s to the top of [m+1][n+1])
 Then DP[m+1][n+1] = a+1, else min of prev length.
 Time Space O(mn)
 
-
 3. one step further on the basis of 2
 DP[i][j] has one-square of len a, and DP[i+1][j+1] col and row has consecutive 1 more than a
     => DP[i+1][j] and DP[i][j+1] must be >= a

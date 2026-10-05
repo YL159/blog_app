@@ -12,7 +12,7 @@ Find the largest rectangle within the histogram formed by non-neg int array
 
 Observation:
 The largest rectangle comes from candidate list of:
-	rectangle = height[i] * max width stretch from i to left & right
+	rectangle = height[i] \* max width stretch from i to left & right
 height[i] reach left and right until 1st smaller bar shows up
     => monotonic increasing stack
 

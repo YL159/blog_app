@@ -21,15 +21,15 @@ Observations:
 3. But value of x? queries are random
     => suppose s without 0 forms the biggest X, x is the value of the middle section
 e.g. [1, 0, 2, 3, 0, 4, 0, 8] => X = 12348, query [1, 4] => x = 23
-    => 23 = (1<23>48 - 1*10^4 - 48) // 10^2
+    => 23 = (1<23>48 - 1\*10^4 - 48) // 10^2
     power 4 is the valid digits count after s[1]
     power 2 is the valid digits count between s[1] and s[4]
         => valid digits count after s[1] - valid digits count after s[4]
 Even better, X's suffix will always be removed, thus consider only prefix
-    => 23 = 1<23> - 1*10^2
+    => 23 = 1<23> - 1\*10^2
     power 2 is the same digit count in between.
 Thus:
-x = pref(X[r]) - pref(X[l])*10^(valid digits count between l and r)
+x = pref(X[r]) - pref(X[l])\*10^(valid digits count between l and r)
 still O(1)
 
 Solution:
@@ -45,9 +45,7 @@ Optimization:
 - [ ] As hint suggests, mapping queries range to a modified digit str without 0.
         => reduce repeated terms in prefix and count array.
 
-
 Time O(max(n, q)), space O(n)
-
 
 ```python
 from typing import List

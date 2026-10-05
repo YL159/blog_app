@@ -8,7 +8,7 @@ created: 2024-08-16
 ---
 [Leetcode 790. Domino and Tromino Tiling](https://leetcode.com/problems/domino-and-tromino-tiling)
 
-Find ways to fully tile a 2*n board with domino and tromino tiles
+Find ways to fully tile a 2\*n board with domino and tromino tiles
 
 DP on full tilings and lack-1 on last column tilings.
 New full tiling derives from previous full tiling and lack-1 tiling.

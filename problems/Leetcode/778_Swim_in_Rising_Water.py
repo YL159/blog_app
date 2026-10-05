@@ -19,7 +19,6 @@ Thus sort all elevations and binary search for min max cell, O(mnlog(mn))
 Inner O(mn) BFS validate if a path of this elevation exist from top-left to bottom-right
 Time O(mnlog(mn)), Space O(mn)
 
-
 Method 2, heap all cells and crawl on current smallest
 It seems greedily following the smallest neighbor of current cell and "crawl" to the end is viable
 	=> easy to make an example that this greedy choice is not globally optimal
@@ -77,7 +76,6 @@ class Solution:
             else:
                 l = mid
         return values[r]
-
 
 
 	# method 2, heap accessible cell's neighbors

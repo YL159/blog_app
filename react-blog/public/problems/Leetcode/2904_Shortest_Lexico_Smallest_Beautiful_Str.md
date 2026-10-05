@@ -18,7 +18,6 @@ Observation:
 3. When same length, lexico smallest binary str <=> smallest decimal value represented
     => maintain the decimal value and length of the window
 
-
 Sliding window for shortest k '1' substr, both ends should be 1
     => we care only '1's, thus extract '1' indices arr
 Record value of window binary and its position in s

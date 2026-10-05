@@ -26,7 +26,7 @@ For cases	0__ => need # of 2 digit int that sums to 7
             2__ => special treatment, can't use all # that has 2 digit and sums 5, like 232, 241, 250 > 223
 Thus we should build a memo table that remembers # of integers that:
 	Has x digits (can have leading 0), AND with digit sum y
-The table will have log_10(n) rows, and 9*log_10(n) columns. Because x digits get max digit sum 9*x
+The table will have log_10(n) rows, and 9\*log_10(n) columns. Because x digits get max digit sum 9\*x
 While populating the table, use previous row's prefix sum to reduce cell calculation complexity to O(1)
 
 For 3 digit n, the memo table is:
@@ -36,7 +36,7 @@ For 3 digit n, the memo table is:
 [1, 3, 6,10,15,21,28,36,45,55,63,69,73,75,75,73,69,63,55,45,36,28,21,15,10, 6, 3, 1]
 The table is fixed for any x digit n.
 
-Then fixing each possible digit sum [1, 9*log_10(n)], use the table to find the count of ints within [1, n] range
+Then fixing each possible digit sum [1, 9\*log_10(n)], use the table to find the count of ints within [1, n] range
 Special treatment at n only when reaching the last digit for some digit sum.
 Check if remaining digit sum is over or under n's last digit.
 

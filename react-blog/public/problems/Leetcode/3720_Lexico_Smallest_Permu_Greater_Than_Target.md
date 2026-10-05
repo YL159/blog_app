@@ -26,8 +26,7 @@ situation 2, remaining chars all < target[i]
     => check if situation 1 appear, deal with it
 if go back to i = 0 and still no larger char option, fail
 
-
-Time O(n*26) is O(n), Space O(n) if consider result array
+Time O(n\*26) is O(n), Space O(n) if consider result array
 
 ```python
 import collections

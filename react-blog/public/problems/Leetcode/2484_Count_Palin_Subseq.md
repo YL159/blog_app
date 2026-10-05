@@ -20,7 +20,7 @@ Consider 112[2]321 working at [2] now. Its left '12' pair got 2x, right '21' got
 This means we should also keep track of number counts, in order to update pair counts
 
 Working from idx 2 to last possible idx, collect results and update left/right number count and pair counts.
-Time O(n) worst case 100*(n-2), space O(1), 200
+Time O(n) worst case 100\*(n-2), space O(1), 200
 
 ```python
 class Solution:

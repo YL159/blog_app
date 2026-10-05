@@ -23,7 +23,7 @@ Thus for each new word, it needs to compare with all previous words and match:
     if multiple longest previous chains, any one will do
 		because any later word that would chain current word will continue grow on this longest chain
 
-Time O(n^2*m) for each list, n = len(tlist), m = len(word)
+Time O(n^2\*m) for each list, n = len(tlist), m = len(word)
 
 ```python
 from typing import List

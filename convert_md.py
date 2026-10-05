@@ -81,11 +81,11 @@ def convert_py_to_md(py_file: Path, md_file: Path) -> None:
         
         info = textwrap.dedent(info)
         # escape line start # in description (if any) to avoid markdown header
-        re.sub(r"^(\s*)#", r"\1\\#", description, flags=re.MULTILINE)
+        description = re.sub(r"^(\s*)#", r"\1\\#", description, flags=re.MULTILINE)
         # escape ~ to avoid markdown strike-thru
-        re.sub(r'~', r'\~', description, flags=re.MULTILINE)
+        description = description.replace('~', r'\~')
         # escape * to avoid markdown italian
-        re.sub(r'[*]', r'\*', description, flags=re.MULTILINE)
+        description = description.replace('*', r'\*')
 
         # keep original code block
         code_md = f'```python\n{code.strip()}\n```'

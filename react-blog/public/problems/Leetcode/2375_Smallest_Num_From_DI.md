@@ -19,8 +19,8 @@ len(pattern) + 1 = len(result)
 If we align pattern with result as:
 	D I D D I D D D
     2 1 5 4 3 9 8 7 6
-	  *     *       *
-idx with * are our 'current' smallest choices AFTER considering precedding group of Ds
+	  \*     \*       \*
+idx with \* are our 'current' smallest choices AFTER considering precedding group of Ds
 Thus we look ahead for the length of each D group, and preprocess these groups
 
 Time O(n), space O(n), n <= 9

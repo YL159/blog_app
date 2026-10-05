@@ -25,16 +25,16 @@ s 0 0 0 0 0
           | diagonal array -> |ways|wait| -> [1,1,0,0]
 Since we allow 1 char diff for substr, see each diff char (indicator 0) as center:
     count how many same char extends to its left/right
-    => count of valid substr = same char left * same char right
-    same char default is 1, allowing 1 * n = n, meaning that side has no same char
+    => count of valid substr = same char left \* same char right
+    same char default is 1, allowing 1 \* n = n, meaning that side has no same char
 Thus above diff array |ways|wait| -> [1,1, 0, 0 ] generates same char count around each diff char:
                                           3, 1, 1
-    then sum(pairwise mult), 3*1 + 1*1 = 4 is the count of target substr pairs:
+    then sum(pairwise mult), 3\*1 + 1\*1 = 4 is the count of target substr pairs:
         3:'way'-'wai', 'ay'-'ai', 'y'-'i';
         1:'s'-'t'
     deduction is time O(len(diagonal))
 
-Since we travers the above matrix's each diagonal array once, time complexity is O(m*n), space O(m*n)
+Since we travers the above matrix's each diagonal array once, time complexity is O(m\*n), space O(m\*n)
 
 ```python
 class Solution:

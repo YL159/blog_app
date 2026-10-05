@@ -13,7 +13,7 @@ Find kth smallest # in this mult table
 
 Similar to #719, binary search for mult X, check if exactly k pairs get mult <= X
 	for each row, count # in [1, n] range where mult row i <= X
-Time O((m+n)log(m*n)), Space O(1)
+Time O((m+n)log(m\*n)), Space O(1)
 
 ```python
 class Solution:

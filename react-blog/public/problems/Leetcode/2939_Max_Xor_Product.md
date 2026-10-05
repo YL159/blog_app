@@ -8,7 +8,7 @@ created: 2025-10-15
 ---
 [Leetcode 2939. Maximum Xor Product](https://leetcode.com/problems/maximum-xor-product)
 
-Given int a, b, n. Find max (a xor x) * (b xor x) for all int x that 0 <= x < 2^n.
+Given int a, b, n. Find max (a xor x) \* (b xor x) for all int x that 0 <= x < 2^n.
 
 Suppose a and b xor with x and x', surely both (a xor x) and (b xor x') can be maximized
 	=> choosing x = a & (2^n-1) xor (2^n-1), same for x' and b.
@@ -25,7 +25,7 @@ We focus on bracket part, where x affects. Here x = (11), x' = (00), disagree on
 The base of such increment is:	ta = a & va = 0(00), tb = b & vb = 1(00)
 	reset a/b bits that disagree when comparing x/x' as 0
     
-Now consider y = (m+t1) * (n+t2), where t1+t2 is fixed, and want to maximize y
+Now consider y = (m+t1) \* (n+t2), where t1+t2 is fixed, and want to maximize y
 	=> easy to see max y is reached only when (m+t1) and (n+t2) are as close as possible
     => distribute t1 and t2 to make them closer
 Here we should distribute disagreed bits from significant to insignificant

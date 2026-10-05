@@ -37,9 +37,7 @@ Optimization:
 - [ ] As hint suggests, mapping queries range to a modified digit str without 0.
         => reduce repeated terms in prefix and count array.
 
-
 Time O(max(n, q)), space O(n)
-
 '''
 
 from typing import List

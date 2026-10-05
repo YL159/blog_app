@@ -16,7 +16,7 @@ Find if possible to jump to str[-1]
 Similar to staircase jump problem, dp on each step's reachable true/false
 
 Method 1, double loop on each block and jump range
-time O(n*jump_dist), not efficient enough
+time O(n\*jump_dist), not efficient enough
 
 Method 2, sliding window update edge status
 use prefix sum or tracking reachable T count to optimize inner loop

@@ -20,7 +20,7 @@ Time O(max(r)), Space O(max(r))
 
 Method 2, sliding window on sorted tiles
 same idea as method 1 but traverse tiles instead
-since traversing sorted tiles take max time 5E4*log(5E4) = 7.6E5 << E9
+since traversing sorted tiles take max time 5E4\*log(5E4) = 7.6E5 << E9
 Time O(t), Space O(1)
 
 ```python

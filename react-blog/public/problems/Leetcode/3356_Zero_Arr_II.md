@@ -12,7 +12,7 @@ Given array nums, and queries of [l, r, val], val >= 0
 For each query, # in nums[l, r] can individually subtract maximal val units
 Find min first k queries, that after performing them sequencially, nums has only 0s
 
-Method 1. binary search for k in queries. Time O((n+q)*log(q))
+Method 1. binary search for k in queries. Time O((n+q)\*log(q))
 Since queries can be partitioned into 2 parts, where after k queries, all later queries guarantees zero arr
 Thus binary search for this k. Verifying first k queries takes O(n+q) time using prefix sum on derivatives.
 

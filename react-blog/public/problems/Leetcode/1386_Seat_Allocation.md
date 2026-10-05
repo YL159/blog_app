@@ -13,12 +13,12 @@ Each row has 10 seats [1, 10], group of 4 can only occupy [2,3,4,5] or [4,5,6,7]
 Find the max # of groups to be seated. # of reserved seats can be very large.
 
 Method 1, construct cinema seats and mark reserved, and collect possible groups.
-Simple to implement, but requires n*10 space, which may be too large.
+Simple to implement, but requires n\*10 space, which may be too large.
 
 Method 2, sort reservedSeats by row, and use ordered indexing while examining each row.
 Space can be O(1) if not considering resource used in sorting, but time is O(mlogm).
 
-Method 3, process reserved seats, eliminate impossible group assignments from default total (2*n).
+Method 3, process reserved seats, eliminate impossible group assignments from default total (2\*n).
 Instead of record precise seat reservation, eliminate group possibility by only looking at seat range and bit mask.
 
 Time O(m), Space O(m)

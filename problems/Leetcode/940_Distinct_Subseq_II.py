@@ -29,7 +29,6 @@ i = 3, seen 'a' should only append unique subseq generated starting from prev 'a
         ending at last 'b': { cb, ab, cab, b }
     => 'a' can append these subseq, but not {c}, because it already created 'ca' with prev 'a'
 
-
 We can see the dp incremental rules:
 1. new unseen char can "inherit" # of unique subseq so far
     => increment is dp[i] = sum(dp[:i]) + 1 = pref[-1] + 1

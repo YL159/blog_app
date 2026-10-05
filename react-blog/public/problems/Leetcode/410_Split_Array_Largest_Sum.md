@@ -18,13 +18,13 @@ Method 1, DP build k split from best results of k-1 splits. Similar to #813
 Time O(kn^2), Space O(kn)
 
 Method 2, binary search for such max subarr sum.
-Subarr sum is limited in range min(nums) ~ sum(nums).
+Subarr sum is limited in range min(nums) \~ sum(nums).
 If we fix the max subarr sum as t, it is easy to check if nums can be split into exactly k subarrs:
 	=> for each subarr, greedily consume nums if smaller than t
 		check if split is <= k
 	=> if < k, split some subarr into even smaller subarrs to meet k split because k <= len(nums)
 	=> if > k, impossible max subarr sum, too small, should increase it
-Thus the subarr sum range can be partitioned into possible ~ impossible 2 sections
+Thus the subarr sum range can be partitioned into possible \~ impossible 2 sections
 	=> binary search for this min subarr sum that makes it possible
 Time O(nlog(sum(nums))), Space O(1)
 

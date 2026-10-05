@@ -8,7 +8,7 @@ created: 2024-08-15
 ---
 [Leetcode 576. Out of Boundary Paths](https://leetcode.com/problems/out-of-boundary-paths)
 
-Given a board of m*n, and start position of the ball, and max moves.
+Given a board of m\*n, and start position of the ball, and max moves.
 Find the total number of paths that eventually get the ball off the board.
 
 Use DFS recursion and DP on every cell's off-board path count for x moves.

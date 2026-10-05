@@ -21,7 +21,7 @@ Observations:
 Method 1, use max heap + queue find next available task
 Get the most frequent task from max heap and asign for current time block
 Then append it to a queue (queue order represents available time order) waiting for next heap call
-Time O(nlog26) ~ O(n), Space O(n)
+Time O(nlog26) \~ O(n), Space O(n)
 
 Method 2, plan the most frequent tasks ahead
 Arrange the most frequent task as head of each (n+1) block

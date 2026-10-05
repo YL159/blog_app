@@ -21,7 +21,7 @@ Notice that for each subtree, it is either complete or incomplete
 
 e.g. for n = 25, initial subtree sizes: [0, 11, 7, 1, 1, 1, 1, 1, 1, 1]
 			trie root (prefix)			 0	1	2  3  4  5  6  7  8  9
-left complete subtree size = 11, right complete size = 1, incomplete = 25 - 11 - 1*7 = 7
+left complete subtree size = 11, right complete size = 1, incomplete = 25 - 11 - 1\*7 = 7
 O(1) time to find subtree size
 
 If go into subtree(1), subtree of complete subtree is still complete, left = right = 1.
@@ -31,7 +31,7 @@ Time O(logk), Space O(1)
 
 Method 3, from solutions, recursively determine each subtree's size and skip
 Similar idea as method 2, but dynamically determine each subtree's size by using next subtree's same level info
-Time O(logn*logk), since each time we go into a subtree by levels. Space O(1) if not considering call stack.
+Time O(logn\*logk), since each time we go into a subtree by levels. Space O(1) if not considering call stack.
 
 ```python
 class Solution:

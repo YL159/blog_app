@@ -30,7 +30,7 @@ Thus node count is related to path code
 And also make a multi-functional tree traversal function
 follow designated path code and return depth
 
-Node count < 5E4 < 2^10 * 64 = 2^16, thus max depth is 16
+Node count < 5E4 < 2^10 \* 64 = 2^16, thus max depth is 16
 Time O(log^2(n)), Space O(1) because of binary encoding
 
 ```python

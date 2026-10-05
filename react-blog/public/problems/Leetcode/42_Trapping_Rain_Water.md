@@ -16,7 +16,6 @@ Thus each cell's water must either level with min(left_tall, right_tall), or no 
     => traverse function is reusable
 Time O(n), Space O(n), logic and implementation is easier
 
-
 Method 2, 2-pointer seeking tallest wall
 Since we care only the prefix/suffix max of a cell, ideally the max is/are in the middle
 	=> prefix max will change until this global max, so is suffix max
@@ -34,7 +33,6 @@ Time O(n), Space O(1)
 
 ```python
 from typing import List
-
 
 class Solution:
     

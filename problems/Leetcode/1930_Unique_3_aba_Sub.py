@@ -9,7 +9,6 @@ Get the set of letters between each pair of [start, end] and count
 Time: O(n). Worst case traverse the string s 26 times, because of finding set of letters between two idx
 Space: O(1). Collect only 26 letter related info
 
-
 # Method 2
 Similar to method 1, but use prefix letter counter snapshot for quick checking letters in between.
 1. get the 1st/last appearance for each letter

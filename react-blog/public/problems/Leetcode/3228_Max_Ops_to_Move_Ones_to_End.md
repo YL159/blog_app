@@ -14,10 +14,10 @@ Find the max # of operations possible.
 
 Method 1, for each grouped 1s, move right-most 1 to right
 1011001 -2> 0_110011 -1> 0_100111 -1> 000_1111, 4 op
-Looks like shifting str to left. Shift one group of 1s takes rem_group_count * cur_group_size
+Looks like shifting str to left. Shift one group of 1s takes rem_group_count \* cur_group_size
 10011101, exclude the last group of 1s
-1st group, 2 * 1 op to disapear,
-2nd group, 1 * 3 op to disapear. Total 5 op
+1st group, 2 \* 1 op to disapear,
+2nd group, 1 \* 3 op to disapear. Total 5 op
 Time O(n), Space O(1)
 
 Method 2, from left, push each 1 to right, from solutions

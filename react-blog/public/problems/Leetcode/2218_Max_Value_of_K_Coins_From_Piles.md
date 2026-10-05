@@ -28,7 +28,7 @@ thus dp[p][t] = max( dp[p-1][t-i] + sum(piles[p][0,i] for i in range(t)) )
 
 Since dp[p] row depends only dp[p-1] row, use dp array iteration for better memory management
 And use piles[p] prefix sum for quick access sum(piles[p][0,i])
-Time O(nk*max(pile_len)), Space O(k)
+Time O(nk\*max(pile_len)), Space O(k)
 
 ```python
 from typing import List

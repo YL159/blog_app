@@ -14,14 +14,13 @@ In matrix of 0/1, find the largest square containing only 1. Return # of 1s insi
 For each [i,j], find if the sum of a square bottom-right at [i,j], is square of length.
 sum(square len a) = pref[i][j] + pref[i-a][j-a] - pref[i-a][j] - pref[i][j-a]
 
-2. DP matrix of m*n, DP[m][n] is the max side len of '1' square bottom-right at [m][n].
+2. DP matrix of m\*n, DP[m][n] is the max side len of '1' square bottom-right at [m][n].
 To derive DP[m+1][n+1] using prefsum of row and col:
 a = DP[m][n]
 If mat[i][j]==1 and row_pref[i][j]-row_pref[i][j-a] = a (got 1s to the left of [m+1][n+1])
 and col_pref[j][i]-col_pref[j][i-a] = a (got 1s to the top of [m+1][n+1])
 Then DP[m+1][n+1] = a+1, else min of prev length.
 Time Space O(mn)
-
 
 3. one step further on the basis of 2
 DP[i][j] has one-square of len a, and DP[i+1][j+1] col and row has consecutive 1 more than a
