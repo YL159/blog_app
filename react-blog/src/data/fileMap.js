@@ -802,6 +802,16 @@ export default {
                             "path": "/problems/Leetcode/kth-smallest-number-in-multiplication-table"
                         },
                         {
+                            "id": 678,
+                            "title": "Valid Parenthesis String",
+                            "title_slug": "valid-parenthesis-string",
+                            "tags": "['String', 'Dynamic Programming', 'Greedy', 'Stack']",
+                            "difficulty": "Medium",
+                            "created": "2026-10-04",
+                            "file": "/problems/Leetcode/678_Valid_Parenth_Str.md",
+                            "path": "/problems/Leetcode/valid-parenthesis-string"
+                        },
+                        {
                             "id": 719,
                             "title": "Find K-th Smallest Pair Distance",
                             "title_slug": "find-k-th-smallest-pair-distance",
