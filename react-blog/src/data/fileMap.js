@@ -1842,6 +1842,16 @@ export default {
                             "path": "/problems/Leetcode/magnetic-force-between-two-balls"
                         },
                         {
+                            "id": 1569,
+                            "title": "Number of Ways to Reorder Array to Get Same BST",
+                            "title_slug": "number-of-ways-to-reorder-array-to-get-same-bst",
+                            "tags": "['Array', 'Math', 'Dynamic Programming', 'Tree', 'Binary Tree', 'Union-Find', 'Divide and Conquer', 'Combinatorics', 'Memoization', 'Binary Search Tree']",
+                            "difficulty": "Hard",
+                            "created": "2026-10-17",
+                            "file": "/problems/Leetcode/1569_Reorder_Array_Same_BST.md",
+                            "path": "/problems/Leetcode/number-of-ways-to-reorder-array-to-get-same-bst"
+                        },
+                        {
                             "id": 1590,
                             "title": "Make Sum Divisible by P",
                             "title_slug": "make-sum-divisible-by-p",
