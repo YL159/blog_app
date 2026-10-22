@@ -1,79 +1,81 @@
 :root {
-    font-size: 1em;
-    box-sizing: border-box;
-    min-height: 100vh;
-    background-color:seashell;
+  font-size: 1em;
+  box-sizing: border-box;
+  min-height: 100vh;
+  background-color: seashell;
 }
-
 body {
-    margin: 0;
+  margin: 0;
 }
-
 *, ::before, ::after {
-    box-sizing: inherit;
+  box-sizing: inherit;
 }
 
 /* regular text font family */
 .main-regular {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana,
-        'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC',
-        sans-serif;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana,
+    'Microsoft YaHei', 'PingFang SC',
+    sans-serif;
 }
-
+.main-regular > p {
+  line-height: 1.6;
+}
 /* monospace main text font family for questions */
 .main-mono {
-    font-family: ui-monospace, SFMono-Regular, Consolas, Menlo, "Liberation Mono",
-        'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC',
-        monospace;
+  font-family: "JetBrains Mono", Consolas,
+    'Microsoft YaHei', 'PingFang SC',
+    sans-serif, monospace;
 }
 /* monospace <p> pre-like style */
 .main-mono > p {
-    line-height: 1.2;
-    white-space: pre-wrap;
-    tab-size: 4;
+  line-height: 1.2;
+  white-space: pre-wrap;
+  tab-size: 4;
 }
+
 
 /* Main content size querying media */
 main {
-    font-size: 1.125em;
-    padding: 2em 2em 4em;
+  font-size: 1.125em;
+  padding: 2em 2em 4em;
 }
 @media (max-width: 768px) {
-    main {
-        padding-left: 1em;
-        padding-right: 1em;
-    }
+  main {
+    padding-left: 1em;
+    padding-right: 1em;
+  }
 }
+
 
 /* Sidebar aside container*/
 /* change drawer paper background color */
 aside .MuiDrawer-paper {
-    background-color: whitesmoke;
+  background-color: whitesmoke;
 }
-
 /* Sidebar Tree txt */
 .folder-txt .MuiListItemText-primary {
-    font-weight: bold;
-    color:teal;
+  font-weight: bold;
+  color: teal;
+}
+.file-txt .MuiListItemText-primary {
+  font-size: 0.94rem;
+  line-height: 1.2;
 }
 
-.file-txt .MuiListItemText-primary {
-    font-size: 0.94rem;
-    line-height: 1.2;
-}
 
 /* Code block */
 pre {
-    font-family: "Cascadia Code", monospace;
-    border-radius: 1em;
-    padding: 1em;
-    max-width: 100%;
-    white-space: pre-wrap;
-    word-break: break-word;
+  font-family: "Cascadia Code", sans-serif;
+  border-radius: 1em;
+  padding: 1em;
+  max-width: 100%;
+  white-space: pre-wrap;
+  word-break: break-word;
 }
+
 
 /* Images */
 img {
-    max-width: 100%;
-    height: auto;
+  max-width: 100%;
+  height: auto;
 }
