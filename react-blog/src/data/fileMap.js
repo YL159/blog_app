@@ -2997,6 +2997,13 @@ export default {
                     "folderName": "Other",
                     "children": [
                         {
+                            "title": "Account Balance of a Year",
+                            "title_slug": "account-balance-of-a-year",
+                            "created": "2026-10-30",
+                            "file": "/problems/Other/Account_balance.md",
+                            "path": "/problems/Other/account-balance-of-a-year"
+                        },
+                        {
                             "title": "Mininum Number of Glasses",
                             "title_slug": "mininum-number-of-glasses",
                             "created": "2026-06-09",
