@@ -1872,6 +1872,16 @@ export default {
                             "path": "/problems/Leetcode/split-a-string-into-the-max-number-of-unique-substrings"
                         },
                         {
+                            "id": 1606,
+                            "title": "Find Servers That Handled Most Number of Requests",
+                            "title_slug": "find-servers-that-handled-most-number-of-requests",
+                            "tags": "['Array', 'Heap (Priority Queue)', 'Simulation', 'Ordered Set']",
+                            "difficulty": "Hard",
+                            "created": "2026-11-09",
+                            "file": "/problems/Leetcode/1606_Servers_Handled_Most_Requests.md",
+                            "path": "/problems/Leetcode/find-servers-that-handled-most-number-of-requests"
+                        },
+                        {
                             "id": 1611,
                             "title": "Minimum One Bit Operations to Make Integers Zero",
                             "title_slug": "minimum-one-bit-operations-to-make-integers-zero",
@@ -2040,6 +2050,16 @@ export default {
                             "created": "2026-05-04",
                             "file": "/problems/Leetcode/1871_Jump_Game_VII.md",
                             "path": "/problems/Leetcode/jump-game-vii"
+                        },
+                        {
+                            "id": 1882,
+                            "title": "Process Tasks Using Servers",
+                            "title_slug": "process-tasks-using-servers",
+                            "tags": "['Array', 'Heap (Priority Queue)']",
+                            "difficulty": "Medium",
+                            "created": "2026-11-08",
+                            "file": "/problems/Leetcode/1882_Process_Tasks.md",
+                            "path": "/problems/Leetcode/process-tasks-using-servers"
                         },
                         {
                             "id": 1911,
@@ -2370,6 +2390,16 @@ export default {
                             "created": "2025-03-18",
                             "file": "/problems/Leetcode/2401_Longest_Nice_Subarr.md",
                             "path": "/problems/Leetcode/longest-nice-subarray"
+                        },
+                        {
+                            "id": 2402,
+                            "title": "Meeting Rooms III",
+                            "title_slug": "meeting-rooms-iii",
+                            "tags": "['Array', 'Hash Table', 'Sorting', 'Heap (Priority Queue)', 'Simulation']",
+                            "difficulty": "Hard",
+                            "created": "2026-11-08",
+                            "file": "/problems/Leetcode/2402_Meeting_Rooms_III.md",
+                            "path": "/problems/Leetcode/meeting-rooms-iii"
                         },
                         {
                             "id": 2411,
