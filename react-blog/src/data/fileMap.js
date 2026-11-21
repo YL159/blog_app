@@ -2752,6 +2752,16 @@ export default {
                             "path": "/problems/Leetcode/find-the-number-of-ways-to-place-people-i"
                         },
                         {
+                            "id": 3041,
+                            "title": "Maximize Consecutive Elements in an Array After Modification",
+                            "title_slug": "maximize-consecutive-elements-in-an-array-after-modification",
+                            "tags": "['Array', 'Dynamic Programming', 'Sorting']",
+                            "difficulty": "Hard",
+                            "created": "2026-11-21",
+                            "file": "/problems/Leetcode/3041_Maximize_Consec_Ele_After_Mod.md",
+                            "path": "/problems/Leetcode/maximize-consecutive-elements-in-an-array-after-modification"
+                        },
+                        {
                             "id": 3113,
                             "title": "Find the Number of Subarrays Where Boundary Elements Are Maximum",
                             "title_slug": "find-the-number-of-subarrays-where-boundary-elements-are-maximum",
@@ -2860,6 +2870,16 @@ export default {
                             "created": "2024-12-03",
                             "file": "/problems/Leetcode/3325_Substr_K_Freq_Char_I.md",
                             "path": "/problems/Leetcode/count-substrings-with-k-frequency-characters-i"
+                        },
+                        {
+                            "id": 3331,
+                            "title": "Find Subtree Sizes After Changes",
+                            "title_slug": "find-subtree-sizes-after-changes",
+                            "tags": "['Array', 'String', 'Hash Table', 'Depth-First Search', 'Tree']",
+                            "difficulty": "Medium",
+                            "created": "2026-11-20",
+                            "file": "/problems/Leetcode/3331_Subtree_Sizes_After_Changes.md",
+                            "path": "/problems/Leetcode/find-subtree-sizes-after-changes"
                         },
                         {
                             "id": 3335,
