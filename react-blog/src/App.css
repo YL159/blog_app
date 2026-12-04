@@ -7,7 +7,7 @@
 body {
   margin: 0;
 }
-*, ::before, ::after {
+*, *::before, *::after {
   box-sizing: inherit;
 }
 
@@ -31,6 +31,29 @@ body {
   line-height: 1.2;
   white-space: pre-wrap;
   tab-size: 4;
+}
+
+
+/* Property section style */
+.tag-row {
+  display: flex;
+  align-items: baseline;
+  gap: 1em;
+}
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5em;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.tag-list > li {
+  padding: 0.1em 0.3em;
+  border-radius: 0.5em;
+  line-height: 1.2;
+  background-color: lightgray;
 }
 
 

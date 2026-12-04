@@ -7,32 +7,45 @@ function renderProp(label, prop) {
   if (prop == null || (Array.isArray(prop) && prop.length == 0)) return null;
 
   // render simple string prop
-  if (typeof prop === 'string') return <div>{label}: {prop}</div>
+  if (typeof prop === 'string') return (
+    <div className='tag-row'>
+      <span>{label}:</span>
+      <span>{prop}</span>
+    </div>
+  )
 
   // render Date object
   if (prop instanceof Date) {
     // gray-matter parse date as UTC date, find offset in milliseconds
     const offset = prop.getTimezoneOffset() * 60000;
     const localDate = new Date(prop.getTime() + offset);
-    return <div>{label}: {localDate.toLocaleDateString()}</div>
+    return (
+    <div className='tag-row'>
+      <span>{label}:</span>
+      <span>{localDate.toLocaleDateString()}</span>
+    </div>
+    )
   }
 
   // render list object
   if (Array.isArray(prop)){
     return (
-      <Box sx={{flexWrap: 'wrap', wordBreak: 'break-all'}}>
-        {label}:{prop.map((tag, index) => (
-          <Box 
-            component='span' 
-            key={index} 
-            sx={{marginLeft: '0.5em', whiteSpace: 'nowrap'}}>#{tag}
-          </Box>))}
-      </Box>
+      <div className='tag-row'>
+        <span>{label}:</span>
+        <ul className='tag-list'>
+          {prop.map((tag, index) => <li key={index}>{tag}</li>)}
+        </ul>
+      </div>
     );
   }
 
   // default
-  return <div>{label}: {String(prop)}</div>
+  return (
+    <div className='tag-row'>
+      <span>{label}:</span>
+      <span>{String(prop)}</span>
+    </div>
+  )
 }
 
 

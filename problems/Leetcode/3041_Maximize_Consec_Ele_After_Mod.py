@@ -19,7 +19,7 @@ e.g. [1, 1, 1, 2, 5]
 5:  5, 6;   1, 1    (no match, base line length 1)
 Result will be the max of all length records
 
-Time O(n), Space O(1)
+Time O(nlogn), Space O(1)
 '''
 
 from typing import List

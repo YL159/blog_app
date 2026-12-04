@@ -51,7 +51,10 @@ export default function Article({ filePath, variant = 'regular' }) {
   // console.log("mdContent is", mdFileContent)
   return (
     <>
-      <h1>{metaData.title}</h1>
+      <h1>
+        {metaData?.id && `${metaData.id}. `}
+        {metaData.title}
+      </h1>
       <InfoBar {...metaData} />
       <div class={variantClass}>
         <MDView mdContent={mdFileContent} />
