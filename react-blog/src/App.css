@@ -38,7 +38,7 @@ body {
 .tag-row {
   display: flex;
   align-items: baseline;
-  gap: 1em;
+  gap: 0.5em;
 }
 .tag-list {
   display: flex;
@@ -60,13 +60,26 @@ body {
 /* Main content size querying media */
 main {
   font-size: 1.125em;
-  padding: 2em 2em 4em;
+  padding: 2em 2em 3em;
 }
 @media (max-width: 768px) {
   main {
     padding-left: 1em;
     padding-right: 1em;
   }
+}
+.board {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 1em;
+  margin: 0;
+  padding: 0;
+}
+.board > * {
+  flex: 1 1 28em;
+  max-width: 42em;
+  min-width: 8em;
 }
 
 

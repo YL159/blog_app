@@ -1,8 +1,8 @@
-import { useState } from 'react'
 import './App.css'
 import { HashRouter, Routes, Route, Navigate } from "react-router-dom";
 import PageLayout from "./layouts/PageLayout";
 import ScrollToTop from "./layouts/ScrollToTop";
+import Intro from './pages/Intro';
 import Blog from "./pages/Blog";
 import Review from "./pages/Review";
 import ProblemCategory from "./pages/ProblemCategory"
@@ -16,7 +16,7 @@ function App() {
 
         <Route path="/" element={<PageLayout />}>
           <Route index element={<Navigate to="/intro" replace />} />
-          <Route path="intro" element={<Article filePath="/_Intro.md" />} />
+          <Route path="intro" element={<Intro />} />
 
           <Route path="blogs">
             <Route index element={<Blog />} />

@@ -5,7 +5,6 @@ import hljs from 'highlight.js';
 import 'highlight.js/styles/atom-one-dark.css';
 // use global parser to remove html etc. tags
 import parse from 'html-react-parser';
-import { Box } from '@mui/material';
 
 
 // Define markdown renderer

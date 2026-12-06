@@ -1,49 +1,40 @@
 import { Box } from '@mui/material'
 
-// Helper function, wrap prop into html element by type string or array
-function renderProp(label, prop) {
-
-  // if undefined, null or empty array, don't render
-  if (prop == null || (Array.isArray(prop) && prop.length == 0)) return null;
-
-  // render simple string prop
-  if (typeof prop === 'string') return (
-    <div className='tag-row'>
-      <span>{label}:</span>
-      <span>{prop}</span>
-    </div>
-  )
-
+// Helper function, transform prop into html tags by data type
+function formatProp(prop) {
   // render Date object
   if (prop instanceof Date) {
     // gray-matter parse date as UTC date, find offset in milliseconds
     const offset = prop.getTimezoneOffset() * 60000;
     const localDate = new Date(prop.getTime() + offset);
-    return (
-    <div className='tag-row'>
-      <span>{label}:</span>
-      <span>{localDate.toLocaleDateString()}</span>
-    </div>
-    )
+    return <span>{localDate.toLocaleDateString()}</span>
   }
 
   // render list object
-  if (Array.isArray(prop)){
+  if (Array.isArray(prop)) {
     return (
-      <div className='tag-row'>
-        <span>{label}:</span>
-        <ul className='tag-list'>
-          {prop.map((tag, index) => <li key={index}>{tag}</li>)}
-        </ul>
-      </div>
+      <ul className='tag-list'>
+        {prop.map((tag, index) => <li key={index}>{tag}</li>)}
+      </ul>
     );
   }
+  
+  // render simple string prop
+  if (typeof prop === 'string') return <span>{prop}</span>
 
   // default
+  return <span>{String(prop)}</span>
+}
+
+
+function renderProp(label, prop) {
+  // if undefined, null or empty array, don't render
+  if (prop == null || prop == "" || (Array.isArray(prop) && prop.length == 0)) return null;
+
   return (
     <div className='tag-row'>
       <span>{label}:</span>
-      <span>{String(prop)}</span>
+      {formatProp(prop)}
     </div>
   )
 }
@@ -52,7 +43,7 @@ function renderProp(label, prop) {
 export default function InfoBar({ tags, difficulty, created, modified }) {
   return (
     <>
-    <Box sx={{display: 'flex', flexWrap: 'wrap', gap: '1rem'}}>
+    <Box sx={{display: 'flex', flexWrap: 'wrap', gap: '2em'}}>
       {renderProp("Created on", created)}
       {renderProp("Updated on", modified)}
       {renderProp("LVL", difficulty)}

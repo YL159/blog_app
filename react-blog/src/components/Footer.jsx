@@ -2,7 +2,7 @@ import { Box, Typography, Container, Link } from '@mui/material';
 
 export default function Footer() {
   return (
-    <Box component="footer" sx={{ mt: 'auto' }}>
+    <Box component="footer" sx={{ mt: '1em' }}>
       <Container maxWidth="md">
 
         <Typography>

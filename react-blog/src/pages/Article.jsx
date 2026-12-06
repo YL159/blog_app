@@ -10,7 +10,7 @@ import { buildPathMap } from '../utils/treeUtils.js';
 const pathMap = buildPathMap();
 
 // Define rendered component of problem markdown file content
-export default function Article({ filePath, variant = 'regular' }) {
+export default function Article({ filePath, variant='regular', info=true }) {
   const [mdFileContent, setMDFileContent] = useState('Loading...');
   const [metaData, setMetaData] = useState({});
 
@@ -55,8 +55,8 @@ export default function Article({ filePath, variant = 'regular' }) {
         {metaData?.id && `${metaData.id}. `}
         {metaData.title}
       </h1>
-      <InfoBar {...metaData} />
-      <div class={variantClass}>
+      {info && <InfoBar {...metaData} />}
+      <div className={variantClass}>
         <MDView mdContent={mdFileContent} />
       </div>
     </>

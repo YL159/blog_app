@@ -22,11 +22,6 @@ Hope you find something interesting, useful, or even inspiring here!
 ---
 
 > "This changelessness of the code is the reason that the rules of software architecture are so consistent across system types.
->
 > The rules of software architecture are the rules of ordering and assembling the building blocks of programs.
->
-> And since those building blocks are universal and haven’t changed,
->
-> the rules for ordering them are likewise universal and changeless."
->
-> \- Robert C. Martin, *Clean Architecture*
+> And since those building blocks are universal and haven’t changed, the rules for ordering them are likewise universal and changeless."
+> \-\- Robert C. Martin, *Clean Architecture*

@@ -16,21 +16,26 @@ y 0 0 0 0 0
 s 0 0 0 0 0
           | diagonal array -> |ways|wait| -> [1,1,0,0]
 Since we allow 1 char diff for substr, see each diff char (indicator 0) as center:
-    count how many same char extends to its left/right
-    => count of valid substr = same char left * same char right
-    same char default is 1, allowing 1 * n = n, meaning that side has no same char
+count how many same char extends to its left/right
+    => count of valid substr = left 1s * right 1s
+    same char count default is 1, meaning that side is diff char itself
+
 Thus above diff array |ways|wait| -> [1,1, 0, 0 ] generates same char count around each diff char:
                                           3, 1, 1
-    then sum(pairwise mult), 3*1 + 1*1 = 4 is the count of target substr pairs:
-        3:'way'-'wai', 'ay'-'ai', 'y'-'i';
-        1:'s'-'t'
-    deduction is time O(len(diagonal))
+then sum(pairwise mult), 3*1 + 1*1 = 4 is the count of target substr pairs:
+    3*1:'way'-'wai', 'ay'-'ai', 'y'-'i';
+    1*1:'s'-'t'
 
-Since we travers the above matrix's each diagonal array once, time complexity is O(m*n), space O(m*n)
+Diagonal count is O(len(diagonal)) ~ O(m+n)
+time complexity O((m+n)*min(m,n)), space O(m*n)
 '''
 class Solution:
     def countSubstrings(self, s: str, t: str) -> int:
         n, m = len(s), len(t)
+        if n < m:
+            s, t = t, s
+            n, m = m, n
+        
         # traverse a diagonal arr of s-t letter difference matrix
         def diagonal(tot: int, i: int) -> int:
             j = tot - i
