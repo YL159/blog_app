@@ -18,13 +18,12 @@ export default function Article({ filePath, variant='regular', info=true }) {
   const decodedPath = decodeURIComponent(useLocation().pathname);
   // console.log("decodedPath: ", decodedPath);
   const mdfile = filePath || pathMap[decodedPath]?.file;
-
   if (!mdfile) {
     return <div>No mathcing file for path: {decodedPath}</div>
-  }
+  };
+
   // remove base url tail '/'. mdfile starts with '/'
   const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-
   const variantClass = variant === 'mono' ? 'main-mono' : 'main-regular';
 
   useEffect(() => {

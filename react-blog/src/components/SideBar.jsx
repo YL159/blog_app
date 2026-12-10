@@ -15,16 +15,16 @@ export default function SideBar() {
   const handleDrawerClose = () => {
     setIsClosing(true);
     setMobileOpen(false);
-  }
-
+  };
+  
   const handleDrawerTransitionEnd = () => {
     setIsClosing(false);
-  }
-
+  };
+  
   const handleDrawerToggle = () => {
     if (!isClosing) setMobileOpen((value) => !value);
   };
-
+  
   const drawer = (
     <>
       <Box sx={{ px: 2, py: 1 }}>
@@ -33,11 +33,11 @@ export default function SideBar() {
 
       <Divider />
 
-      <Box sx={{ flexGrow: 1, overflowY: 'auto' }}>
-        <TreeItem node={fileMap} />
+      <Box sx={{ flexGrow: 1, overflowY: 'auto'}}>
+        <TreeItem node={fileMap}/>
       </Box>
     </>
-  )
+  );
 
   return (
     <aside>
@@ -45,12 +45,10 @@ export default function SideBar() {
       <Fab
         variant='extended'
         onClick={handleDrawerToggle}
-        sx={{
-          display: { sm: 'none' },
+        sx={{ display: { sm: 'none' },
           position: 'fixed',
           bottom: '1rem',
-          left: '1rem'
-        }}
+          left: '1rem' }}
         color='primary'
         aria-label='open drawer'
       >
@@ -67,10 +65,8 @@ export default function SideBar() {
           open={mobileOpen}
           onTransitionEnd={handleDrawerTransitionEnd}
           onClose={handleDrawerClose}
-          sx={{
-            display: { xs: 'block', sm: 'none' },
-            '& .MuiDrawer-paper': { minWidth: '40vw', maxWidth: '65vw' },
-          }}
+          sx={{ display: { xs: 'block', sm: 'none' },
+            '& .MuiDrawer-paper': { minWidth: '40vw', maxWidth: '65vw' } }}
           slotProps={{ root: { keepMounted: true } }}>
           {drawer}
         </Drawer>
@@ -79,15 +75,11 @@ export default function SideBar() {
         <Drawer
           variant="permanent"
           open
-          sx={{
-            display: { xs: 'none', sm: 'block' },
-            '& .MuiDrawer-paper': { width: drawerWidth },
-          }}>
+          sx={{ display: { xs: 'none', sm: 'block' },
+            '& .MuiDrawer-paper': { width: drawerWidth } }}>
           {drawer}
         </Drawer>
-
       </Box>
-
     </aside>
   );
 }

@@ -20,9 +20,9 @@ function buildPathMap() {
 
 
 // Get the top x latest updates or creations of each root folder
-const Latest = 8
+const LATEST = 8;
 
-function topX(top=Latest) {
+function topX(top=LATEST) {
   if (top <= 0) return {};
 
   const folderTop = {};

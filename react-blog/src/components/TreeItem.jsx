@@ -1,26 +1,29 @@
 import { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { Box, List, ListItem, ListItemButton, ListItemText } from '@mui/material';
 import { getTitle } from '../utils/treeUtils.js';
 
 // set # of folder items to display before adding scrollbar
-const MAX_DISPLAY_ITEMS = 15
+const MAX_DISPLAY_ITEMS = 15;
 
-const buttonSx = (lvl) => ({
-  pl: lvl * 1.5,
-  py: '2px',
-})
+const buttonSx = (lvl) => ({ pl: lvl * 1.5, py: '2px', borderRadius: 2 });
 
 // File list item component
 function FileItem({ node, lvl }) {
+  const isActive = decodeURIComponent(useLocation().pathname) === node.path;
+
   return (
     <ListItem disablePadding>
-      <ListItemButton component={Link} to={node.path} sx={buttonSx(lvl)}>
-        <ListItemText className='file-txt' primary={getTitle(node)} />
+      <ListItemButton 
+        component={Link} 
+        to={node.path} 
+        className={`file-button ${isActive ? 'active' : ''}`}
+        sx={buttonSx(lvl)}>
+        <ListItemText className='file-txt' primary={getTitle(node)}/>
       </ListItemButton>
     </ListItem>
   )
-}
+};
 
 // Recursive TreeItem for subfolder and file
 export default function TreeItem({ node, lvl = 0 }) {
@@ -28,8 +31,8 @@ export default function TreeItem({ node, lvl = 0 }) {
   const isFolder = Array.isArray(node.children);
   
   if (!isFolder) {
-    return <FileItem node={node} lvl={lvl} />
-  }
+    return <FileItem node={node} lvl={lvl}/>
+  };
 
   
   const toggleOpen = () => setIsOpen((prev) => !prev);
@@ -47,8 +50,8 @@ export default function TreeItem({ node, lvl = 0 }) {
           <List component="div" disablePadding>
             {node.children.map((child, idx) => (
               <TreeItem key={child.path || child.folderName || idx}
-              node={child}
-              lvl={lvl + 1} />
+                node={child}
+                lvl={lvl + 1}/>
             ))}
           </List>
         </Box>
