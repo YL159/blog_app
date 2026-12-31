@@ -1,10 +1,12 @@
 ---
-id: 1760
+topic: Leetcode 1760. Minimum Limit of Balls in a Bag
+created: 2024-07-27
+updated: 2024-10-09
 title: Minimum Limit of Balls in a Bag
 title_slug: minimum-limit-of-balls-in-a-bag
+id: 1760
 tags: ['Array', 'Binary Search']
 difficulty: Medium
-created: 2024-07-27
 ---
 [Leetcode 1760. Minimum Limit of Balls in a Bag](https://leetcode.com/problems/minimum-limit-of-balls-in-a-bag)
 

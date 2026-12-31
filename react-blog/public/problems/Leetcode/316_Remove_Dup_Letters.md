@@ -1,10 +1,12 @@
 ---
-id: 316
+topic: Leetcode 316. Remove Duplicate Letters
+created: 2024-10-31
+updated: 2024-12-19
 title: Remove Duplicate Letters
 title_slug: remove-duplicate-letters
+id: 316
 tags: ['String', 'Greedy', 'Stack', 'Monotonic Stack']
 difficulty: Medium
-created: 2024-11-01
 ---
 [Leetcode 316. Remove Duplicate Letters](https://leetcode.com/problems/remove-duplicate-letters)
 

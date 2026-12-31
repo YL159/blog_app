@@ -1,10 +1,12 @@
 ---
-id: 440
+topic: Leetcode 440. K-th Smallest in Lexicographical Order
+created: 2025-06-10
+updated: 2025-06-10
 title: K-th Smallest in Lexicographical Order
 title_slug: k-th-smallest-in-lexicographical-order
+id: 440
 tags: ['Trie']
 difficulty: Hard
-created: 2025-06-10
 ---
 [Leetcode 440. K-th Smallest in Lexicographical Order](https://leetcode.com/problems/k-th-smallest-in-lexicographical-order)
 

@@ -1,10 +1,12 @@
 ---
-id: 115
+topic: Leetcode 115. Distinct Subsequences
+created: 2025-07-04
+updated: 2025-07-04
 title: Distinct Subsequences
 title_slug: distinct-subsequences
+id: 115
 tags: ['String', 'Dynamic Programming']
 difficulty: Hard
-created: 2025-07-04
 ---
 [Leetcode 115. Distinct Subsequences](https://leetcode.com/problems/distinct-subsequences)
 

@@ -1,10 +1,12 @@
 ---
-id: 2401
+topic: Leetcode 2401. Longest Nice Subarray
+created: 2025-03-18
+updated: 2025-03-18
 title: Longest Nice Subarray
 title_slug: longest-nice-subarray
+id: 2401
 tags: ['Array', 'Bit Manipulation', 'Sliding Window']
 difficulty: Medium
-created: 2025-03-18
 ---
 [Leetcode 2401. Longest Nice Subarray](https://leetcode.com/problems/longest-nice-subarray)
 

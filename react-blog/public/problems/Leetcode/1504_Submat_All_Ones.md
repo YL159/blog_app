@@ -1,10 +1,12 @@
 ---
-id: 1504
+topic: Leetcode 1504. Count Submatrices With All Ones
+created: 2024-11-15
+updated: 2025-08-20
 title: Count Submatrices With All Ones
 title_slug: count-submatrices-with-all-ones
+id: 1504
 tags: ['Array', 'Dynamic Programming', 'Matrix', 'Stack', 'Monotonic Stack']
 difficulty: Medium
-created: 2024-11-15
 ---
 [Leetcode 1504. Count Submatrices With All Ones](https://leetcode.com/problems/count-submatrices-with-all-ones)
 

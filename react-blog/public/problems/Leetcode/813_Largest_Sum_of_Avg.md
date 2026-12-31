@@ -1,10 +1,12 @@
 ---
-id: 813
+topic: Leetcode 813. Largest Sum of Averages
+created: 2024-09-16
+updated: 2024-11-26
 title: Largest Sum of Averages
 title_slug: largest-sum-of-averages
+id: 813
 tags: ['Array', 'Dynamic Programming', 'Prefix Sum']
 difficulty: Medium
-created: 2024-09-16
 ---
 [Leetcode 813. Largest Sum of Averages](https://leetcode.com/problems/largest-sum-of-averages)
 

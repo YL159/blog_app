@@ -1,10 +1,12 @@
 ---
-id: 2654
+topic: Leetcode 2654. Minimum Number of Operations to Make All Array Elements Equal to 1
+created: 2025-11-16
+updated: 2025-11-16
 title: Minimum Number of Operations to Make All Array Elements Equal to 1
 title_slug: minimum-number-of-operations-to-make-all-array-elements-equal-to-1
+id: 2654
 tags: ['Array', 'Math', 'Number Theory']
 difficulty: Medium
-created: 2025-11-16
 ---
 [Leetcode 2654. Minimum Number of Operations to Make All Array Elements Equal to 1](https://leetcode.com/problems/minimum-number-of-operations-to-make-all-array-elements-equal-to-1)
 

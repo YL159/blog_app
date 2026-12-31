@@ -1,10 +1,12 @@
 ---
-id: 2327
+topic: Leetcode 2327. Number of People Aware of a Secret
+created: 2025-09-09
+updated: 2025-09-09
 title: Number of People Aware of a Secret
 title_slug: number-of-people-aware-of-a-secret
+id: 2327
 tags: ['Dynamic Programming', 'Simulation', 'Queue']
 difficulty: Medium
-created: 2025-09-09
 ---
 [Leetcode 2327. Number of People Aware of a Secret](https://leetcode.com/problems/number-of-people-aware-of-a-secret)
 

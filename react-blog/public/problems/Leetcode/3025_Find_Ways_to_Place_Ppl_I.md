@@ -1,10 +1,12 @@
 ---
-id: 3025
+topic: Leetcode 3025. Find the Number of Ways to Place People I
+created: 2025-09-02
+updated: 2025-09-02
 title: Find the Number of Ways to Place People I
 title_slug: find-the-number-of-ways-to-place-people-i
+id: 3025
 tags: ['Array', 'Math', 'Sorting', 'Enumeration', 'Geometry']
 difficulty: Medium
-created: 2025-09-02
 ---
 [Leetcode 3025. Find the Number of Ways to Place People I](https://leetcode.com/problems/find-the-number-of-ways-to-place-people-i)
 

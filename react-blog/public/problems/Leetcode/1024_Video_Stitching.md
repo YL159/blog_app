@@ -1,10 +1,12 @@
 ---
-id: 1024
+topic: Leetcode 1024. Video Stitching
+created: 2024-08-10
+updated: 2024-08-10
 title: Video Stitching
 title_slug: video-stitching
+id: 1024
 tags: ['Array', 'Dynamic Programming', 'Greedy']
 difficulty: Medium
-created: 2024-08-10
 ---
 [Leetcode 1024. Video Stitching](https://leetcode.com/problems/video-stitching)
 

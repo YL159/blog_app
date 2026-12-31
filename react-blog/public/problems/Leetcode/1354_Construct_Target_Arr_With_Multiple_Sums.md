@@ -1,10 +1,12 @@
 ---
-id: 1354
+topic: Leetcode 1354. Construct Target Array With Multiple Sums
+created: 2025-11-19
+updated: 2025-11-19
 title: Construct Target Array With Multiple Sums
 title_slug: construct-target-array-with-multiple-sums
+id: 1354
 tags: ['Array', 'Heap (Priority Queue)']
 difficulty: Hard
-created: 2025-11-19
 ---
 [Leetcode 1354. Construct Target Array With Multiple Sums](https://leetcode.com/problems/construct-target-array-with-multiple-sums)
 

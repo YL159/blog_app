@@ -1,10 +1,12 @@
 ---
-id: 2024
+topic: Leetcode 2024. Maximize the Confusion of an Exam
+created: 2025-04-12
+updated: 2025-04-12
 title: Maximize the Confusion of an Exam
 title_slug: maximize-the-confusion-of-an-exam
+id: 2024
 tags: ['String', 'Binary Search', 'Prefix Sum', 'Sliding Window']
 difficulty: Medium
-created: 2025-04-12
 ---
 [Leetcode 2024. Maximize the Confusion of an Exam](https://leetcode.com/problems/maximize-the-confusion-of-an-exam)
 

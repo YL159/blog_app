@@ -1,10 +1,12 @@
 ---
-id: 2375
+topic: Leetcode 2375. Construct Smallest Number From DI String
+created: 2024-11-24
+updated: 2025-02-18
 title: Construct Smallest Number From DI String
 title_slug: construct-smallest-number-from-di-string
+id: 2375
 tags: ['String', 'Greedy', 'Stack', 'Backtracking']
 difficulty: Medium
-created: 2024-11-24
 ---
 [Leetcode 2375. Construct Smallest Number From DI String](https://leetcode.com/problems/construct-smallest-number-from-di-string)
 

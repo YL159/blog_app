@@ -1,10 +1,12 @@
 ---
-id: 1457
+topic: Leetcode 1457. Pseudo-Palindromic Paths in a Binary Tree
+created: 2024-07-02
+updated: 2024-07-02
 title: Pseudo-Palindromic Paths in a Binary Tree
 title_slug: pseudo-palindromic-paths-in-a-binary-tree
+id: 1457
 tags: ['Depth-First Search', 'Bit Manipulation', 'Tree', 'Breadth-First Search', 'Binary Tree']
 difficulty: Medium
-created: 2024-07-02
 ---
 [Leetcode 1457. Pseudo-Palindromic Paths in a Binary Tree](https://leetcode.com/problems/pseudo-palindromic-paths-in-a-binary-tree)
 

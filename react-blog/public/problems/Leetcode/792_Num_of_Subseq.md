@@ -1,10 +1,12 @@
 ---
-id: 792
+topic: Leetcode 792. Number of Matching Subsequences
+created: 2024-06-18
+updated: 2024-06-18
 title: Number of Matching Subsequences
 title_slug: number-of-matching-subsequences
+id: 792
 tags: ['Array', 'String', 'Hash Table', 'Dynamic Programming', 'Sorting', 'Binary Search', 'Trie']
 difficulty: Medium
-created: 2024-06-18
 ---
 [Leetcode 792. Number of Matching Subsequences](https://leetcode.com/problems/number-of-matching-subsequences)
 

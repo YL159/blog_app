@@ -1,10 +1,12 @@
 ---
-id: 394
+topic: leetcode 394. Decode String
+created: 2024-02-23
+updated: 2024-02-23
 title: Decode String
 title_slug: decode-string
+id: 394
 tags: ['String', 'Stack', 'Recursion']
 difficulty: Medium
-created: 2024-02-23
 ---
 [leetcode 394. Decode String](https://leetcode.com/problems/decode-string)
 

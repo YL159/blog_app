@@ -1,10 +1,12 @@
 ---
-id: 954
+topic: Leetcode 954. Array of Doubled Pairs
+created: 2024-06-18
+updated: 2025-08-18
 title: Array of Doubled Pairs
 title_slug: array-of-doubled-pairs
+id: 954
 tags: ['Array', 'Hash Table', 'Sorting', 'Greedy']
 difficulty: Medium
-created: 2024-06-18
 ---
 [Leetcode 954. Array of Doubled Pairs](https://leetcode.com/problems/array-of-doubled-pairs)
 

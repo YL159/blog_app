@@ -1,10 +1,12 @@
 ---
-id: 1751
+topic: Leetcode 1751. Maximum Number of Events That Can Be Attended II
+created: 2025-07-08
+updated: 2025-07-08
 title: Maximum Number of Events That Can Be Attended II
 title_slug: maximum-number-of-events-that-can-be-attended-ii
+id: 1751
 tags: ['Array', 'Dynamic Programming', 'Sorting', 'Binary Search']
 difficulty: Hard
-created: 2025-07-08
 ---
 [Leetcode 1751. Maximum Number of Events That Can Be Attended II](https://leetcode.com/problems/maximum-number-of-events-that-can-be-attended-ii)
 

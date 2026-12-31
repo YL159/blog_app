@@ -1,10 +1,12 @@
 ---
-id: 1519
+topic: Leetcode 1519. Number of Nodes in the Sub-Tree With the Same Label
+created: 2024-07-08
+updated: 2026-03-05
 title: Number of Nodes in the Sub-Tree With the Same Label
 title_slug: number-of-nodes-in-the-sub-tree-with-the-same-label
+id: 1519
 tags: ['Hash Table', 'Depth-First Search', 'Tree', 'Breadth-First Search', 'Counting']
 difficulty: Medium
-created: 2024-07-08
 ---
 [Leetcode 1519. Number of Nodes in the Sub-Tree With the Same Label](https://leetcode.com/problems/number-of-nodes-in-the-sub-tree-with-the-same-label)
 

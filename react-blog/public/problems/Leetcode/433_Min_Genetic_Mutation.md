@@ -1,10 +1,12 @@
 ---
-id: 433
+topic: Leetcode 433. Minimum Genetic Mutation
+created: 2024-11-16
+updated: 2024-11-16
 title: Minimum Genetic Mutation
 title_slug: minimum-genetic-mutation
+id: 433
 tags: ['String', 'Hash Table', 'Breadth-First Search']
 difficulty: Medium
-created: 2024-11-16
 ---
 [Leetcode 433. Minimum Genetic Mutation](https://leetcode.com/problems/minimum-genetic-mutation)
 

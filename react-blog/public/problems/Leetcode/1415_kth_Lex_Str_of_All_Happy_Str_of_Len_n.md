@@ -1,10 +1,12 @@
 ---
-id: 1415
+topic: Leetcode 1415. The k-th Lexicographical String of All Happy Strings of Length n
+created: 2025-02-20
+updated: 2026-09-01
 title: The k-th Lexicographical String of All Happy Strings of Length n
 title_slug: the-k-th-lexicographical-string-of-all-happy-strings-of-length-n
+id: 1415
 tags: ['String', 'Backtracking']
 difficulty: Medium
-created: 2025-02-20
 ---
 [Leetcode 1415. The k-th Lexicographical String of All Happy Strings of Length n](https://leetcode.com/problems/the-k-th-lexicographical-string-of-all-happy-strings-of-length-n)
 

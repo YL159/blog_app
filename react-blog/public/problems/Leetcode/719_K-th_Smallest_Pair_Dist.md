@@ -1,10 +1,12 @@
 ---
-id: 719
+topic: Leetcode 719. Find K-th Smallest Pair Distance
+created: 2025-07-07
+updated: 2026-09-09
 title: Find K-th Smallest Pair Distance
 title_slug: find-k-th-smallest-pair-distance
+id: 719
 tags: ['Array', 'Sorting', 'Binary Search', 'Two Pointers']
 difficulty: Hard
-created: 2025-07-07
 ---
 [Leetcode 719. Find K-th Smallest Pair Distance](https://leetcode.com/problems/find-k-th-smallest-pair-distance)
 

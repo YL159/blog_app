@@ -1,10 +1,12 @@
 ---
-id: 2444
+topic: Leetcode 2444. Count Subarrays With Fixed Bounds
+created: 2025-04-29
+updated: 2025-04-29
 title: Count Subarrays With Fixed Bounds
 title_slug: count-subarrays-with-fixed-bounds
+id: 2444
 tags: ['Array', 'Sliding Window', 'Queue', 'Monotonic Queue']
 difficulty: Hard
-created: 2025-04-29
 ---
 [Leetcode 2444. Count Subarrays With Fixed Bounds](https://leetcode.com/problems/count-subarrays-with-fixed-bounds)
 

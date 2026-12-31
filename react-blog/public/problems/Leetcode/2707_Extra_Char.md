@@ -1,10 +1,12 @@
 ---
-id: 2707
+topic: Leetcode 2707. Extra Characters in a String
+created: 2024-08-15
+updated: 2024-08-15
 title: Extra Characters in a String
 title_slug: extra-characters-in-a-string
+id: 2707
 tags: ['Array', 'String', 'Hash Table', 'Dynamic Programming', 'Trie']
 difficulty: Medium
-created: 2024-08-15
 ---
 [Leetcode 2707. Extra Characters in a String](https://leetcode.com/problems/extra-characters-in-a-string)
 

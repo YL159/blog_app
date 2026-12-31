@@ -1,10 +1,12 @@
 ---
-id: 42
+topic: Leetcode 42. Trapping Rain Water
+created: 2025-10-04
+updated: 2026-10-04
 title: Trapping Rain Water
 title_slug: trapping-rain-water
+id: 42
 tags: ['Array', 'Dynamic Programming', 'Two Pointers', 'Stack', 'Monotonic Stack']
 difficulty: Hard
-created: 2025-10-04
 ---
 [Leetcode 42. Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water)
 

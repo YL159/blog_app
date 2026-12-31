@@ -1,10 +1,12 @@
 ---
-id: 983
+topic: Leetcode 983. Minimum Cost For Tickets
+created: 2024-04-19
+updated: 2024-04-19
 title: Minimum Cost For Tickets
 title_slug: minimum-cost-for-tickets
+id: 983
 tags: ['Array', 'Dynamic Programming']
 difficulty: Medium
-created: 2024-04-19
 ---
 [Leetcode 983. Minimum Cost For Tickets](https://leetcode.com/problems/minimum-cost-for-tickets)
 

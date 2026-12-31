@@ -1,10 +1,12 @@
 ---
-id: 2429
+topic: Leetcode 2429. Minimize XOR
+created: 2025-01-23
+updated: 2025-01-23
 title: Minimize XOR
 title_slug: minimize-xor
+id: 2429
 tags: ['Greedy', 'Bit Manipulation']
 difficulty: Medium
-created: 2025-01-23
 ---
 [Leetcode 2429. Minimize XOR](https://leetcode.com/problems/minimize-xor)
 

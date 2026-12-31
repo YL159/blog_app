@@ -1,10 +1,12 @@
 ---
-id: 230
+topic: Leetcode 230. Kth Smallest Element in a BST
+created: 2024-10-21
+updated: 2024-10-26
 title: Kth Smallest Element in a BST
 title_slug: kth-smallest-element-in-a-bst
+id: 230
 tags: ['Depth-First Search', 'Tree', 'Binary Tree', 'Binary Search Tree']
 difficulty: Medium
-created: 2024-10-21
 ---
 [Leetcode 230. Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst)
 

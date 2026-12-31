@@ -1,10 +1,12 @@
 ---
-id: 2730
+topic: Leetcode 2730. Find the Longest Semi-Repetitive Substring
+created: 2026-03-05
+updated: 2026-03-05
 title: Find the Longest Semi-Repetitive Substring
 title_slug: find-the-longest-semi-repetitive-substring
+id: 2730
 tags: ['String', 'Sliding Window']
 difficulty: Medium
-created: 2026-03-05
 ---
 [Leetcode 2730. Find the Longest Semi-Repetitive Substring](https://leetcode.com/problems/find-the-longest-semi-repetitive-substring)
 

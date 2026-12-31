@@ -1,7 +1,9 @@
 ---
+topic: Palindrome from fragments
+created: 2025-01-13
+updated: 2026-11-10
 title: Palindrome from fragments
 title_slug: palindrome-from-fragments
-created: 2025-01-13
 ---
 Proposed question by myself.
 Given a list of fragment strings containing only lower English letters.

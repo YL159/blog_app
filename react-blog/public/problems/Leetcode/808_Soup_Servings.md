@@ -1,10 +1,12 @@
 ---
-id: 808
+topic: Leetcode 808. Soup Servings
+created: 2025-08-08
+updated: 2026-05-04
 title: Soup Servings
 title_slug: soup-servings
+id: 808
 tags: ['Math', 'Dynamic Programming', 'Probability and Statistics']
 difficulty: Medium
-created: 2025-08-08
 ---
 [Leetcode 808. Soup Servings](https://leetcode.com/problems/soup-servings)
 

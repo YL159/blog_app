@@ -1,7 +1,9 @@
 ---
+topic: Hackerrank - Correlation Sum
+created: 2024-11-12
+updated: 2026-06-17
 title: Correlation Sum
 title_slug: correlation-sum
-created: 2024-11-12
 ---
 Hackerrank
 

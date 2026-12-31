@@ -1,10 +1,12 @@
 ---
-id: 3202
+topic: Leetcode 3202. Find the Maximum Length of Valid Subsequence II
+created: 2025-07-16
+updated: 2025-07-16
 title: Find the Maximum Length of Valid Subsequence II
 title_slug: find-the-maximum-length-of-valid-subsequence-ii
+id: 3202
 tags: ['Array', 'Dynamic Programming']
 difficulty: Medium
-created: 2025-07-16
 ---
 [Leetcode 3202. Find the Maximum Length of Valid Subsequence II](https://leetcode.com/problems/find-the-maximum-length-of-valid-subsequence-ii)
 

@@ -1,10 +1,12 @@
 ---
-id: 1769
+topic: Leetcode 1769. Minimum Number of Operations to Move All Balls to Each Box
+created: 2024-04-10
+updated: 2024-04-10
 title: Minimum Number of Operations to Move All Balls to Each Box
 title_slug: minimum-number-of-operations-to-move-all-balls-to-each-box
+id: 1769
 tags: ['Array', 'String', 'Prefix Sum']
 difficulty: Medium
-created: 2024-04-10
 ---
 [Leetcode 1769. Minimum Number of Operations to Move All Balls to Each Box](https://leetcode.com/problems/minimum-number-of-operations-to-move-all-balls-to-each-box)
 

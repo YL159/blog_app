@@ -1,10 +1,12 @@
 ---
-id: 1219
+topic: Leetcode 1219. Path with Maximum Gold
+created: 2024-06-20
+updated: 2024-06-21
 title: Path with Maximum Gold
 title_slug: path-with-maximum-gold
+id: 1219
 tags: ['Array', 'Matrix', 'Backtracking']
 difficulty: Medium
-created: 2024-06-21
 ---
 [Leetcode 1219. Path with Maximum Gold](https://leetcode.com/problems/path-with-maximum-gold)
 

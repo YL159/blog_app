@@ -1,10 +1,12 @@
 ---
-id: 2454
+topic: Leetcode 2454. Next Greater Element IV
+created: 2025-05-27
+updated: 2025-05-27
 title: Next Greater Element IV
 title_slug: next-greater-element-iv
+id: 2454
 tags: ['Array', 'Sorting', 'Binary Search', 'Heap (Priority Queue)', 'Stack', 'Monotonic Stack']
 difficulty: Hard
-created: 2025-05-27
 ---
 [Leetcode 2454. Next Greater Element IV](https://leetcode.com/problems/next-greater-element-iv)
 

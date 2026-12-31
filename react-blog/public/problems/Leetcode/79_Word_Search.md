@@ -1,10 +1,12 @@
 ---
-id: 79
+topic: Leetcode 79. Word Search
+created: 2024-01-10
+updated: 2026-06-17
 title: Word Search
 title_slug: word-search
+id: 79
 tags: ['Array', 'String', 'Depth-First Search', 'Matrix', 'Backtracking']
 difficulty: Medium
-created: 2024-01-10
 ---
 [Leetcode 79. Word Search](https://leetcode.com/problems/word-search)
 

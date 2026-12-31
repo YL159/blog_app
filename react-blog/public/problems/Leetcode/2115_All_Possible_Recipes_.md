@@ -1,10 +1,12 @@
 ---
-id: 2115
+topic: Leetcode 2115. Find All Possible Recipes from Given Supplies
+created: 2024-12-16
+updated: 2024-12-16
 title: Find All Possible Recipes from Given Supplies
 title_slug: find-all-possible-recipes-from-given-supplies
+id: 2115
 tags: ['Array', 'String', 'Hash Table', 'Graph Theory', 'Topological Sort']
 difficulty: Medium
-created: 2024-12-16
 ---
 [Leetcode 2115. Find All Possible Recipes from Given Supplies](https://leetcode.com/problems/find-all-possible-recipes-from-given-supplies)
 

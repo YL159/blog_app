@@ -1,10 +1,12 @@
 ---
-id: 2096
+topic: Leetcode 2096. Step-By-Step Directions From a Binary Tree Node to Another
+created: 2024-07-11
+updated: 2024-07-11
 title: Step-By-Step Directions From a Binary Tree Node to Another
 title_slug: step-by-step-directions-from-a-binary-tree-node-to-another
+id: 2096
 tags: ['String', 'Depth-First Search', 'Tree', 'Binary Tree']
 difficulty: Medium
-created: 2024-07-12
 ---
 [Leetcode 2096. Step-By-Step Directions From a Binary Tree Node to Another](https://leetcode.com/problems/step-by-step-directions-from-a-binary-tree-node-to-another)
 

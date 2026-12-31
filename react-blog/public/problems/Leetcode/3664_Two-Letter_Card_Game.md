@@ -1,10 +1,12 @@
 ---
-id: 3664
+topic: Leetcode 3664. Two-Letter Card Game
+created: 2025-10-12
+updated: 2025-10-12
 title: Two-Letter Card Game
 title_slug: two-letter-card-game
+id: 3664
 tags: ['Array', 'String', 'Hash Table', 'Counting', 'Enumeration']
 difficulty: Medium
-created: 2025-10-12
 ---
 [Leetcode 3664. Two-Letter Card Game](https://leetcode.com/problems/two-letter-card-game)
 

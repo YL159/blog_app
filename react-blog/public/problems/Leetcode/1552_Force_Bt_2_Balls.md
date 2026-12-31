@@ -1,10 +1,12 @@
 ---
-id: 1552
+topic: Leetcode 1552. Magnetic Force Between Two Balls
+created: 2024-10-19
+updated: 2024-10-19
 title: Magnetic Force Between Two Balls
 title_slug: magnetic-force-between-two-balls
+id: 1552
 tags: ['Array', 'Sorting', 'Binary Search']
 difficulty: Medium
-created: 2024-10-19
 ---
 [Leetcode 1552. Magnetic Force Between Two Balls](https://leetcode.com/problems/magnetic-force-between-two-balls)
 

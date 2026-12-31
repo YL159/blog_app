@@ -1,10 +1,12 @@
 ---
-id: 416
+topic: LeetCode 416. Partition Equal Subset Sum
+created: 2024-01-16
+updated: 2026-06-17
 title: Partition Equal Subset Sum
 title_slug: partition-equal-subset-sum
+id: 416
 tags: ['Array', 'Dynamic Programming']
 difficulty: Medium
-created: 2024-01-16
 ---
 [LeetCode 416. Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum)
 

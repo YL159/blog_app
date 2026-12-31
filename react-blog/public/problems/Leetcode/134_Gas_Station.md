@@ -1,10 +1,12 @@
 ---
-id: 134
+topic: Leetcode 134. Gas Station
+created: 2024-02-07
+updated: 2026-09-01
 title: Gas Station
 title_slug: gas-station
+id: 134
 tags: ['Array', 'Greedy']
 difficulty: Medium
-created: 2024-02-07
 ---
 [Leetcode 134. Gas Station](https://leetcode.com/problems/gas-station)
 

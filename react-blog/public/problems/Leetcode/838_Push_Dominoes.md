@@ -1,10 +1,12 @@
 ---
-id: 838
+topic: Leetcode 838. Push Dominoes
+created: 2025-05-02
+updated: 2025-05-02
 title: Push Dominoes
 title_slug: push-dominoes
+id: 838
 tags: ['String', 'Dynamic Programming', 'Two Pointers']
 difficulty: Medium
-created: 2025-05-02
 ---
 [Leetcode 838. Push Dominoes](https://leetcode.com/problems/push-dominoes)
 

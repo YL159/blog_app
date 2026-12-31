@@ -1,10 +1,12 @@
 ---
-id: 919
+topic: Leetcode 919. Complete Binary Tree Inserter
+created: 2024-10-22
+updated: 2026-10-04
 title: Complete Binary Tree Inserter
 title_slug: complete-binary-tree-inserter
+id: 919
 tags: ['Tree', 'Breadth-First Search', 'Binary Tree', 'Design']
 difficulty: Medium
-created: 2024-10-22
 ---
 [Leetcode 919. Complete Binary Tree Inserter](https://leetcode.com/problems/complete-binary-tree-inserter)
 

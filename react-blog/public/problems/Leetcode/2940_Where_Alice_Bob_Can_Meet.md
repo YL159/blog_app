@@ -1,10 +1,12 @@
 ---
-id: 2940
+topic: Leetcode 2940. Find Building Where Alice and Bob Can Meet
+created: 2024-12-22
+updated: 2024-12-22
 title: Find Building Where Alice and Bob Can Meet
 title_slug: find-building-where-alice-and-bob-can-meet
+id: 2940
 tags: ['Array', 'Binary Search', 'Heap (Priority Queue)', 'Stack', 'Segment Tree', 'Monotonic Stack', 'Binary Indexed Tree']
 difficulty: Hard
-created: 2024-12-22
 ---
 [Leetcode 2940. Find Building Where Alice and Bob Can Meet](https://leetcode.com/problems/find-building-where-alice-and-bob-can-meet)
 

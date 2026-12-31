@@ -1,10 +1,12 @@
 ---
-id: 2402
+topic: Leetcode 2402. Meeting Rooms III
+created: 2026-11-08
+updated: 2026-11-09
 title: Meeting Rooms III
 title_slug: meeting-rooms-iii
+id: 2402
 tags: ['Array', 'Hash Table', 'Sorting', 'Heap (Priority Queue)', 'Simulation']
 difficulty: Hard
-created: 2026-11-08
 ---
 [Leetcode 2402. Meeting Rooms III](https://leetcode.com/problems/meeting-rooms-iii)
 

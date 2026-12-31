@@ -1,10 +1,12 @@
 ---
-id: 1477
+topic: Leetcode 1477. Find Two Non-overlapping Sub-arrays Each With Target Sum
+created: 2025-06-08
+updated: 2026-09-16
 title: Find Two Non-overlapping Sub-arrays Each With Target Sum
 title_slug: find-two-non-overlapping-sub-arrays-each-with-target-sum
+id: 1477
 tags: ['Array', 'Hash Table', 'Dynamic Programming', 'Binary Search', 'Sliding Window']
 difficulty: Medium
-created: 2025-06-08
 ---
 [Leetcode 1477. Find Two Non-overlapping Sub-arrays Each With Target Sum](https://leetcode.com/problems/find-two-non-overlapping-sub-arrays-each-with-target-sum)
 

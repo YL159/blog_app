@@ -1,10 +1,12 @@
 ---
-id: 239
+topic: Leetcode 239. Sliding Window Maximum
+created: 2024-01-29
+updated: 2024-01-29
 title: Sliding Window Maximum
 title_slug: sliding-window-maximum
+id: 239
 tags: ['Array', 'Heap (Priority Queue)', 'Sliding Window', 'Queue', 'Monotonic Queue']
 difficulty: Hard
-created: 2024-01-29
 ---
 [Leetcode 239. Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum)
 

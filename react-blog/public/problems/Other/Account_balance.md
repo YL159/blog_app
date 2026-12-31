@@ -1,7 +1,9 @@
 ---
+topic: Codility - Account Balance of a Year
+created: 2026-10-30
+updated: 2026-10-30
 title: Account Balance of a Year
 title_slug: account-balance-of-a-year
-created: 2026-10-30
 ---
 Codility
 

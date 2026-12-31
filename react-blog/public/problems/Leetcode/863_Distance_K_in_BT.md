@@ -1,10 +1,12 @@
 ---
-id: 863
+topic: Leetcode 863. All Nodes Distance K in Binary Tree
+created: 2024-05-08
+updated: 2024-05-08
 title: All Nodes Distance K in Binary Tree
 title_slug: all-nodes-distance-k-in-binary-tree
+id: 863
 tags: ['Hash Table', 'Depth-First Search', 'Tree', 'Breadth-First Search', 'Binary Tree']
 difficulty: Medium
-created: 2024-05-08
 ---
 [Leetcode 863. All Nodes Distance K in Binary Tree](https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree)
 

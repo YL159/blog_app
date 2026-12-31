@@ -1,10 +1,12 @@
 ---
-id: 1248
+topic: Leetcode 1248. Count Number of Nice Subarrays
+created: 2024-05-03
+updated: 2024-05-03
 title: Count Number of Nice Subarrays
 title_slug: count-number-of-nice-subarrays
+id: 1248
 tags: ['Array', 'Hash Table', 'Math', 'Prefix Sum', 'Sliding Window']
 difficulty: Medium
-created: 2024-05-03
 ---
 [Leetcode 1248. Count Number of Nice Subarrays](https://leetcode.com/problems/count-number-of-nice-subarrays)
 

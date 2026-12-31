@@ -1,10 +1,12 @@
 ---
-id: 309
+topic: Leetcode 309. Best Time to Buy and Sell Stock with Cooldown
+created: 2024-08-13
+updated: 2024-08-13
 title: Best Time to Buy and Sell Stock with Cooldown
 title_slug: best-time-to-buy-and-sell-stock-with-cooldown
+id: 309
 tags: ['Array', 'Dynamic Programming']
 difficulty: Medium
-created: 2024-08-13
 ---
 [Leetcode 309. Best Time to Buy and Sell Stock with Cooldown](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown)
 

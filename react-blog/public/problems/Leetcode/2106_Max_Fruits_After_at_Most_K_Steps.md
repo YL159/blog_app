@@ -1,10 +1,12 @@
 ---
-id: 2106
+topic: Leetcode 2106. Maximum Fruits Harvested After at Most K Steps
+created: 2025-08-10
+updated: 2025-08-10
 title: Maximum Fruits Harvested After at Most K Steps
 title_slug: maximum-fruits-harvested-after-at-most-k-steps
+id: 2106
 tags: ['Array', 'Binary Search', 'Prefix Sum', 'Sliding Window']
 difficulty: Hard
-created: 2025-08-10
 ---
 [Leetcode 2106. Maximum Fruits Harvested After at Most K Steps](https://leetcode.com/problems/maximum-fruits-harvested-after-at-most-k-steps)
 

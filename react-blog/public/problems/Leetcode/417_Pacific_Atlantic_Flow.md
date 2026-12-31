@@ -1,10 +1,12 @@
 ---
-id: 417
+topic: Leetcode 417. Pacific Atlantic Water Flow
+created: 2024-11-13
+updated: 2025-10-04
 title: Pacific Atlantic Water Flow
 title_slug: pacific-atlantic-water-flow
+id: 417
 tags: ['Array', 'Depth-First Search', 'Matrix', 'Breadth-First Search']
 difficulty: Medium
-created: 2024-11-13
 ---
 [Leetcode 417. Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow)
 

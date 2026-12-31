@@ -1,10 +1,12 @@
 ---
-id: 1638
+topic: Leetcode 1638. Count Substrings That Differ by One Character
+created: 2025-01-23
+updated: 2026-12-04
 title: Count Substrings That Differ by One Character
 title_slug: count-substrings-that-differ-by-one-character
+id: 1638
 tags: ['String', 'Hash Table', 'Dynamic Programming', 'Enumeration']
 difficulty: Medium
-created: 2025-01-23
 ---
 [Leetcode 1638. Count Substrings That Differ by One Character](https://leetcode.com/problems/count-substrings-that-differ-by-one-character)
 

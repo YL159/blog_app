@@ -1,10 +1,12 @@
 ---
-id: 410
+topic: Leetcode 410. Split Array Largest Sum
+created: 2025-08-11
+updated: 2025-08-11
 title: Split Array Largest Sum
 title_slug: split-array-largest-sum
+id: 410
 tags: ['Array', 'Dynamic Programming', 'Greedy', 'Binary Search', 'Prefix Sum']
 difficulty: Hard
-created: 2025-08-11
 ---
 [Leetcode 410. Split Array Largest Sum](https://leetcode.com/problems/split-array-largest-sum)
 

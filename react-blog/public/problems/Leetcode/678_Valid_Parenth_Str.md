@@ -1,10 +1,12 @@
 ---
-id: 678
+topic: Leetcode 678. Valid Parenthesis String
+created: 2026-10-04
+updated: 2026-10-04
 title: Valid Parenthesis String
 title_slug: valid-parenthesis-string
+id: 678
 tags: ['String', 'Dynamic Programming', 'Greedy', 'Stack']
 difficulty: Medium
-created: 2026-10-04
 ---
 [Leetcode 678. Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string)
 

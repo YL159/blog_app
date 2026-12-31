@@ -1,10 +1,12 @@
 ---
-id: 2845
+topic: Leetcode 2845. Count of Interesting Subarrays
+created: 2025-04-25
+updated: 2025-04-29
 title: Count of Interesting Subarrays
 title_slug: count-of-interesting-subarrays
+id: 2845
 tags: ['Array', 'Hash Table', 'Prefix Sum']
 difficulty: Medium
-created: 2025-04-25
 ---
 [Leetcode 2845. Count of Interesting Subarrays](https://leetcode.com/problems/count-of-interesting-subarrays)
 

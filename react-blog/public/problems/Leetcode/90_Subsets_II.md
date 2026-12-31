@@ -1,10 +1,12 @@
 ---
-id: 90
+topic: Leetcode 90. Subsets II
+created: 2026-03-13
+updated: 2026-03-13
 title: Subsets II
 title_slug: subsets-ii
+id: 90
 tags: ['Array', 'Bit Manipulation', 'Backtracking']
 difficulty: Medium
-created: 2026-03-13
 ---
 [Leetcode 90. Subsets II](https://leetcode.com/problems/subsets-ii)
 

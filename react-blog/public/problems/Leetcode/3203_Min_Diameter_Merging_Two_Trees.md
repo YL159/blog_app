@@ -1,10 +1,12 @@
 ---
-id: 3203
+topic: Leetcode 3203. Find Minimum Diameter After Merging Two Trees
+created: 2024-12-05
+updated: 2024-12-05
 title: Find Minimum Diameter After Merging Two Trees
 title_slug: find-minimum-diameter-after-merging-two-trees
+id: 3203
 tags: ['Depth-First Search', 'Tree', 'Breadth-First Search', 'Graph Theory']
 difficulty: Hard
-created: 2024-12-05
 ---
 [Leetcode 3203. Find Minimum Diameter After Merging Two Trees](https://leetcode.com/problems/find-minimum-diameter-after-merging-two-trees)
 

@@ -1,10 +1,12 @@
 ---
-id: 329
+topic: Leetcode 329. Longest Increasing Path in a Matrix
+created: 2024-10-24
+updated: 2026-09-10
 title: Longest Increasing Path in a Matrix
 title_slug: longest-increasing-path-in-a-matrix
+id: 329
 tags: ['Array', 'Dynamic Programming', 'Depth-First Search', 'Matrix', 'Breadth-First Search', 'Graph Theory', 'Memoization', 'Topological Sort']
 difficulty: Hard
-created: 2024-10-25
 ---
 [Leetcode 329. Longest Increasing Path in a Matrix](https://leetcode.com/problems/longest-increasing-path-in-a-matrix)
 

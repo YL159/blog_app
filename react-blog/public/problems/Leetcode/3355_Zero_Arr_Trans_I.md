@@ -1,10 +1,12 @@
 ---
-id: 3355
+topic: Leetcode 3355. Zero Array Transformation I
+created: 2025-05-19
+updated: 2025-05-19
 title: Zero Array Transformation I
 title_slug: zero-array-transformation-i
+id: 3355
 tags: ['Array', 'Prefix Sum']
 difficulty: Medium
-created: 2025-05-19
 ---
 [Leetcode 3355. Zero Array Transformation I](https://leetcode.com/problems/zero-array-transformation-i)
 

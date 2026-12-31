@@ -1,10 +1,12 @@
 ---
-id: 2516
+topic: Leetcode 2516. Take K of Each Character From Left and Right
+created: 2024-11-24
+updated: 2024-11-24
 title: Take K of Each Character From Left and Right
 title_slug: take-k-of-each-character-from-left-and-right
+id: 2516
 tags: ['String', 'Hash Table', 'Sliding Window']
 difficulty: Medium
-created: 2024-11-24
 ---
 [Leetcode 2516. Take K of Each Character From Left and Right](https://leetcode.com/problems/take-k-of-each-character-from-left-and-right)
 

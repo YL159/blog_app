@@ -1,10 +1,12 @@
 ---
-id: 1376
+topic: Leetcode 1376. Time Needed to Inform All Employees
+created: 2024-07-06
+updated: 2024-07-06
 title: Time Needed to Inform All Employees
 title_slug: time-needed-to-inform-all-employees
+id: 1376
 tags: ['Depth-First Search', 'Tree', 'Breadth-First Search']
 difficulty: Medium
-created: 2024-07-06
 ---
 [Leetcode 1376. Time Needed to Inform All Employees](https://leetcode.com/problems/time-needed-to-inform-all-employees)
 

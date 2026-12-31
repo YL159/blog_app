@@ -1,10 +1,12 @@
 ---
-id: 82
+topic: LeetCode 82. Remove Duplicates from Sorted List II
+created: 2024-01-14
+updated: 2026-06-17
 title: Remove Duplicates from Sorted List II
 title_slug: remove-duplicates-from-sorted-list-ii
+id: 82
 tags: ['Two Pointers', 'Linked List']
 difficulty: Medium
-created: 2024-01-14
 ---
 [LeetCode 82. Remove Duplicates from Sorted List II](https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii)
 

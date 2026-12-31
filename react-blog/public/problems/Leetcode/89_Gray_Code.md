@@ -1,10 +1,12 @@
 ---
-id: 89
+topic: Leetcode 89. Gray Code
+created: 2025-11-17
+updated: 2025-11-17
 title: Gray Code
 title_slug: gray-code
+id: 89
 tags: ['Math', 'Bit Manipulation', 'Backtracking']
 difficulty: Medium
-created: 2025-11-17
 ---
 [Leetcode 89. Gray Code](https://leetcode.com/problems/gray-code)
 

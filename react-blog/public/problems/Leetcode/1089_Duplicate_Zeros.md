@@ -1,10 +1,12 @@
 ---
-id: 1089
+topic: Leetcode 1089. Duplicate Zeros
+created: 2025-05-19
+updated: 2025-05-19
 title: Duplicate Zeros
 title_slug: duplicate-zeros
+id: 1089
 tags: ['Array', 'Two Pointers']
 difficulty: Easy
-created: 2025-05-19
 ---
 [Leetcode 1089. Duplicate Zeros](https://leetcode.com/problems/duplicate-zeros)
 

@@ -1,10 +1,12 @@
 ---
-id: 407
+topic: Leetcode 407. Trapping Rain Water II
+created: 2025-10-04
+updated: 2026-10-04
 title: Trapping Rain Water II
 title_slug: trapping-rain-water-ii
+id: 407
 tags: ['Array', 'Matrix', 'Breadth-First Search', 'Heap (Priority Queue)']
 difficulty: Hard
-created: 2025-10-04
 ---
 [Leetcode 407. Trapping Rain Water II](https://leetcode.com/problems/trapping-rain-water-ii)
 

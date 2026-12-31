@@ -1,10 +1,12 @@
 ---
-id: 1530
+topic: Leetcode 1530. Number of Good Leaf Nodes Pairs
+created: 2024-07-05
+updated: 2024-07-05
 title: Number of Good Leaf Nodes Pairs
 title_slug: number-of-good-leaf-nodes-pairs
+id: 1530
 tags: ['Depth-First Search', 'Tree', 'Binary Tree']
 difficulty: Medium
-created: 2024-07-05
 ---
 [Leetcode 1530. Number of Good Leaf Nodes Pairs](https://leetcode.com/problems/number-of-good-leaf-nodes-pairs)
 

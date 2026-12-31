@@ -1,10 +1,12 @@
 ---
-id: 992
+topic: Leetcode 992. Subarrays with K Different Integers
+created: 2025-03-10
+updated: 2025-03-10
 title: Subarrays with K Different Integers
 title_slug: subarrays-with-k-different-integers
+id: 992
 tags: ['Array', 'Hash Table', 'Counting', 'Sliding Window']
 difficulty: Hard
-created: 2025-03-10
 ---
 [Leetcode 992. Subarrays with K Different Integers](https://leetcode.com/problems/subarrays-with-k-different-integers)
 

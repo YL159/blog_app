@@ -1,10 +1,12 @@
 ---
-id: 1840
+topic: Leetcode 1840. Maximum Building Height
+created: 2026-06-20
+updated: 2026-06-20
 title: Maximum Building Height
 title_slug: maximum-building-height
+id: 1840
 tags: ['Array', 'Math', 'Sorting']
 difficulty: Hard
-created: 2026-06-20
 ---
 [Leetcode 1840. Maximum Building Height](https://leetcode.com/problems/maximum-building-height)
 

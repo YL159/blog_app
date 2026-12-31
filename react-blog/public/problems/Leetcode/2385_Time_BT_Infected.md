@@ -1,10 +1,12 @@
 ---
-id: 2385
+topic: Leetcode 2385. Amount of Time for Binary Tree to Be Infected
+created: 2024-06-24
+updated: 2024-06-24
 title: Amount of Time for Binary Tree to Be Infected
 title_slug: amount-of-time-for-binary-tree-to-be-infected
+id: 2385
 tags: ['Hash Table', 'Depth-First Search', 'Tree', 'Breadth-First Search', 'Binary Tree']
 difficulty: Medium
-created: 2024-06-24
 ---
 [Leetcode 2385. Amount of Time for Binary Tree to Be Infected](https://leetcode.com/problems/amount-of-time-for-binary-tree-to-be-infected)
 

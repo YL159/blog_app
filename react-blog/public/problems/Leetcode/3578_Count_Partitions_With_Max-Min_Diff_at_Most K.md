@@ -1,10 +1,12 @@
 ---
-id: 3578
+topic: Leetcode 3578. Count Partitions With Max-Min Difference at Most K
+created: 2025-12-09
+updated: 2026-06-17
 title: Count Partitions With Max-Min Difference at Most K
 title_slug: count-partitions-with-max-min-difference-at-most-k
+id: 3578
 tags: ['Array', 'Dynamic Programming', 'Prefix Sum', 'Sliding Window', 'Queue', 'Monotonic Queue']
 difficulty: Medium
-created: 2025-12-09
 ---
 [Leetcode 3578. Count Partitions With Max-Min Difference at Most K](https://leetcode.com/problems/count-partitions-with-max-min-difference-at-most-k)
 

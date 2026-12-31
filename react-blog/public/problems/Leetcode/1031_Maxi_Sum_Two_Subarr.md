@@ -1,10 +1,12 @@
 ---
-id: 1031
+topic: Leetcode 1031. Maximum Sum of Two Non-Overlapping Subarrays
+created: 2024-08-04
+updated: 2025-04-02
 title: Maximum Sum of Two Non-Overlapping Subarrays
 title_slug: maximum-sum-of-two-non-overlapping-subarrays
+id: 1031
 tags: ['Array', 'Dynamic Programming', 'Sliding Window']
 difficulty: Medium
-created: 2024-08-04
 ---
 [Leetcode 1031. Maximum Sum of Two Non-Overlapping Subarrays](https://leetcode.com/problems/maximum-sum-of-two-non-overlapping-subarrays)
 

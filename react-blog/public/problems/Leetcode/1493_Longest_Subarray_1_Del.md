@@ -1,10 +1,12 @@
 ---
-id: 1493
+topic: Leetcode 1493. Longest Subarray of 1's After Deleting One Element
+created: 2024-01-22
+updated: 2025-09-02
 title: Longest Subarray of 1's After Deleting One Element
 title_slug: longest-subarray-of-1s-after-deleting-one-element
+id: 1493
 tags: ['Array', 'Dynamic Programming', 'Sliding Window']
 difficulty: Medium
-created: 2024-01-22
 ---
 [Leetcode 1493. Longest Subarray of 1's After Deleting One Element](https://leetcode.com/problems/longest-subarray-of-1s-after-deleting-one-element)
 

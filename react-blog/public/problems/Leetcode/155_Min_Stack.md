@@ -1,10 +1,12 @@
 ---
-id: 155
+topic: Leetcode 155. Min Stack
+created: 2024-01-29
+updated: 2025-11-05
 title: Min Stack
 title_slug: min-stack
+id: 155
 tags: ['Stack', 'Design']
 difficulty: Medium
-created: 2024-01-29
 ---
 [Leetcode 155. Min Stack](https://leetcode.com/problems/min-stack)
 

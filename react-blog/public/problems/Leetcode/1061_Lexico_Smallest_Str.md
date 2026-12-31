@@ -1,10 +1,12 @@
 ---
-id: 1061
+topic: Leetcode 1061. Lexicographically Smallest Equivalent String
+created: 2024-10-07
+updated: 2024-10-07
 title: Lexicographically Smallest Equivalent String
 title_slug: lexicographically-smallest-equivalent-string
+id: 1061
 tags: ['String', 'Union-Find']
 difficulty: Medium
-created: 2024-10-07
 ---
 [Leetcode 1061. Lexicographically Smallest Equivalent String](https://leetcode.com/problems/lexicographically-smallest-equivalent-string)
 

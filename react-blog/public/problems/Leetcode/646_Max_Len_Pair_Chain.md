@@ -1,10 +1,12 @@
 ---
-id: 646
+topic: Leetcode 646. Maximum Length of Pair Chain
+created: 2024-07-28
+updated: 2025-02-04
 title: Maximum Length of Pair Chain
 title_slug: maximum-length-of-pair-chain
+id: 646
 tags: ['Array', 'Dynamic Programming', 'Sorting', 'Greedy']
 difficulty: Medium
-created: 2024-07-28
 ---
 [Leetcode 646. Maximum Length of Pair Chain](https://leetcode.com/problems/maximum-length-of-pair-chain)
 

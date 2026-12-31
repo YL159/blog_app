@@ -1,10 +1,12 @@
 ---
-id: 940
+topic: Leetcode 940. Distinct Subsequences II
+created: 2025-07-04
+updated: 2026-10-04
 title: Distinct Subsequences II
 title_slug: distinct-subsequences-ii
+id: 940
 tags: ['String', 'Dynamic Programming']
 difficulty: Hard
-created: 2025-07-04
 ---
 [Leetcode 940. Distinct Subsequences II](https://leetcode.com/problems/distinct-subsequences-ii)
 

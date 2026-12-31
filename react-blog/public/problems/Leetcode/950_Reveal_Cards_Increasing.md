@@ -1,10 +1,12 @@
 ---
-id: 950
+topic: Leetcode 950. Reveal Cards In Increasing Order
+created: 2024-04-22
+updated: 2026-09-01
 title: Reveal Cards In Increasing Order
 title_slug: reveal-cards-in-increasing-order
+id: 950
 tags: ['Array', 'Sorting', 'Simulation', 'Queue']
 difficulty: Medium
-created: 2024-04-22
 ---
 [Leetcode 950. Reveal Cards In Increasing Order](https://leetcode.com/problems/reveal-cards-in-increasing-order)
 

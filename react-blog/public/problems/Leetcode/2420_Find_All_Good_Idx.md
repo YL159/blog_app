@@ -1,10 +1,12 @@
 ---
-id: 2420
+topic: Leetcode 2420. Find All Good Indices
+created: 2025-05-29
+updated: 2025-05-29
 title: Find All Good Indices
 title_slug: find-all-good-indices
+id: 2420
 tags: ['Array', 'Dynamic Programming', 'Prefix Sum']
 difficulty: Medium
-created: 2025-05-29
 ---
 [Leetcode 2420. Find All Good Indices](https://leetcode.com/problems/find-all-good-indices)
 

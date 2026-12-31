@@ -1,10 +1,12 @@
 ---
-id: 2342
+topic: Leetcode 2342. Max Sum of a Pair With Equal Sum of Digits
+created: 2024-12-04
+updated: 2024-12-04
 title: Max Sum of a Pair With Equal Sum of Digits
 title_slug: max-sum-of-a-pair-with-equal-sum-of-digits
+id: 2342
 tags: ['Array', 'Hash Table', 'Sorting', 'Heap (Priority Queue)']
 difficulty: Medium
-created: 2024-12-04
 ---
 [Leetcode 2342. Max Sum of a Pair With Equal Sum of Digits](https://leetcode.com/problems/max-sum-of-a-pair-with-equal-sum-of-digits)
 

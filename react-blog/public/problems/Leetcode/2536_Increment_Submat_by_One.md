@@ -1,10 +1,12 @@
 ---
-id: 2536
+topic: Leetcode 2536. Increment Submatrices by One
+created: 2025-03-10
+updated: 2025-11-13
 title: Increment Submatrices by One
 title_slug: increment-submatrices-by-one
+id: 2536
 tags: ['Array', 'Matrix', 'Prefix Sum']
 difficulty: Medium
-created: 2025-03-10
 ---
 [Leetcode 2536. Increment Submatrices by One](https://leetcode.com/problems/increment-submatrices-by-one)
 

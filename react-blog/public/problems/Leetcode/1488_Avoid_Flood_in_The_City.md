@@ -1,10 +1,12 @@
 ---
-id: 1488
+topic: Leetcode 1488. Avoid Flood in The City
+created: 2025-12-13
+updated: 2025-12-13
 title: Avoid Flood in The City
 title_slug: avoid-flood-in-the-city
+id: 1488
 tags: ['Array', 'Hash Table', 'Greedy', 'Binary Search', 'Heap (Priority Queue)']
 difficulty: Medium
-created: 2025-12-13
 ---
 [Leetcode 1488. Avoid Flood in The City](https://leetcode.com/problems/avoid-flood-in-the-city)
 

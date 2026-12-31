@@ -1,10 +1,12 @@
 ---
-id: 3542
+topic: Leetcode 3542. Minimum Operations to Convert All Elements to Zero
+created: 2025-11-09
+updated: 2025-11-09
 title: Minimum Operations to Convert All Elements to Zero
 title_slug: minimum-operations-to-convert-all-elements-to-zero
+id: 3542
 tags: ['Array', 'Hash Table', 'Greedy', 'Stack', 'Monotonic Stack']
 difficulty: Medium
-created: 2025-11-09
 ---
 [Leetcode 3542. Minimum Operations to Convert All Elements to Zero](https://leetcode.com/problems/minimum-operations-to-convert-all-elements-to-zero)
 

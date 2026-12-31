@@ -1,10 +1,12 @@
 ---
-id: 1749
+topic: Leetcode 1749. Maximum Absolute Sum of Any Subarray
+created: 2024-07-28
+updated: 2025-02-25
 title: Maximum Absolute Sum of Any Subarray
 title_slug: maximum-absolute-sum-of-any-subarray
+id: 1749
 tags: ['Array', 'Dynamic Programming']
 difficulty: Medium
-created: 2024-07-28
 ---
 [Leetcode 1749. Maximum Absolute Sum of Any Subarray](https://leetcode.com/problems/maximum-absolute-sum-of-any-subarray)
 

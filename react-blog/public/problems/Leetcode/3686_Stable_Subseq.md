@@ -1,10 +1,12 @@
 ---
-id: 3686
+topic: Leetcode 3686. Number of Stable Subsequences
+created: 2025-09-16
+updated: 2025-09-16
 title: Number of Stable Subsequences
 title_slug: number-of-stable-subsequences
+id: 3686
 tags: ['Array', 'Dynamic Programming']
 difficulty: Hard
-created: 2025-09-16
 ---
 [Leetcode 3686. Number of Stable Subsequences](https://leetcode.com/problems/number-of-stable-subsequences)
 

@@ -1,10 +1,12 @@
 ---
-id: 1871
+topic: Leetcode 1871. Jump Game VII
+created: 2026-05-04
+updated: 2026-05-04
 title: Jump Game VII
 title_slug: jump-game-vii
+id: 1871
 tags: ['String', 'Dynamic Programming', 'Prefix Sum', 'Sliding Window']
 difficulty: Medium
-created: 2026-05-04
 ---
 [Leetcode 1871. Jump Game VII](https://leetcode.com/problems/jump-game-vii)
 

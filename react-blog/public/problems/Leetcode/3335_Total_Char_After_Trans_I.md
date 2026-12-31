@@ -1,10 +1,12 @@
 ---
-id: 3335
+topic: Leetcode 3335. Total Characters in String After Transformations I
+created: 2025-05-13
+updated: 2026-10-04
 title: Total Characters in String After Transformations I
 title_slug: total-characters-in-string-after-transformations-i
+id: 3335
 tags: ['String', 'Hash Table', 'Math', 'Dynamic Programming', 'Counting']
 difficulty: Medium
-created: 2025-05-13
 ---
 [Leetcode 3335. Total Characters in String After Transformations I](https://leetcode.com/problems/total-characters-in-string-after-transformations-i)
 

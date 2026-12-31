@@ -1,10 +1,12 @@
 ---
-id: 834
+topic: Leetcode 834. Sum of Distances in Tree
+created: 2024-07-18
+updated: 2024-07-18
 title: Sum of Distances in Tree
 title_slug: sum-of-distances-in-tree
+id: 834
 tags: ['Dynamic Programming', 'Depth-First Search', 'Tree', 'Graph Theory']
 difficulty: Hard
-created: 2024-07-18
 ---
 [Leetcode 834. Sum of Distances in Tree](https://leetcode.com/problems/sum-of-distances-in-tree)
 

@@ -1,10 +1,12 @@
 ---
-id: 3408
+topic: Leetcode 3408. Design Task Manager
+created: 2025-09-17
+updated: 2025-09-18
 title: Design Task Manager
 title_slug: design-task-manager
+id: 3408
 tags: ['Hash Table', 'Heap (Priority Queue)', 'Design', 'Ordered Set']
 difficulty: Medium
-created: 2025-09-17
 ---
 [Leetcode 3408. Design Task Manager](https://leetcode.com/problems/design-task-manager)
 

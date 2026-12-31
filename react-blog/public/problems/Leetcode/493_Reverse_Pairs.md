@@ -1,10 +1,12 @@
 ---
-id: 493
+topic: Leetcode 493. Reverse Pairs
+created: 2026-03-02
+updated: 2026-10-04
 title: Reverse Pairs
 title_slug: reverse-pairs
+id: 493
 tags: ['Array', 'Binary Search', 'Segment Tree', 'Ordered Set', 'Divide and Conquer', 'Binary Indexed Tree', 'Merge Sort']
 difficulty: Hard
-created: 2026-03-02
 ---
 [Leetcode 493. Reverse Pairs](https://leetcode.com/problems/reverse-pairs)
 

@@ -1,10 +1,12 @@
 ---
-id: 3286
+topic: Leetcode 3286. Find a Safe Walk Through a Grid
+created: 2026-07-02
+updated: 2026-07-02
 title: Find a Safe Walk Through a Grid
 title_slug: find-a-safe-walk-through-a-grid
+id: 3286
 tags: ['Array', 'Matrix', 'Breadth-First Search', 'Heap (Priority Queue)', 'Graph Theory', 'Shortest Path']
 difficulty: Medium
-created: 2026-07-02
 ---
 [Leetcode 3286. Find a Safe Walk Through a Grid](https://leetcode.com/problems/find-a-safe-walk-through-a-grid)
 

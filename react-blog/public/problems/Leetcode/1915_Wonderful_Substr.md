@@ -1,10 +1,12 @@
 ---
-id: 1915
+topic: Leetcode 1915. Number of Wonderful Substrings
+created: 2024-11-28
+updated: 2024-11-28
 title: Number of Wonderful Substrings
 title_slug: number-of-wonderful-substrings
+id: 1915
 tags: ['String', 'Hash Table', 'Bit Manipulation', 'Prefix Sum']
 difficulty: Medium
-created: 2024-11-28
 ---
 [Leetcode 1915. Number of Wonderful Substrings](https://leetcode.com/problems/number-of-wonderful-substrings)
 

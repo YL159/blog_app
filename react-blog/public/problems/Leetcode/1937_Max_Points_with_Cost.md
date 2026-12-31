@@ -1,10 +1,12 @@
 ---
-id: 1937
+topic: Leetcode 1937. Maximum Number of Points with Cost
+created: 2026-01-25
+updated: 2026-01-25
 title: Maximum Number of Points with Cost
 title_slug: maximum-number-of-points-with-cost
+id: 1937
 tags: ['Array', 'Dynamic Programming', 'Matrix']
 difficulty: Medium
-created: 2026-01-25
 ---
 [Leetcode 1937. Maximum Number of Points with Cost](https://leetcode.com/problems/maximum-number-of-points-with-cost)
 

@@ -1,10 +1,12 @@
 ---
-id: 450
+topic: Leetcode 450. Delete Node in a BST
+created: 2024-11-19
+updated: 2024-12-22
 title: Delete Node in a BST
 title_slug: delete-node-in-a-bst
+id: 450
 tags: ['Tree', 'Binary Tree', 'Binary Search Tree']
 difficulty: Medium
-created: 2024-11-19
 ---
 [Leetcode 450. Delete Node in a BST](https://leetcode.com/problems/delete-node-in-a-bst)
 

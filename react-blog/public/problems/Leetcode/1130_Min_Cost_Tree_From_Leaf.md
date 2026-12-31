@@ -1,10 +1,12 @@
 ---
-id: 1130
+topic: Leetcode 1130. Minimum Cost Tree From Leaf Values
+created: 2024-04-21
+updated: 2026-06-17
 title: Minimum Cost Tree From Leaf Values
 title_slug: minimum-cost-tree-from-leaf-values
+id: 1130
 tags: ['Array', 'Dynamic Programming', 'Greedy', 'Stack', 'Monotonic Stack']
 difficulty: Medium
-created: 2024-04-21
 ---
 [Leetcode 1130. Minimum Cost Tree From Leaf Values](https://leetcode.com/problems/minimum-cost-tree-from-leaf-values)
 

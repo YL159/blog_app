@@ -1,10 +1,12 @@
 ---
-id: 1358
+topic: leetcode 1358. Number of Substrings Containing All Three Characters
+created: 2024-05-16
+updated: 2026-06-29
 title: Number of Substrings Containing All Three Characters
 title_slug: number-of-substrings-containing-all-three-characters
+id: 1358
 tags: ['String', 'Hash Table', 'Sliding Window']
 difficulty: Medium
-created: 2024-05-16
 ---
 [leetcode 1358. Number of Substrings Containing All Three Characters](https://leetcode.com/problems/number-of-substrings-containing-all-three-characters)
 

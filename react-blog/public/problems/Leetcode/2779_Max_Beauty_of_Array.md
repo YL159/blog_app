@@ -1,10 +1,12 @@
 ---
-id: 2779
+topic: Leetcode 2779. Maximum Beauty of an Array After Applying Operation
+created: 2024-12-11
+updated: 2024-12-11
 title: Maximum Beauty of an Array After Applying Operation
 title_slug: maximum-beauty-of-an-array-after-applying-operation
+id: 2779
 tags: ['Array', 'Sorting', 'Binary Search', 'Sliding Window']
 difficulty: Medium
-created: 2024-12-11
 ---
 [Leetcode 2779. Maximum Beauty of an Array After Applying Operation](https://leetcode.com/problems/maximum-beauty-of-an-array-after-applying-operation)
 

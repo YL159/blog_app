@@ -1,10 +1,12 @@
 ---
-id: 2901
+topic: Leetcode 2901. Longest Unequal Adjacent Groups Subsequence II
+created: 2025-05-15
+updated: 2025-05-15
 title: Longest Unequal Adjacent Groups Subsequence II
 title_slug: longest-unequal-adjacent-groups-subsequence-ii
+id: 2901
 tags: ['Array', 'String', 'Dynamic Programming']
 difficulty: Medium
-created: 2025-05-15
 ---
 [Leetcode 2901. Longest Unequal Adjacent Groups Subsequence II](https://leetcode.com/problems/longest-unequal-adjacent-groups-subsequence-ii)
 

@@ -1,10 +1,12 @@
 ---
-id: 2564
+topic: Leetcode 2564. Substring XOR Queries
+created: 2025-01-07
+updated: 2025-01-07
 title: Substring XOR Queries
 title_slug: substring-xor-queries
+id: 2564
 tags: ['Array', 'String', 'Hash Table', 'Bit Manipulation']
 difficulty: Medium
-created: 2025-01-07
 ---
 [Leetcode 2564. Substring XOR Queries](https://leetcode.com/problems/substring-xor-queries)
 

@@ -9,6 +9,9 @@ __pycache__
 # production
 /build
 
+# data
+react-blog/src/data/fileHash.json
+
 # misc
 npm-debug.log*
 .venv

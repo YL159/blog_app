@@ -1,10 +1,12 @@
 ---
-id: 2317
+topic: Leetcode 2317. Maximum XOR After Operations
+created: 2025-01-23
+updated: 2025-01-23
 title: Maximum XOR After Operations
 title_slug: maximum-xor-after-operations
+id: 2317
 tags: ['Array', 'Math', 'Bit Manipulation']
 difficulty: Medium
-created: 2025-01-23
 ---
 [Leetcode 2317. Maximum XOR After Operations](https://leetcode.com/problems/maximum-xor-after-operations)
 

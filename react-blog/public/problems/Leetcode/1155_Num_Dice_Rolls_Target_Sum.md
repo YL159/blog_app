@@ -1,10 +1,12 @@
 ---
-id: 1155
+topic: Leetcode 1155. Number of Dice Rolls With Target Sum
+created: 2024-08-02
+updated: 2024-08-02
 title: Number of Dice Rolls With Target Sum
 title_slug: number-of-dice-rolls-with-target-sum
+id: 1155
 tags: ['Dynamic Programming']
 difficulty: Medium
-created: 2024-08-03
 ---
 [Leetcode 1155. Number of Dice Rolls With Target Sum](https://leetcode.com/problems/number-of-dice-rolls-with-target-sum)
 

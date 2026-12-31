@@ -1,10 +1,12 @@
 ---
-id: 322
+topic: Leetcode 322. Coin Change
+created: 2024-08-15
+updated: 2025-05-08
 title: Coin Change
 title_slug: coin-change
+id: 322
 tags: ['Array', 'Dynamic Programming', 'Breadth-First Search']
 difficulty: Medium
-created: 2024-08-15
 ---
 [Leetcode 322. Coin Change](https://leetcode.com/problems/coin-change)
 

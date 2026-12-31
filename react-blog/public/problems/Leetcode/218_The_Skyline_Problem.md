@@ -1,10 +1,12 @@
 ---
-id: 218
+topic: Leetcode 218. The Skyline Problem
+created: 2025-05-25
+updated: 2025-11-04
 title: The Skyline Problem
 title_slug: the-skyline-problem
+id: 218
 tags: ['Array', 'Sorting', 'Heap (Priority Queue)', 'Segment Tree', 'Ordered Set', 'Divide and Conquer', 'Binary Indexed Tree', 'Sweep Line']
 difficulty: Hard
-created: 2025-05-25
 ---
 [Leetcode 218. The Skyline Problem](https://leetcode.com/problems/the-skyline-problem)
 

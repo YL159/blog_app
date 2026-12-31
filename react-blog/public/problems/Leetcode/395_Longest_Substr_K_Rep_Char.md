@@ -1,10 +1,12 @@
 ---
-id: 395
+topic: Leetcode 395. Longest Substring with At Least K Repeating Characters
+created: 2025-03-26
+updated: 2025-03-26
 title: Longest Substring with At Least K Repeating Characters
 title_slug: longest-substring-with-at-least-k-repeating-characters
+id: 395
 tags: ['String', 'Hash Table', 'Sliding Window', 'Divide and Conquer']
 difficulty: Medium
-created: 2025-03-27
 ---
 [Leetcode 395. Longest Substring with At Least K Repeating Characters](https://leetcode.com/problems/longest-substring-with-at-least-k-repeating-characters)
 

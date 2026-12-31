@@ -1,10 +1,12 @@
 ---
-id: 2528
+topic: Leetcode 2528. Maximize the Minimum Powered City
+created: 2025-11-09
+updated: 2025-11-09
 title: Maximize the Minimum Powered City
 title_slug: maximize-the-minimum-powered-city
+id: 2528
 tags: ['Array', 'Greedy', 'Binary Search', 'Prefix Sum', 'Sliding Window', 'Queue']
 difficulty: Hard
-created: 2025-11-09
 ---
 [Leetcode 2528. Maximize the Minimum Powered City](https://leetcode.com/problems/maximize-the-minimum-powered-city)
 

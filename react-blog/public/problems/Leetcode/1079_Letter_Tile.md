@@ -1,10 +1,12 @@
 ---
-id: 1079
+topic: Leetcode 1079. Letter Tile Possibilities
+created: 2024-11-08
+updated: 2024-11-08
 title: Letter Tile Possibilities
 title_slug: letter-tile-possibilities
+id: 1079
 tags: ['String', 'Hash Table', 'Counting', 'Backtracking']
 difficulty: Medium
-created: 2024-11-08
 ---
 [Leetcode 1079. Letter Tile Possibilities](https://leetcode.com/problems/letter-tile-possibilities)
 

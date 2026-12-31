@@ -1,10 +1,12 @@
 ---
-id: 127
+topic: Leetcode 127. Word Ladder
+created: 2024-01-27
+updated: 2024-01-27
 title: Word Ladder
 title_slug: word-ladder
+id: 127
 tags: ['String', 'Hash Table', 'Breadth-First Search']
 difficulty: Hard
-created: 2024-01-27
 ---
 [Leetcode 127. Word Ladder](https://leetcode.com/problems/word-ladder)
 

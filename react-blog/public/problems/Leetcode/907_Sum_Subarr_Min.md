@@ -1,10 +1,12 @@
 ---
-id: 907
+topic: Leetcode 907. Sum of Subarray Minimums
+created: 2024-12-22
+updated: 2024-12-22
 title: Sum of Subarray Minimums
 title_slug: sum-of-subarray-minimums
+id: 907
 tags: ['Array', 'Dynamic Programming', 'Stack', 'Monotonic Stack']
 difficulty: Medium
-created: 2024-12-22
 ---
 [Leetcode 907. Sum of Subarray Minimums](https://leetcode.com/problems/sum-of-subarray-minimums)
 

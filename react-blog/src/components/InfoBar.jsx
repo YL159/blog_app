@@ -1,13 +1,60 @@
 import { Box } from '@mui/material'
 
-// Helper function, transform prop into html tags by data type
+// Pre-defined InfoBar prop -> label mappings
+const INLINE_PROPS = [
+  {key: 'created', label: 'Created on'},
+  {key: 'updated', label: 'Updated on'},
+  {key: 'difficulty', label: 'LVL'},
+  {key: 'words', label: 'Word count'},
+  {key: 'time', label: 'Read minutes'},
+];
+
+const BLOCK_PROPS = [
+  {key: 'tags', label: 'Topics'},
+];
+
+
+export default function InfoBar(props) {
+  
+  return (
+    <>
+      <Box sx={{display: 'flex', flexWrap: 'wrap', gap: '2em', rowGap: 0}}>
+        {INLINE_PROPS.map(({key, label}) => 
+            <PropItem key={key} label={label} value={props[key]}/>
+          )}
+      </Box>
+
+      {BLOCK_PROPS.map(({key, label}) => 
+          <PropItem key={key} label={label} value={props[key]}/>
+        )}
+    </>
+  );
+}
+
+
+// Prop html wrapper
+function PropItem({label, value}) {
+  // if undefined, null or empty array, don't render
+  if (value == null || value === "" || (Array.isArray(value) && value.length == 0))
+    return null;
+
+  return (
+    <div className='tag-row'>
+      <span>{label}:</span>
+      {formatProp(value)}
+    </div>
+  );
+}
+
+
+// Transform prop into html tags by data type
 function formatProp(prop) {
-  // render Date object
+    // render Date object
   if (prop instanceof Date) {
-    // gray-matter parse date as UTC date, find offset in milliseconds
-    const offset = prop.getTimezoneOffset() * 60000;
-    const localDate = new Date(prop.getTime() + offset);
-    return <span>{localDate.toLocaleDateString()}</span>
+    // gray-matter parse date as UTC date, already adjusted to local time zone
+    // const offset = prop.getTimezoneOffset() * 60000;
+    // const localDate = new Date(prop.getTime() + offset);
+    return <span>{prop.toLocaleDateString()}</span>
   }
 
   // render list object
@@ -19,36 +66,6 @@ function formatProp(prop) {
     );
   }
   
-  // render simple string prop
-  if (typeof prop === 'string') return <span>{prop}</span>
-
-  // default
+  // render default string prop
   return <span>{String(prop)}</span>
-}
-
-
-function renderProp(label, prop) {
-  // if undefined, null or empty array, don't render
-  if (prop == null || prop == "" || (Array.isArray(prop) && prop.length == 0)) return null;
-
-  return (
-    <div className='tag-row'>
-      <span>{label}:</span>
-      {formatProp(prop)}
-    </div>
-  )
-}
-
-
-export default function InfoBar({ tags, difficulty, created, modified }) {
-  return (
-    <>
-    <Box sx={{display: 'flex', flexWrap: 'wrap', gap: '2em'}}>
-      {renderProp("Created on", created)}
-      {renderProp("Updated on", modified)}
-      {renderProp("LVL", difficulty)}
-    </Box>
-    {renderProp("Topics", tags)}
-    </>
-  );
 }

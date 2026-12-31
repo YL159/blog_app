@@ -1,7 +1,9 @@
 ---
+topic: Process Logs
+created: 2024-01-10
+updated: 2026-08-27
 title: Process Logs
 title_slug: process-logs
-created: 2024-01-10
 ---
 
 A single threaded CPU processing a series of processes/tasks with 0-indexed PIDs. While some task is occupying the CPU,

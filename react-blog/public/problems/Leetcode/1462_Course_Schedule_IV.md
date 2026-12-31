@@ -1,10 +1,12 @@
 ---
-id: 1462
+topic: Leetcode 1462. Course Schedule IV
+created: 2025-01-26
+updated: 2025-01-26
 title: Course Schedule IV
 title_slug: course-schedule-iv
+id: 1462
 tags: ['Depth-First Search', 'Breadth-First Search', 'Graph Theory', 'Topological Sort']
 difficulty: Medium
-created: 2025-01-26
 ---
 [Leetcode 1462. Course Schedule IV](https://leetcode.com/problems/course-schedule-iv)
 

@@ -1,10 +1,12 @@
 ---
-id: 987
+topic: Leetcode 987. Vertical Order Traversal of a Binary Tree
+created: 2024-10-31
+updated: 2024-10-31
 title: Vertical Order Traversal of a Binary Tree
 title_slug: vertical-order-traversal-of-a-binary-tree
+id: 987
 tags: ['Hash Table', 'Sorting', 'Depth-First Search', 'Tree', 'Breadth-First Search', 'Binary Tree']
 difficulty: Hard
-created: 2024-11-01
 ---
 [Leetcode 987. Vertical Order Traversal of a Binary Tree](https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree)
 

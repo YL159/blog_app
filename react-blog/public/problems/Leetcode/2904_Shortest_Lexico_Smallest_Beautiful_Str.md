@@ -1,10 +1,12 @@
 ---
-id: 2904
+topic: Leetcode 2904. Shortest and Lexicographically Smallest Beautiful String
+created: 2026-08-26
+updated: 2026-10-04
 title: Shortest and Lexicographically Smallest Beautiful String
 title_slug: shortest-and-lexicographically-smallest-beautiful-string
+id: 2904
 tags: ['String', 'Sliding Window']
 difficulty: Medium
-created: 2026-08-26
 ---
 [Leetcode 2904. Shortest and Lexicographically Smallest Beautiful String](https://leetcode.com/problems/shortest-and-lexicographically-smallest-beautiful-string)
 

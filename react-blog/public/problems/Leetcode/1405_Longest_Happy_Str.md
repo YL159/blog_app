@@ -1,10 +1,12 @@
 ---
-id: 1405
+topic: Leetcode 1405. Longest Happy String
+created: 2024-11-28
+updated: 2024-11-28
 title: Longest Happy String
 title_slug: longest-happy-string
+id: 1405
 tags: ['String', 'Greedy', 'Heap (Priority Queue)']
 difficulty: Medium
-created: 2024-11-28
 ---
 [Leetcode 1405. Longest Happy String](https://leetcode.com/problems/longest-happy-string)
 

@@ -1,10 +1,12 @@
 ---
-id: 1048
+topic: Leetcode 1048. Longest String Chain
+created: 2024-06-18
+updated: 2024-06-18
 title: Longest String Chain
 title_slug: longest-string-chain
+id: 1048
 tags: ['Array', 'String', 'Hash Table', 'Dynamic Programming', 'Sorting', 'Two Pointers']
 difficulty: Medium
-created: 2024-06-18
 ---
 [Leetcode 1048. Longest String Chain](https://leetcode.com/problems/longest-string-chain)
 

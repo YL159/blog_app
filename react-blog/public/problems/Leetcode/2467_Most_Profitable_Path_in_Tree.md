@@ -1,10 +1,12 @@
 ---
-id: 2467
+topic: Leetcode 2467. Most Profitable Path in a Tree
+created: 2024-12-11
+updated: 2024-12-11
 title: Most Profitable Path in a Tree
 title_slug: most-profitable-path-in-a-tree
+id: 2467
 tags: ['Array', 'Depth-First Search', 'Tree', 'Breadth-First Search', 'Graph Theory']
 difficulty: Medium
-created: 2024-12-11
 ---
 [Leetcode 2467. Most Profitable Path in a Tree](https://leetcode.com/problems/most-profitable-path-in-a-tree)
 

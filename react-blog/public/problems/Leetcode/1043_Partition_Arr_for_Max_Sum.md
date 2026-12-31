@@ -1,10 +1,12 @@
 ---
-id: 1043
+topic: Leetcode 1043. Partition Array for Maximum Sum
+created: 2024-04-12
+updated: 2024-04-12
 title: Partition Array for Maximum Sum
 title_slug: partition-array-for-maximum-sum
+id: 1043
 tags: ['Array', 'Dynamic Programming']
 difficulty: Medium
-created: 2024-04-12
 ---
 [Leetcode 1043. Partition Array for Maximum Sum](https://leetcode.com/problems/partition-array-for-maximum-sum)
 

@@ -1,10 +1,12 @@
 ---
-id: 2271
+topic: Leetcode 2271. Maximum White Tiles Covered by a Carpet
+created: 2025-05-22
+updated: 2025-05-22
 title: Maximum White Tiles Covered by a Carpet
 title_slug: maximum-white-tiles-covered-by-a-carpet
+id: 2271
 tags: ['Array', 'Sorting', 'Greedy', 'Binary Search', 'Prefix Sum', 'Sliding Window']
 difficulty: Medium
-created: 2025-05-22
 ---
 [Leetcode 2271. Maximum White Tiles Covered by a Carpet](https://leetcode.com/problems/maximum-white-tiles-covered-by-a-carpet)
 

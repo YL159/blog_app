@@ -1,10 +1,12 @@
 ---
-id: 1314
+topic: Leetcode 1314. Matrix Block Sum
+created: 2024-04-23
+updated: 2024-04-23
 title: Matrix Block Sum
 title_slug: matrix-block-sum
+id: 1314
 tags: ['Array', 'Matrix', 'Prefix Sum']
 difficulty: Medium
-created: 2024-04-24
 ---
 [Leetcode 1314. Matrix Block Sum](https://leetcode.com/problems/matrix-block-sum)
 

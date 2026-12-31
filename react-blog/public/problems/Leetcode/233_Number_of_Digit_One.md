@@ -1,10 +1,12 @@
 ---
-id: 233
+topic: Leetcode 233. Number of Digit One
+created: 2025-08-15
+updated: 2025-08-15
 title: Number of Digit One
 title_slug: number-of-digit-one
+id: 233
 tags: ['Math', 'Dynamic Programming', 'Recursion']
 difficulty: Hard
-created: 2025-08-15
 ---
 [Leetcode 233. Number of Digit One](https://leetcode.com/problems/number-of-digit-one)
 

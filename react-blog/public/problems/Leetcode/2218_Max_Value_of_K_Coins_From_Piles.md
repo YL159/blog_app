@@ -1,10 +1,12 @@
 ---
-id: 2218
+topic: Leetcode 2218. Maximum Value of K Coins From Piles
+created: 2025-06-18
+updated: 2025-06-18
 title: Maximum Value of K Coins From Piles
 title_slug: maximum-value-of-k-coins-from-piles
+id: 2218
 tags: ['Array', 'Dynamic Programming', 'Prefix Sum']
 difficulty: Hard
-created: 2025-06-18
 ---
 [Leetcode 2218. Maximum Value of K Coins From Piles](https://leetcode.com/problems/maximum-value-of-k-coins-from-piles)
 

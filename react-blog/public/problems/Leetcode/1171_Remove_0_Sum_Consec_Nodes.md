@@ -1,10 +1,12 @@
 ---
-id: 1171
+topic: Leetcode 1171. Remove Zero Sum Consecutive Nodes from Linked List
+created: 2024-12-04
+updated: 2024-12-04
 title: Remove Zero Sum Consecutive Nodes from Linked List
 title_slug: remove-zero-sum-consecutive-nodes-from-linked-list
+id: 1171
 tags: ['Hash Table', 'Linked List']
 difficulty: Medium
-created: 2024-12-04
 ---
 [Leetcode 1171. Remove Zero Sum Consecutive Nodes from Linked List](https://leetcode.com/problems/remove-zero-sum-consecutive-nodes-from-linked-list)
 

@@ -1,10 +1,12 @@
 ---
-id: 3325
+topic: leetcode 3325. Count Substrings With K-Frequency Characters I
+created: 2024-12-03
+updated: 2024-12-03
 title: Count Substrings With K-Frequency Characters I
 title_slug: count-substrings-with-k-frequency-characters-i
+id: 3325
 tags: ['String', 'Hash Table', 'Sliding Window']
 difficulty: Medium
-created: 2024-12-03
 ---
 [leetcode 3325. Count Substrings With K-Frequency Characters I](https://leetcode.com/problems/count-substrings-with-k-frequency-characters-i)
 

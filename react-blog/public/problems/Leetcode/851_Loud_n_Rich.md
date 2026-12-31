@@ -1,10 +1,12 @@
 ---
-id: 851
+topic: Leetcode 851. Loud and Rich
+created: 2024-07-31
+updated: 2024-07-31
 title: Loud and Rich
 title_slug: loud-and-rich
+id: 851
 tags: ['Array', 'Depth-First Search', 'Graph Theory', 'Topological Sort']
 difficulty: Medium
-created: 2024-07-31
 ---
 [Leetcode 851. Loud and Rich](https://leetcode.com/problems/loud-and-rich)
 

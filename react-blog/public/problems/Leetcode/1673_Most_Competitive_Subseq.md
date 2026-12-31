@@ -1,10 +1,12 @@
 ---
-id: 1673
+topic: Leetcode 1673. Find the Most Competitive Subsequence
+created: 2025-01-28
+updated: 2025-01-28
 title: Find the Most Competitive Subsequence
 title_slug: find-the-most-competitive-subsequence
+id: 1673
 tags: ['Array', 'Greedy', 'Stack', 'Monotonic Stack']
 difficulty: Medium
-created: 2025-01-28
 ---
 [Leetcode 1673. Find the Most Competitive Subsequence](https://leetcode.com/problems/find-the-most-competitive-subsequence)
 

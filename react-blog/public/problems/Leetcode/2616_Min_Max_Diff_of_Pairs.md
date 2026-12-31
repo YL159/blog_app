@@ -1,10 +1,12 @@
 ---
-id: 2616
+topic: Leetcode 2616. Minimize the Maximum Difference of Pairs
+created: 2025-06-12
+updated: 2025-06-12
 title: Minimize the Maximum Difference of Pairs
 title_slug: minimize-the-maximum-difference-of-pairs
+id: 2616
 tags: ['Array', 'Dynamic Programming', 'Sorting', 'Greedy', 'Binary Search']
 difficulty: Medium
-created: 2025-06-12
 ---
 [Leetcode 2616. Minimize the Maximum Difference of Pairs](https://leetcode.com/problems/minimize-the-maximum-difference-of-pairs)
 

@@ -1,10 +1,12 @@
 ---
-id: 1542
+topic: Leetcode 1542. Find Longest Awesome Substring
+created: 2025-05-20
+updated: 2025-05-20
 title: Find Longest Awesome Substring
 title_slug: find-longest-awesome-substring
+id: 1542
 tags: ['String', 'Hash Table', 'Bit Manipulation']
 difficulty: Hard
-created: 2025-05-20
 ---
 [Leetcode 1542. Find Longest Awesome Substring](https://leetcode.com/problems/find-longest-awesome-substring)
 

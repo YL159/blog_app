@@ -1,10 +1,12 @@
 ---
-id: 1011
+topic: Leetcode 1011. Capacity To Ship Packages Within D Days
+created: 2024-10-09
+updated: 2025-04-02
 title: Capacity To Ship Packages Within D Days
 title_slug: capacity-to-ship-packages-within-d-days
+id: 1011
 tags: ['Array', 'Binary Search']
 difficulty: Medium
-created: 2024-10-10
 ---
 [Leetcode 1011. Capacity To Ship Packages Within D Days](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days)
 

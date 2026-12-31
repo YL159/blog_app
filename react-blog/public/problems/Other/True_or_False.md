@@ -1,7 +1,9 @@
 ---
+topic: True or False
+created: 2026-03-30
+updated: 2026-06-17
 title: True or False
 title_slug: true-or-false
-created: 2026-03-30
 ---
 
 Given a string containing only "T", "F", "()", "|", "&", "!"

@@ -1,10 +1,12 @@
 ---
-id: 210
+topic: Leetcode 210. Course Schedule II
+created: 2024-09-22
+updated: 2024-09-22
 title: Course Schedule II
 title_slug: course-schedule-ii
+id: 210
 tags: ['Depth-First Search', 'Breadth-First Search', 'Graph Theory', 'Topological Sort']
 difficulty: Medium
-created: 2024-09-22
 ---
 [Leetcode 210. Course Schedule II](https://leetcode.com/problems/course-schedule-ii)
 

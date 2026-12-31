@@ -1,10 +1,12 @@
 ---
-id: 3260
+topic: Leetcode 3260. Find the Largest Palindrome Divisible by K
+created: 2025-11-17
+updated: 2025-11-17
 title: Find the Largest Palindrome Divisible by K
 title_slug: find-the-largest-palindrome-divisible-by-k
+id: 3260
 tags: ['String', 'Math', 'Dynamic Programming', 'Greedy', 'Number Theory']
 difficulty: Hard
-created: 2025-11-17
 ---
 [Leetcode 3260. Find the Largest Palindrome Divisible by K](https://leetcode.com/problems/find-the-largest-palindrome-divisible-by-k)
 

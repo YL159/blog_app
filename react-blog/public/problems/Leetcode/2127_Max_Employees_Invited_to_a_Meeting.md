@@ -1,10 +1,12 @@
 ---
-id: 2127
+topic: Leetcode 2127. Maximum Employees to Be Invited to a Meeting
+created: 2025-01-26
+updated: 2025-01-26
 title: Maximum Employees to Be Invited to a Meeting
 title_slug: maximum-employees-to-be-invited-to-a-meeting
+id: 2127
 tags: ['Array', 'Dynamic Programming', 'Depth-First Search', 'Graph Theory', 'Topological Sort']
 difficulty: Hard
-created: 2025-01-26
 ---
 [Leetcode 2127. Maximum Employees to Be Invited to a Meeting](https://leetcode.com/problems/maximum-employees-to-be-invited-to-a-meeting)
 

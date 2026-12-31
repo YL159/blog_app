@@ -1,10 +1,12 @@
 ---
-id: 1190
+topic: Leetcode 1190. Reverse Substrings Between Each Pair of Parentheses
+created: 2024-10-13
+updated: 2024-10-13
 title: Reverse Substrings Between Each Pair of Parentheses
 title_slug: reverse-substrings-between-each-pair-of-parentheses
+id: 1190
 tags: ['String', 'Stack']
 difficulty: Medium
-created: 2024-10-13
 ---
 [Leetcode 1190. Reverse Substrings Between Each Pair of Parentheses](https://leetcode.com/problems/reverse-substrings-between-each-pair-of-parentheses)
 

@@ -1,10 +1,12 @@
 ---
-id: 264
+topic: Leetcode 264. Ugly Number II
+created: 2024-12-15
+updated: 2024-12-15
 title: Ugly Number II
 title_slug: ugly-number-ii
+id: 264
 tags: ['Hash Table', 'Math', 'Dynamic Programming', 'Heap (Priority Queue)']
 difficulty: Medium
-created: 2024-12-15
 ---
 [Leetcode 264. Ugly Number II](https://leetcode.com/problems/ugly-number-ii)
 

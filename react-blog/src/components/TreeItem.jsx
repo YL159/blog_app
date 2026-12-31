@@ -49,9 +49,7 @@ export default function TreeItem({ node, lvl = 0 }) {
         <Box sx={ needScroll ? { maxHeight: '50dvh', overflowY: 'auto'} : {}}>
           <List component="div" disablePadding>
             {node.children.map((child, idx) => (
-              <TreeItem key={child.path || child.folderName || idx}
-                node={child}
-                lvl={lvl + 1}/>
+              <TreeItem key={child.folderName} node={child} lvl={lvl + 1}/>
             ))}
           </List>
         </Box>

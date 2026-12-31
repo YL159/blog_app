@@ -1,10 +1,12 @@
 ---
-id: 1942
+topic: Leetcode 1942. The Number of the Smallest Unoccupied Chair
+created: 2024-12-01
+updated: 2024-12-01
 title: The Number of the Smallest Unoccupied Chair
 title_slug: the-number-of-the-smallest-unoccupied-chair
+id: 1942
 tags: ['Array', 'Hash Table', 'Heap (Priority Queue)']
 difficulty: Medium
-created: 2024-12-01
 ---
 [Leetcode 1942. The Number of the Smallest Unoccupied Chair](https://leetcode.com/problems/the-number-of-the-smallest-unoccupied-chair)
 

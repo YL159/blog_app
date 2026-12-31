@@ -1,10 +1,12 @@
 ---
-id: 668
+topic: Leetcode 668. Kth Smallest Number in Multiplication Table
+created: 2025-07-07
+updated: 2025-07-07
 title: Kth Smallest Number in Multiplication Table
 title_slug: kth-smallest-number-in-multiplication-table
+id: 668
 tags: ['Math', 'Binary Search']
 difficulty: Hard
-created: 2025-07-07
 ---
 [Leetcode 668. Kth Smallest Number in Multiplication Table](https://leetcode.com/problems/kth-smallest-number-in-multiplication-table)
 

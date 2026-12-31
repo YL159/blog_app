@@ -1,10 +1,12 @@
 ---
-id: 3453
+topic: Leetcode 3453. Separate Squares I
+created: 2026-01-12
+updated: 2026-01-12
 title: Separate Squares I
 title_slug: separate-squares-i
+id: 3453
 tags: ['Array', 'Binary Search']
 difficulty: Medium
-created: 2026-01-12
 ---
 [Leetcode 3453. Separate Squares I](https://leetcode.com/problems/separate-squares-i)
 

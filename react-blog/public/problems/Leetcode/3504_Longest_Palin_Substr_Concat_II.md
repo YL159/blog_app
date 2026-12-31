@@ -1,10 +1,12 @@
 ---
-id: 3504
+topic: Leetcode 3504. Longest Palindrome After Substring Concatenation II
+created: 2026-08-20
+updated: 2026-08-20
 title: Longest Palindrome After Substring Concatenation II
 title_slug: longest-palindrome-after-substring-concatenation-ii
+id: 3504
 tags: ['String', 'Dynamic Programming', 'Two Pointers']
 difficulty: Hard
-created: 2026-08-20
 ---
 [Leetcode 3504. Longest Palindrome After Substring Concatenation II](https://leetcode.com/problems/longest-palindrome-after-substring-concatenation-ii)
 

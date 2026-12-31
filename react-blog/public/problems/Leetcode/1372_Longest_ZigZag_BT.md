@@ -1,10 +1,12 @@
 ---
-id: 1372
+topic: Leetcode 1372. Longest ZigZag Path in a Binary Tree
+created: 2024-04-16
+updated: 2024-04-16
 title: Longest ZigZag Path in a Binary Tree
 title_slug: longest-zigzag-path-in-a-binary-tree
+id: 1372
 tags: ['Dynamic Programming', 'Depth-First Search', 'Tree', 'Binary Tree']
 difficulty: Medium
-created: 2024-04-16
 ---
 [Leetcode 1372. Longest ZigZag Path in a Binary Tree](https://leetcode.com/problems/longest-zigzag-path-in-a-binary-tree)
 

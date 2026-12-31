@@ -1,10 +1,12 @@
 ---
-id: 1861
+topic: Leetcode 1861. Rotating the Box
+created: 2024-06-21
+updated: 2024-06-21
 title: Rotating the Box
 title_slug: rotating-the-box
+id: 1861
 tags: ['Array', 'Matrix', 'Two Pointers']
 difficulty: Medium
-created: 2024-06-21
 ---
 [Leetcode 1861. Rotating the Box](https://leetcode.com/problems/rotating-the-box)
 

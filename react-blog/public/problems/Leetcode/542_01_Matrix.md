@@ -1,10 +1,12 @@
 ---
-id: 542
+topic: Leetcode 542. 01 Matrix
+created: 2024-08-16
+updated: 2026-10-04
 title: 01 Matrix
 title_slug: 01-matrix
+id: 542
 tags: ['Array', 'Dynamic Programming', 'Matrix', 'Breadth-First Search']
 difficulty: Medium
-created: 2024-08-16
 ---
 [Leetcode 542. 01 Matrix](https://leetcode.com/problems/01-matrix)
 

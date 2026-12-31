@@ -1,10 +1,12 @@
 ---
-id: 1283
+topic: Leetcode 1283. Find the Smallest Divisor Given a Threshold
+created: 2024-08-13
+updated: 2024-08-13
 title: Find the Smallest Divisor Given a Threshold
 title_slug: find-the-smallest-divisor-given-a-threshold
+id: 1283
 tags: ['Array', 'Binary Search']
 difficulty: Medium
-created: 2024-08-13
 ---
 [Leetcode 1283. Find the Smallest Divisor Given a Threshold](https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold)
 

@@ -1,10 +1,12 @@
 ---
-id: 525
+topic: Leetcode 525. Contiguous Array
+created: 2024-09-22
+updated: 2024-09-22
 title: Contiguous Array
 title_slug: contiguous-array
+id: 525
 tags: ['Array', 'Hash Table', 'Prefix Sum']
 difficulty: Medium
-created: 2024-09-22
 ---
 [Leetcode 525. Contiguous Array](https://leetcode.com/problems/contiguous-array)
 

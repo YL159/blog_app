@@ -1,10 +1,12 @@
 ---
-id: 97
+topic: Leetcode 97. Interleaving String
+created: 2026-03-11
+updated: 2026-03-11
 title: Interleaving String
 title_slug: interleaving-string
+id: 97
 tags: ['String', 'Dynamic Programming']
 difficulty: Medium
-created: 2026-03-11
 ---
 [Leetcode 97. Interleaving String](https://leetcode.com/problems/interleaving-string)
 

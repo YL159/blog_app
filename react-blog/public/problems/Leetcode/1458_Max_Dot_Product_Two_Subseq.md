@@ -1,10 +1,12 @@
 ---
-id: 1458
+topic: Leetcode 1458. Max Dot Product of Two Subsequences
+created: 2026-01-07
+updated: 2026-01-07
 title: Max Dot Product of Two Subsequences
 title_slug: max-dot-product-of-two-subsequences
+id: 1458
 tags: ['Array', 'Dynamic Programming']
 difficulty: Hard
-created: 2026-01-07
 ---
 [Leetcode 1458. Max Dot Product of Two Subsequences](https://leetcode.com/problems/max-dot-product-of-two-subsequences)
 

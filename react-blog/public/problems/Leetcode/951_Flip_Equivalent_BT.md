@@ -1,10 +1,12 @@
 ---
-id: 951
+topic: Leetcode 951. Flip Equivalent Binary Trees
+created: 2024-07-03
+updated: 2024-07-03
 title: Flip Equivalent Binary Trees
 title_slug: flip-equivalent-binary-trees
+id: 951
 tags: ['Depth-First Search', 'Tree', 'Binary Tree']
 difficulty: Medium
-created: 2024-07-04
 ---
 [Leetcode 951. Flip Equivalent Binary Trees](https://leetcode.com/problems/flip-equivalent-binary-trees)
 

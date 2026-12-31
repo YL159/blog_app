@@ -1,10 +1,12 @@
 ---
-id: 971
+topic: Leetcode 971. Flip Binary Tree To Match Preorder Traversal
+created: 2024-07-10
+updated: 2024-07-10
 title: Flip Binary Tree To Match Preorder Traversal
 title_slug: flip-binary-tree-to-match-preorder-traversal
+id: 971
 tags: ['Depth-First Search', 'Tree', 'Binary Tree']
 difficulty: Medium
-created: 2024-07-11
 ---
 [Leetcode 971. Flip Binary Tree To Match Preorder Traversal](https://leetcode.com/problems/flip-binary-tree-to-match-preorder-traversal)
 

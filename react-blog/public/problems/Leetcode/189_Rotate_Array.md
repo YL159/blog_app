@@ -1,10 +1,12 @@
 ---
-id: 189
+topic: Leetcode 189. Rotate Array
+created: 2024-01-30
+updated: 2026-09-01
 title: Rotate Array
 title_slug: rotate-array
+id: 189
 tags: ['Array', 'Math', 'Two Pointers']
 difficulty: Medium
-created: 2024-01-30
 ---
 [Leetcode 189. Rotate Array](https://leetcode.com/problems/rotate-array)
 

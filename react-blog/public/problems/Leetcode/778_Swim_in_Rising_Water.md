@@ -1,10 +1,12 @@
 ---
-id: 778
+topic: Leetcode 778. Swim in Rising Water
+created: 2025-10-06
+updated: 2026-10-04
 title: Swim in Rising Water
 title_slug: swim-in-rising-water
+id: 778
 tags: ['Array', 'Depth-First Search', 'Binary Search', 'Matrix', 'Breadth-First Search', 'Heap (Priority Queue)', 'Union-Find']
 difficulty: Hard
-created: 2025-10-06
 ---
 [Leetcode 778. Swim in Rising Water](https://leetcode.com/problems/swim-in-rising-water)
 

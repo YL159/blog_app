@@ -1,10 +1,12 @@
 ---
-id: 494
+topic: Leetcode 494. Target Sum
+created: 2024-04-19
+updated: 2024-04-19
 title: Target Sum
 title_slug: target-sum
+id: 494
 tags: ['Array', 'Dynamic Programming', 'Backtracking']
 difficulty: Medium
-created: 2024-04-19
 ---
 [Leetcode 494. Target Sum](https://leetcode.com/problems/target-sum)
 

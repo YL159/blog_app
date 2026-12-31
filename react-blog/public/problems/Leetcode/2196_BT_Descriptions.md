@@ -1,10 +1,12 @@
 ---
-id: 2196
+topic: Leetcode 2196. Create Binary Tree From Descriptions
+created: 2024-05-04
+updated: 2024-05-04
 title: Create Binary Tree From Descriptions
 title_slug: create-binary-tree-from-descriptions
+id: 2196
 tags: ['Array', 'Hash Table', 'Tree', 'Binary Tree']
 difficulty: Medium
-created: 2024-05-04
 ---
 [Leetcode 2196. Create Binary Tree From Descriptions](https://leetcode.com/problems/create-binary-tree-from-descriptions)
 

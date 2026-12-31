@@ -1,10 +1,12 @@
 ---
-id: 332
+topic: Leetcode 332. Reconstruct Itinerary
+created: 2026-05-01
+updated: 2026-05-01
 title: Reconstruct Itinerary
 title_slug: reconstruct-itinerary
+id: 332
 tags: ['Array', 'String', 'Sorting', 'Depth-First Search', 'Heap (Priority Queue)', 'Graph Theory']
 difficulty: Hard
-created: 2026-05-01
 ---
 [Leetcode 332. Reconstruct Itinerary](https://leetcode.com/problems/reconstruct-itinerary)
 

@@ -1,10 +1,12 @@
 ---
-id: 46
+topic: Leetcode 46. Permutations
+created: 2026-01-12
+updated: 2026-01-12
 title: Permutations
 title_slug: permutations
+id: 46
 tags: ['Array', 'Backtracking']
 difficulty: Medium
-created: 2026-01-12
 ---
 [Leetcode 46. Permutations](https://leetcode.com/problems/permutations)
 

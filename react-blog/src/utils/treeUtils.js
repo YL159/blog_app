@@ -1,4 +1,4 @@
-import fileMap from '../data/fileMap.js';
+import fileMap from '../data/fileMap.json';
 
 // Recursively traverse all folder & files
 function findFiles(node, func) {

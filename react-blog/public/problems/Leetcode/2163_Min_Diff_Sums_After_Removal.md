@@ -1,10 +1,12 @@
 ---
-id: 2163
+topic: Leetcode 2163. Minimum Difference in Sums After Removal of Elements
+created: 2025-07-18
+updated: 2025-07-18
 title: Minimum Difference in Sums After Removal of Elements
 title_slug: minimum-difference-in-sums-after-removal-of-elements
+id: 2163
 tags: ['Array', 'Dynamic Programming', 'Heap (Priority Queue)']
 difficulty: Hard
-created: 2025-07-18
 ---
 [Leetcode 2163. Minimum Difference in Sums After Removal of Elements](https://leetcode.com/problems/minimum-difference-in-sums-after-removal-of-elements)
 

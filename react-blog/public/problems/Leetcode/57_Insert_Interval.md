@@ -1,10 +1,12 @@
 ---
-id: 57
+topic: Leetcode 57. Insert Interval
+created: 2025-05-13
+updated: 2025-05-13
 title: Insert Interval
 title_slug: insert-interval
+id: 57
 tags: ['Array']
 difficulty: Medium
-created: 2025-05-13
 ---
 [Leetcode 57. Insert Interval](https://leetcode.com/problems/insert-interval)
 

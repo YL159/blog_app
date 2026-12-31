@@ -1,10 +1,12 @@
 ---
-id: 2289
+topic: Leetcode 2289. Steps to Make Array Non-decreasing
+created: 2025-05-30
+updated: 2025-05-30
 title: Steps to Make Array Non-decreasing
 title_slug: steps-to-make-array-non-decreasing
+id: 2289
 tags: ['Array', 'Dynamic Programming', 'Simulation', 'Stack', 'Linked List', 'Monotonic Stack']
 difficulty: Medium
-created: 2025-05-30
 ---
 [Leetcode 2289. Steps to Make Array Non-decreasing](https://leetcode.com/problems/steps-to-make-array-non-decreasing)
 

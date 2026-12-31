@@ -1,10 +1,12 @@
 ---
-id: 3228
+topic: Leetcode 3228. Maximum Number of Operations to Move Ones to the End
+created: 2025-11-12
+updated: 2025-11-12
 title: Maximum Number of Operations to Move Ones to the End
 title_slug: maximum-number-of-operations-to-move-ones-to-the-end
+id: 3228
 tags: ['String', 'Greedy', 'Counting']
 difficulty: Medium
-created: 2025-11-12
 ---
 [Leetcode 3228. Maximum Number of Operations to Move Ones to the End](https://leetcode.com/problems/maximum-number-of-operations-to-move-ones-to-the-end)
 

@@ -1,10 +1,12 @@
 ---
-id: 1593
+topic: Leetcode 1593. Split a String Into the Max Number of Unique Substrings
+created: 2024-11-26
+updated: 2024-12-19
 title: Split a String Into the Max Number of Unique Substrings
 title_slug: split-a-string-into-the-max-number-of-unique-substrings
+id: 1593
 tags: ['String', 'Hash Table', 'Backtracking']
 difficulty: Medium
-created: 2024-11-26
 ---
 [Leetcode 1593. Split a String Into the Max Number of Unique Substrings](https://leetcode.com/problems/split-a-string-into-the-max-number-of-unique-substrings)
 

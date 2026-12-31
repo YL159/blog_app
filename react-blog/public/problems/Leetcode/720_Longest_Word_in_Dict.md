@@ -1,10 +1,12 @@
 ---
-id: 720
+topic: Leetcode 720. Longest Word in Dictionary
+created: 2024-12-04
+updated: 2024-12-04
 title: Longest Word in Dictionary
 title_slug: longest-word-in-dictionary
+id: 720
 tags: ['Array', 'String', 'Hash Table', 'Sorting', 'Trie']
 difficulty: Medium
-created: 2024-12-04
 ---
 [Leetcode 720. Longest Word in Dictionary](https://leetcode.com/problems/longest-word-in-dictionary)
 

@@ -1,10 +1,12 @@
 ---
-id: 2130
+topic: Leetcode 2130. Maximum Twin Sum of a Linked List
+created: 2024-10-12
+updated: 2024-10-12
 title: Maximum Twin Sum of a Linked List
 title_slug: maximum-twin-sum-of-a-linked-list
+id: 2130
 tags: ['Two Pointers', 'Stack', 'Linked List']
 difficulty: Medium
-created: 2024-10-12
 ---
 [Leetcode 2130. Maximum Twin Sum of a Linked List](https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list)
 

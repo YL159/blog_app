@@ -1,10 +1,12 @@
 ---
-id: 214
+topic: Leetcode 214. Shortest Palindrome
+created: 2024-07-29
+updated: 2025-03-30
 title: Shortest Palindrome
 title_slug: shortest-palindrome
+id: 214
 tags: ['String', 'Hash Function', 'String Matching', 'Rolling Hash']
 difficulty: Hard
-created: 2024-07-30
 ---
 [Leetcode 214. Shortest Palindrome](https://leetcode.com/problems/shortest-palindrome)
 

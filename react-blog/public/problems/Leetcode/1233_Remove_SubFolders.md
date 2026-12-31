@@ -1,10 +1,12 @@
 ---
-id: 1233
+topic: Leetcode 1233. Remove Sub-Folders from the Filesystem
+created: 2024-11-12
+updated: 2024-11-12
 title: Remove Sub-Folders from the Filesystem
 title_slug: remove-sub-folders-from-the-filesystem
+id: 1233
 tags: ['Array', 'String', 'Depth-First Search', 'Trie']
 difficulty: Medium
-created: 2024-11-12
 ---
 [Leetcode 1233. Remove Sub-Folders from the Filesystem](https://leetcode.com/problems/remove-sub-folders-from-the-filesystem)
 

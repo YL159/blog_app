@@ -1,10 +1,12 @@
 ---
-id: 757
+topic: Leetcode 757. Set Intersection Size At Least Two
+created: 2025-11-19
+updated: 2025-11-19
 title: Set Intersection Size At Least Two
 title_slug: set-intersection-size-at-least-two
+id: 757
 tags: ['Array', 'Sorting', 'Greedy']
 difficulty: Hard
-created: 2025-11-19
 ---
 [Leetcode 757. Set Intersection Size At Least Two](https://leetcode.com/problems/set-intersection-size-at-least-two)
 

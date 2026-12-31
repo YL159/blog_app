@@ -1,10 +1,12 @@
 ---
-id: 947
+topic: Leetcode 947. Most Stones Removed with Same Row or Column
+created: 2024-12-01
+updated: 2024-12-01
 title: Most Stones Removed with Same Row or Column
 title_slug: most-stones-removed-with-same-row-or-column
+id: 947
 tags: ['Hash Table', 'Depth-First Search', 'Graph Theory', 'Union-Find']
 difficulty: Medium
-created: 2024-12-01
 ---
 [Leetcode 947. Most Stones Removed with Same Row or Column](https://leetcode.com/problems/most-stones-removed-with-same-row-or-column)
 

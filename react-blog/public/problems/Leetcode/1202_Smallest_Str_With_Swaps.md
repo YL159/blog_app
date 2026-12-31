@@ -1,10 +1,12 @@
 ---
-id: 1202
+topic: Leetcode 1202. Smallest String With Swaps
+created: 2024-11-25
+updated: 2026-06-17
 title: Smallest String With Swaps
 title_slug: smallest-string-with-swaps
+id: 1202
 tags: ['Array', 'String', 'Hash Table', 'Sorting', 'Depth-First Search', 'Breadth-First Search', 'Union-Find']
 difficulty: Medium
-created: 2024-11-25
 ---
 [Leetcode 1202. Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps)
 

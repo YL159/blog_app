@@ -1,10 +1,12 @@
 ---
-id: 2381
+topic: Leetcode 2381. Shifting Letters II
+created: 2025-01-10
+updated: 2025-01-10
 title: Shifting Letters II
 title_slug: shifting-letters-ii
+id: 2381
 tags: ['Array', 'String', 'Prefix Sum']
 difficulty: Medium
-created: 2025-01-10
 ---
 [Leetcode 2381. Shifting Letters II](https://leetcode.com/problems/shifting-letters-ii)
 

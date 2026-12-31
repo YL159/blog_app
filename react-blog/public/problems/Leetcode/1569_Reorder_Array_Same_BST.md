@@ -1,10 +1,12 @@
 ---
-id: 1569
+topic: Leetcode 1569. Number of Ways to Reorder Array to Get Same BST
+created: 2026-10-17
+updated: 2026-10-17
 title: Number of Ways to Reorder Array to Get Same BST
 title_slug: number-of-ways-to-reorder-array-to-get-same-bst
+id: 1569
 tags: ['Array', 'Math', 'Dynamic Programming', 'Tree', 'Binary Tree', 'Union-Find', 'Divide and Conquer', 'Combinatorics', 'Memoization', 'Binary Search Tree']
 difficulty: Hard
-created: 2026-10-17
 ---
 [Leetcode 1569. Number of Ways to Reorder Array to Get Same BST](https://leetcode.com/problems/number-of-ways-to-reorder-array-to-get-same-bst)
 

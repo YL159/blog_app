@@ -1,10 +1,12 @@
 ---
-id: 4
+topic: Leetcode 4. Median of Two Sorted Arrays
+created: 2025-03-29
+updated: 2026-10-04
 title: Median of Two Sorted Arrays
 title_slug: median-of-two-sorted-arrays
+id: 4
 tags: ['Array', 'Binary Search', 'Divide and Conquer']
 difficulty: Hard
-created: 2025-03-29
 ---
 [Leetcode 4. Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays)
 

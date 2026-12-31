@@ -1,10 +1,12 @@
 ---
-id: 934
+topic: Leetcode 934. Shortest Bridge
+created: 2026-03-09
+updated: 2026-03-09
 title: Shortest Bridge
 title_slug: shortest-bridge
+id: 934
 tags: ['Array', 'Depth-First Search', 'Matrix', 'Breadth-First Search']
 difficulty: Medium
-created: 2026-03-09
 ---
 [Leetcode 934. Shortest Bridge](https://leetcode.com/problems/shortest-bridge)
 

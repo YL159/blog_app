@@ -1,10 +1,12 @@
 ---
-id: 2246
+topic: Leetcode 2246. Longest Path With Different Adjacent Characters
+created: 2024-11-19
+updated: 2024-11-19
 title: Longest Path With Different Adjacent Characters
 title_slug: longest-path-with-different-adjacent-characters
+id: 2246
 tags: ['Array', 'String', 'Depth-First Search', 'Tree', 'Graph Theory', 'Topological Sort']
 difficulty: Hard
-created: 2024-11-19
 ---
 [Leetcode 2246. Longest Path With Different Adjacent Characters](https://leetcode.com/problems/longest-path-with-different-adjacent-characters)
 

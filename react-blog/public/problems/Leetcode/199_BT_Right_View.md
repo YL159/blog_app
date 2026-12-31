@@ -1,10 +1,12 @@
 ---
-id: 199
+topic: LeetCode 199. Binary Tree Right Side View
+created: 2024-01-16
+updated: 2024-01-16
 title: Binary Tree Right Side View
 title_slug: binary-tree-right-side-view
+id: 199
 tags: ['Depth-First Search', 'Tree', 'Breadth-First Search', 'Binary Tree']
 difficulty: Medium
-created: 2024-01-16
 ---
 [LeetCode 199. Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view)
 

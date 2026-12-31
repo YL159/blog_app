@@ -1,10 +1,12 @@
 ---
-id: 72
+topic: Leetcode 72. Edit Distance
+created: 2024-11-08
+updated: 2026-09-04
 title: Edit Distance
 title_slug: edit-distance
+id: 72
 tags: ['String', 'Dynamic Programming']
 difficulty: Medium
-created: 2024-11-08
 ---
 [Leetcode 72. Edit Distance](https://leetcode.com/problems/edit-distance)
 

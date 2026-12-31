@@ -1,10 +1,12 @@
 ---
-id: 117
+topic: Leetcode 117. Populating Next Right Pointers in Each Node II
+created: 2024-05-06
+updated: 2026-06-17
 title: Populating Next Right Pointers in Each Node II
 title_slug: populating-next-right-pointers-in-each-node-ii
+id: 117
 tags: ['Depth-First Search', 'Tree', 'Breadth-First Search', 'Binary Tree', 'Linked List']
 difficulty: Medium
-created: 2024-05-06
 ---
 [Leetcode 117. Populating Next Right Pointers in Each Node II](https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii)
 

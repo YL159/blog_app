@@ -1,10 +1,12 @@
 ---
-id: 76
+topic: Leetcode 76. Minimum Window Substring
+created: 2024-01-24
+updated: 2026-04-03
 title: Minimum Window Substring
 title_slug: minimum-window-substring
+id: 76
 tags: ['String', 'Hash Table', 'Sliding Window']
 difficulty: Hard
-created: 2024-01-24
 ---
 [Leetcode 76. Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring)
 

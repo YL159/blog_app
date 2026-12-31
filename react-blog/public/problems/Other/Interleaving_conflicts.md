@@ -1,7 +1,9 @@
 ---
+topic: Interleaving conflicts
+created: 2026-04-12
+updated: 2026-08-28
 title: Interleaving conflicts
 title_slug: interleaving-conflicts
-created: 2026-04-12
 ---
 Given 2 strings s1, s2 of only lower English letters, with some internal conflicts.
 Interleave them together into 1 string, find result string's min conflicts.

@@ -1,10 +1,12 @@
 ---
-id: 1110
+topic: Leetcode 1110. Delete Nodes And Return Forest
+created: 2024-04-14
+updated: 2024-04-14
 title: Delete Nodes And Return Forest
 title_slug: delete-nodes-and-return-forest
+id: 1110
 tags: ['Array', 'Hash Table', 'Depth-First Search', 'Tree', 'Binary Tree']
 difficulty: Medium
-created: 2024-04-14
 ---
 [Leetcode 1110. Delete Nodes And Return Forest](https://leetcode.com/problems/delete-nodes-and-return-forest)
 

@@ -1,10 +1,12 @@
 ---
-id: 3356
+topic: Leetcode 3356. Zero Array Transformation II
+created: 2025-03-12
+updated: 2025-03-12
 title: Zero Array Transformation II
 title_slug: zero-array-transformation-ii
+id: 3356
 tags: ['Array', 'Binary Search', 'Prefix Sum', 'Two Pointers']
 difficulty: Medium
-created: 2025-03-12
 ---
 [Leetcode 3356. Zero Array Transformation II](https://leetcode.com/problems/zero-array-transformation-ii)
 

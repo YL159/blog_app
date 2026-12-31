@@ -1,10 +1,12 @@
 ---
-id: 1642
+topic: Leetcode 1642. Furthest Building You Can Reach
+created: 2024-12-22
+updated: 2024-12-22
 title: Furthest Building You Can Reach
 title_slug: furthest-building-you-can-reach
+id: 1642
 tags: ['Array', 'Greedy', 'Heap (Priority Queue)']
 difficulty: Medium
-created: 2024-12-22
 ---
 [Leetcode 1642. Furthest Building You Can Reach](https://leetcode.com/problems/furthest-building-you-can-reach)
 

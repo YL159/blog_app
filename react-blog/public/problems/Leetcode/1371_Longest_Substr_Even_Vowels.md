@@ -1,10 +1,12 @@
 ---
-id: 1371
+topic: Leetcode 1371. Find the Longest Substring Containing Vowels in Even Counts
+created: 2024-11-11
+updated: 2024-11-11
 title: Find the Longest Substring Containing Vowels in Even Counts
 title_slug: find-the-longest-substring-containing-vowels-in-even-counts
+id: 1371
 tags: ['String', 'Hash Table', 'Bit Manipulation', 'Prefix Sum']
 difficulty: Medium
-created: 2024-11-11
 ---
 [Leetcode 1371. Find the Longest Substring Containing Vowels in Even Counts](https://leetcode.com/problems/find-the-longest-substring-containing-vowels-in-even-counts)
 

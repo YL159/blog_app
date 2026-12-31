@@ -1,10 +1,12 @@
 ---
-id: 2426
+topic: Leetcode 2426. Number of Pairs Satisfying Inequality
+created: 2026-01-10
+updated: 2026-01-11
 title: Number of Pairs Satisfying Inequality
 title_slug: number-of-pairs-satisfying-inequality
+id: 2426
 tags: ['Array', 'Binary Search', 'Segment Tree', 'Ordered Set', 'Divide and Conquer', 'Binary Indexed Tree', 'Merge Sort']
 difficulty: Hard
-created: 2026-01-10
 ---
 [Leetcode 2426. Number of Pairs Satisfying Inequality](https://leetcode.com/problems/number-of-pairs-satisfying-inequality)
 

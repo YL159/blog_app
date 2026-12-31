@@ -1,10 +1,12 @@
 ---
-id: 1718
+topic: Leetcode 1718. Construct the Lexicographically Largest Valid Sequence
+created: 2025-02-20
+updated: 2025-02-20
 title: Construct the Lexicographically Largest Valid Sequence
 title_slug: construct-the-lexicographically-largest-valid-sequence
+id: 1718
 tags: ['Array', 'Backtracking']
 difficulty: Medium
-created: 2025-02-20
 ---
 [Leetcode 1718. Construct the Lexicographically Largest Valid Sequence](https://leetcode.com/problems/construct-the-lexicographically-largest-valid-sequence)
 

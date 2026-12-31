@@ -1,10 +1,12 @@
 ---
-id: 368
+topic: Leetcode 368. Largest Divisible Subset
+created: 2024-09-02
+updated: 2024-09-02
 title: Largest Divisible Subset
 title_slug: largest-divisible-subset
+id: 368
 tags: ['Array', 'Math', 'Dynamic Programming', 'Sorting']
 difficulty: Medium
-created: 2024-09-02
 ---
 [Leetcode 368. Largest Divisible Subset](https://leetcode.com/problems/largest-divisible-subset)
 

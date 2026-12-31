@@ -1,10 +1,12 @@
 ---
-id: 2981
+topic: Leetcode 2981. Find Longest Special Substring That Occurs Thrice I
+created: 2024-12-10
+updated: 2025-11-10
 title: Find Longest Special Substring That Occurs Thrice I
 title_slug: find-longest-special-substring-that-occurs-thrice-i
+id: 2981
 tags: ['String', 'Hash Table', 'Binary Search', 'Counting', 'Sliding Window']
 difficulty: Medium
-created: 2024-12-10
 ---
 [Leetcode 2981. Find Longest Special Substring That Occurs Thrice I](https://leetcode.com/problems/find-longest-special-substring-that-occurs-thrice-i)
 

@@ -1,10 +1,12 @@
 ---
-id: 740
+topic: Leetcode 740. Delete and Earn
+created: 2024-04-22
+updated: 2026-09-01
 title: Delete and Earn
 title_slug: delete-and-earn
+id: 740
 tags: ['Array', 'Hash Table', 'Dynamic Programming']
 difficulty: Medium
-created: 2024-04-22
 ---
 [Leetcode 740. Delete and Earn](https://leetcode.com/problems/delete-and-earn)
 

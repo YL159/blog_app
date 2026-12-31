@@ -1,10 +1,12 @@
 ---
-id: 873
+topic: Leetcode 873. Length of Longest Fibonacci Subsequence
+created: 2025-03-10
+updated: 2025-03-10
 title: Length of Longest Fibonacci Subsequence
 title_slug: length-of-longest-fibonacci-subsequence
+id: 873
 tags: ['Array', 'Hash Table', 'Dynamic Programming']
 difficulty: Medium
-created: 2025-03-10
 ---
 [Leetcode 873. Length of Longest Fibonacci Subsequence](https://leetcode.com/problems/length-of-longest-fibonacci-subsequence)
 

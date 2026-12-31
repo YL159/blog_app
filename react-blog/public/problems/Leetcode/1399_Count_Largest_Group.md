@@ -1,10 +1,12 @@
 ---
-id: 1399
+topic: Leetcode 1399. Count Largest Group
+created: 2025-09-07
+updated: 2025-09-07
 title: Count Largest Group
 title_slug: count-largest-group
+id: 1399
 tags: ['Hash Table', 'Math', 'Counting']
 difficulty: Easy
-created: 2025-09-07
 ---
 [Leetcode 1399. Count Largest Group](https://leetcode.com/problems/count-largest-group)
 

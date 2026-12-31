@@ -1,10 +1,12 @@
 ---
-id: 2503
+topic: Leetcode 2503. Maximum Number of Points From Grid Queries
+created: 2025-03-27
+updated: 2025-03-27
 title: Maximum Number of Points From Grid Queries
 title_slug: maximum-number-of-points-from-grid-queries
+id: 2503
 tags: ['Array', 'Sorting', 'Matrix', 'Breadth-First Search', 'Two Pointers', 'Heap (Priority Queue)', 'Union-Find']
 difficulty: Hard
-created: 2025-03-27
 ---
 [Leetcode 2503. Maximum Number of Points From Grid Queries](https://leetcode.com/problems/maximum-number-of-points-from-grid-queries)
 

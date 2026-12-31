@@ -1,10 +1,12 @@
 ---
-id: 1658
+topic: Leetcode 1658. Minimum Operations to Reduce X to Zero
+created: 2026-09-23
+updated: 2026-09-23
 title: Minimum Operations to Reduce X to Zero
 title_slug: minimum-operations-to-reduce-x-to-zero
+id: 1658
 tags: ['Array', 'Hash Table', 'Binary Search', 'Prefix Sum', 'Sliding Window']
 difficulty: Medium
-created: 2026-09-23
 ---
 [Leetcode 1658. Minimum Operations to Reduce X to Zero](https://leetcode.com/problems/minimum-operations-to-reduce-x-to-zero)
 

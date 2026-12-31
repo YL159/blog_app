@@ -1,10 +1,12 @@
 ---
-id: 86
+topic: Leetcode 86. Partition List
+created: 2024-02-16
+updated: 2026-09-10
 title: Partition List
 title_slug: partition-list
+id: 86
 tags: ['Two Pointers', 'Linked List']
 difficulty: Medium
-created: 2024-02-16
 ---
 [Leetcode 86. Partition List](https://leetcode.com/problems/partition-list)
 

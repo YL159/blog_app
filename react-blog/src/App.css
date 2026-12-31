@@ -33,6 +33,11 @@ body {
   tab-size: 4;
 }
 
+nav {
+  /* font 18px * 1.45 ~ 26px */
+  line-height: 1.45;
+}
+
 
 /* Property section style */
 .tag-row {
@@ -59,6 +64,7 @@ body {
 
 /* Main content size querying media */
 main {
+  /* 16px * 1.125 = 18px */
   font-size: 1.125em;
   padding: 2em 4em 3em 2em;
 }

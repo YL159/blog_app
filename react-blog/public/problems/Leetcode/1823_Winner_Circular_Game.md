@@ -1,10 +1,12 @@
 ---
-id: 1823
+topic: Leetcode 1823. Find the Winner of the Circular Game
+created: 2024-07-22
+updated: 2024-07-24
 title: Find the Winner of the Circular Game
 title_slug: find-the-winner-of-the-circular-game
+id: 1823
 tags: ['Array', 'Math', 'Simulation', 'Queue', 'Recursion']
 difficulty: Medium
-created: 2024-07-22
 ---
 [Leetcode 1823. Find the Winner of the Circular Game](https://leetcode.com/problems/find-the-winner-of-the-circular-game)
 

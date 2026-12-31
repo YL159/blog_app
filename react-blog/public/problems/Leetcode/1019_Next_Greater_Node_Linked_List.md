@@ -1,10 +1,12 @@
 ---
-id: 1019
+topic: Leetcode 1019. Next Greater Node In Linked List
+created: 2024-08-12
+updated: 2024-08-12
 title: Next Greater Node In Linked List
 title_slug: next-greater-node-in-linked-list
+id: 1019
 tags: ['Array', 'Stack', 'Linked List', 'Monotonic Stack']
 difficulty: Medium
-created: 2024-08-13
 ---
 [Leetcode 1019. Next Greater Node In Linked List](https://leetcode.com/problems/next-greater-node-in-linked-list)
 

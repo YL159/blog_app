@@ -1,10 +1,12 @@
 ---
-id: 2799
+topic: Leetcode 2799. Count Complete Subarrays in an Array
+created: 2024-10-11
+updated: 2024-10-11
 title: Count Complete Subarrays in an Array
 title_slug: count-complete-subarrays-in-an-array
+id: 2799
 tags: ['Array', 'Hash Table', 'Sliding Window']
 difficulty: Medium
-created: 2024-10-12
 ---
 [Leetcode 2799. Count Complete Subarrays in an Array](https://leetcode.com/problems/count-complete-subarrays-in-an-array)
 

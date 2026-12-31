@@ -1,10 +1,12 @@
 ---
-id: 1015
+topic: Leetcode 1015. Smallest Integer Divisible by K
+created: 2025-02-20
+updated: 2025-02-20
 title: Smallest Integer Divisible by K
 title_slug: smallest-integer-divisible-by-k
+id: 1015
 tags: ['Hash Table', 'Math']
 difficulty: Medium
-created: 2025-02-20
 ---
 [Leetcode 1015. Smallest Integer Divisible by K](https://leetcode.com/problems/smallest-integer-divisible-by-k)
 

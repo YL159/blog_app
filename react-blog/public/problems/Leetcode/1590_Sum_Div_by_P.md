@@ -1,10 +1,12 @@
 ---
-id: 1590
+topic: Leetcode 1590. Make Sum Divisible by P
+created: 2024-09-24
+updated: 2024-09-24
 title: Make Sum Divisible by P
 title_slug: make-sum-divisible-by-p
+id: 1590
 tags: ['Array', 'Hash Table', 'Prefix Sum']
 difficulty: Medium
-created: 2024-09-24
 ---
 [Leetcode 1590. Make Sum Divisible by P](https://leetcode.com/problems/make-sum-divisible-by-p)
 

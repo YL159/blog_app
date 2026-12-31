@@ -1,10 +1,12 @@
 ---
-id: 1987
+topic: Leetcode 1987. Number of Unique Good Subsequences
+created: 2025-07-06
+updated: 2026-09-05
 title: Number of Unique Good Subsequences
 title_slug: number-of-unique-good-subsequences
+id: 1987
 tags: ['String', 'Dynamic Programming']
 difficulty: Hard
-created: 2025-07-06
 ---
 [Leetcode 1987. Number of Unique Good Subsequences](https://leetcode.com/problems/number-of-unique-good-subsequences)
 

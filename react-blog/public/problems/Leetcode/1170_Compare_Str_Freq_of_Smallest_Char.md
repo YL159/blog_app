@@ -1,10 +1,12 @@
 ---
-id: 1170
+topic: Leetcode 1170. Compare Strings by Frequency of the Smallest Character
+created: 2024-11-30
+updated: 2024-12-01
 title: Compare Strings by Frequency of the Smallest Character
 title_slug: compare-strings-by-frequency-of-the-smallest-character
+id: 1170
 tags: ['Array', 'String', 'Hash Table', 'Sorting', 'Binary Search']
 difficulty: Medium
-created: 2024-11-30
 ---
 [Leetcode 1170. Compare Strings by Frequency of the Smallest Character](https://leetcode.com/problems/compare-strings-by-frequency-of-the-smallest-character)
 

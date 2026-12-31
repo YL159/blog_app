@@ -1,10 +1,12 @@
 ---
-id: 3186
+topic: Leetcode 3186. Maximum Total Damage With Spell Casting
+created: 2025-10-12
+updated: 2025-10-12
 title: Maximum Total Damage With Spell Casting
 title_slug: maximum-total-damage-with-spell-casting
+id: 3186
 tags: ['Array', 'Hash Table', 'Dynamic Programming', 'Sorting', 'Binary Search', 'Two Pointers', 'Counting']
 difficulty: Medium
-created: 2025-10-12
 ---
 [Leetcode 3186. Maximum Total Damage With Spell Casting](https://leetcode.com/problems/maximum-total-damage-with-spell-casting)
 

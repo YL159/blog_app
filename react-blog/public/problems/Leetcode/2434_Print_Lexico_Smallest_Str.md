@@ -1,10 +1,12 @@
 ---
-id: 2434
+topic: Leetcode 2434. Using a Robot to Print the Lexicographically Smallest String
+created: 2025-06-06
+updated: 2025-06-06
 title: Using a Robot to Print the Lexicographically Smallest String
 title_slug: using-a-robot-to-print-the-lexicographically-smallest-string
+id: 2434
 tags: ['String', 'Hash Table', 'Greedy', 'Stack']
 difficulty: Medium
-created: 2025-06-06
 ---
 [Leetcode 2434. Using a Robot to Print the Lexicographically Smallest String](https://leetcode.com/problems/using-a-robot-to-print-the-lexicographically-smallest-string)
 

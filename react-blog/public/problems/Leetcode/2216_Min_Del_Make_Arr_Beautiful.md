@@ -1,10 +1,12 @@
 ---
-id: 2216
+topic: Leetcode 2216. Minimum Deletions to Make Array Beautiful
+created: 2025-06-04
+updated: 2025-06-04
 title: Minimum Deletions to Make Array Beautiful
 title_slug: minimum-deletions-to-make-array-beautiful
+id: 2216
 tags: ['Array', 'Greedy', 'Stack']
 difficulty: Medium
-created: 2025-06-04
 ---
 [Leetcode 2216. Minimum Deletions to Make Array Beautiful](https://leetcode.com/problems/minimum-deletions-to-make-array-beautiful)
 

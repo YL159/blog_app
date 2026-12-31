@@ -1,10 +1,12 @@
 ---
-id: 1235
+topic: Leetcode 1235. Maximum Profit in Job Scheduling
+created: 2024-10-28
+updated: 2025-06-27
 title: Maximum Profit in Job Scheduling
 title_slug: maximum-profit-in-job-scheduling
+id: 1235
 tags: ['Array', 'Dynamic Programming', 'Sorting', 'Binary Search']
 difficulty: Hard
-created: 2024-10-28
 ---
 [Leetcode 1235. Maximum Profit in Job Scheduling](https://leetcode.com/problems/maximum-profit-in-job-scheduling)
 

@@ -1,10 +1,12 @@
 ---
-id: 91
+topic: Leetcode 91. Decode Ways
+created: 2024-09-30
+updated: 2024-10-02
 title: Decode Ways
 title_slug: decode-ways
+id: 91
 tags: ['String', 'Dynamic Programming']
 difficulty: Medium
-created: 2024-09-30
 ---
 [Leetcode 91. Decode Ways](https://leetcode.com/problems/decode-ways)
 

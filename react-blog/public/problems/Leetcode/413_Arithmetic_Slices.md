@@ -1,10 +1,12 @@
 ---
-id: 413
+topic: Leetcode 413. Arithmetic Slices
+created: 2024-07-25
+updated: 2024-07-25
 title: Arithmetic Slices
 title_slug: arithmetic-slices
+id: 413
 tags: ['Array', 'Dynamic Programming', 'Sliding Window']
 difficulty: Medium
-created: 2024-07-25
 ---
 [Leetcode 413. Arithmetic Slices](https://leetcode.com/problems/arithmetic-slices)
 

@@ -1,10 +1,12 @@
 ---
-id: 621
+topic: Leetcode 621. Task Scheduler
+created: 2026-03-13
+updated: 2026-03-13
 title: Task Scheduler
 title_slug: task-scheduler
+id: 621
 tags: ['Array', 'Hash Table', 'Sorting', 'Greedy', 'Heap (Priority Queue)', 'Counting']
 difficulty: Medium
-created: 2026-03-13
 ---
 [Leetcode 621. Task Scheduler](https://leetcode.com/problems/task-scheduler)
 

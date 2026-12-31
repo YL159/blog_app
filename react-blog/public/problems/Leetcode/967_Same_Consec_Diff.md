@@ -1,10 +1,12 @@
 ---
-id: 967
+topic: Leetcode 967. Numbers With Same Consecutive Differences
+created: 2025-01-23
+updated: 2025-01-23
 title: Numbers With Same Consecutive Differences
 title_slug: numbers-with-same-consecutive-differences
+id: 967
 tags: ['Breadth-First Search', 'Backtracking']
 difficulty: Medium
-created: 2025-01-23
 ---
 [Leetcode 967. Numbers With Same Consecutive Differences](https://leetcode.com/problems/numbers-with-same-consecutive-differences)
 

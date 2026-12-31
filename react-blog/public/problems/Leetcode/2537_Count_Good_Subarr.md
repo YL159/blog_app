@@ -1,10 +1,12 @@
 ---
-id: 2537
+topic: Leetcode 2537. Count the Number of Good Subarrays
+created: 2024-12-05
+updated: 2025-04-15
 title: Count the Number of Good Subarrays
 title_slug: count-the-number-of-good-subarrays
+id: 2537
 tags: ['Array', 'Hash Table', 'Sliding Window']
 difficulty: Medium
-created: 2024-12-05
 ---
 [Leetcode 2537. Count the Number of Good Subarrays](https://leetcode.com/problems/count-the-number-of-good-subarrays)
 

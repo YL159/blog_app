@@ -1,10 +1,12 @@
 ---
-id: 1944
+topic: Leetcode 1944. Number of Visible People in a Queue
+created: 2024-11-06
+updated: 2024-11-06
 title: Number of Visible People in a Queue
 title_slug: number-of-visible-people-in-a-queue
+id: 1944
 tags: ['Array', 'Stack', 'Monotonic Stack']
 difficulty: Hard
-created: 2024-11-06
 ---
 [Leetcode 1944. Number of Visible People in a Queue](https://leetcode.com/problems/number-of-visible-people-in-a-queue)
 

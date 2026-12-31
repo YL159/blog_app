@@ -1,10 +1,12 @@
 ---
-id: 3372
+topic: Leetcode 3372. Maximize the Number of Target Nodes After Connecting Trees I
+created: 2024-12-12
+updated: 2024-12-12
 title: Maximize the Number of Target Nodes After Connecting Trees I
 title_slug: maximize-the-number-of-target-nodes-after-connecting-trees-i
+id: 3372
 tags: ['Depth-First Search', 'Tree', 'Breadth-First Search']
 difficulty: Medium
-created: 2024-12-12
 ---
 [Leetcode 3372. Maximize the Number of Target Nodes After Connecting Trees I](https://leetcode.com/problems/maximize-the-number-of-target-nodes-after-connecting-trees-i)
 

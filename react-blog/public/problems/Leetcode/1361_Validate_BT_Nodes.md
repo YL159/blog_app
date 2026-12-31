@@ -1,10 +1,12 @@
 ---
-id: 1361
+topic: Leetcode 1361. Validate Binary Tree Nodes
+created: 2024-07-12
+updated: 2024-07-12
 title: Validate Binary Tree Nodes
 title_slug: validate-binary-tree-nodes
+id: 1361
 tags: ['Depth-First Search', 'Tree', 'Breadth-First Search', 'Graph Theory', 'Binary Tree', 'Union-Find']
 difficulty: Medium
-created: 2024-07-12
 ---
 [Leetcode 1361. Validate Binary Tree Nodes](https://leetcode.com/problems/validate-binary-tree-nodes)
 

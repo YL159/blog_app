@@ -1,10 +1,12 @@
 ---
-id: 2049
+topic: Leetcode 2049. Count Nodes With the Highest Score
+created: 2024-07-11
+updated: 2024-07-11
 title: Count Nodes With the Highest Score
 title_slug: count-nodes-with-the-highest-score
+id: 2049
 tags: ['Array', 'Depth-First Search', 'Tree', 'Binary Tree']
 difficulty: Medium
-created: 2024-07-11
 ---
 [Leetcode 2049. Count Nodes With the Highest Score](https://leetcode.com/problems/count-nodes-with-the-highest-score)
 

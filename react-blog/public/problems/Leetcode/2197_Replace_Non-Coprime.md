@@ -1,10 +1,12 @@
 ---
-id: 2197
+topic: Leetcode 2197. Replace Non-Coprime Numbers in Array
+created: 2025-09-24
+updated: 2025-09-24
 title: Replace Non-Coprime Numbers in Array
 title_slug: replace-non-coprime-numbers-in-array
+id: 2197
 tags: ['Array', 'Math', 'Stack', 'Number Theory']
 difficulty: Hard
-created: 2025-09-24
 ---
 [Leetcode 2197. Replace Non-Coprime Numbers in Array](https://leetcode.com/problems/replace-non-coprime-numbers-in-array)
 

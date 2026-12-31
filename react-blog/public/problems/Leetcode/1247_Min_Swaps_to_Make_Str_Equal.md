@@ -1,10 +1,12 @@
 ---
-id: 1247
+topic: Leetcode 1247. Minimum Swaps to Make Strings Equal
+created: 2025-01-23
+updated: 2025-01-23
 title: Minimum Swaps to Make Strings Equal
 title_slug: minimum-swaps-to-make-strings-equal
+id: 1247
 tags: ['String', 'Math', 'Greedy']
 difficulty: Medium
-created: 2025-01-23
 ---
 [Leetcode 1247. Minimum Swaps to Make Strings Equal](https://leetcode.com/problems/minimum-swaps-to-make-strings-equal)
 

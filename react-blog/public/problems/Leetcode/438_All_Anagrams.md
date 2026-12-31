@@ -1,10 +1,12 @@
 ---
-id: 438
+topic: LeetCode 438. Find All Anagrams in a String
+created: 2024-01-10
+updated: 2026-08-31
 title: Find All Anagrams in a String
 title_slug: find-all-anagrams-in-a-string
+id: 438
 tags: ['String', 'Hash Table', 'Sliding Window']
 difficulty: Medium
-created: 2024-01-10
 ---
 [LeetCode 438. Find All Anagrams in a String](https://leetcode.com/problems/find-all-anagrams-in-a-string)
 

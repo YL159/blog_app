@@ -1,10 +1,12 @@
 ---
-id: 931
+topic: Leetcode 931. Minimum Falling Path Sum
+created: 2024-08-01
+updated: 2024-08-01
 title: Minimum Falling Path Sum
 title_slug: minimum-falling-path-sum
+id: 931
 tags: ['Array', 'Dynamic Programming', 'Matrix']
 difficulty: Medium
-created: 2024-08-01
 ---
 [Leetcode 931. Minimum Falling Path Sum](https://leetcode.com/problems/minimum-falling-path-sum)
 

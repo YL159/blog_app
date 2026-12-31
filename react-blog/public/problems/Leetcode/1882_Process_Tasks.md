@@ -1,10 +1,12 @@
 ---
-id: 1882
+topic: Leetcode 1882. Process Tasks Using Servers
+created: 2026-11-08
+updated: 2026-11-09
 title: Process Tasks Using Servers
 title_slug: process-tasks-using-servers
+id: 1882
 tags: ['Array', 'Heap (Priority Queue)']
 difficulty: Medium
-created: 2026-11-08
 ---
 [Leetcode 1882. Process Tasks Using Servers](https://leetcode.com/problems/process-tasks-using-servers)
 

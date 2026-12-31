@@ -1,10 +1,12 @@
 ---
-id: 32
+topic: Leetcode 32. Longest Valid Parentheses
+created: 2025-01-23
+updated: 2026-03-26
 title: Longest Valid Parentheses
 title_slug: longest-valid-parentheses
+id: 32
 tags: ['String', 'Dynamic Programming', 'Stack']
 difficulty: Hard
-created: 2025-01-23
 ---
 [Leetcode 32. Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses)
 

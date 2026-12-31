@@ -1,10 +1,12 @@
 ---
-id: 2370
+topic: Leetcode 2370. Longest Ideal Subsequence
+created: 2024-09-09
+updated: 2024-09-09
 title: Longest Ideal Subsequence
 title_slug: longest-ideal-subsequence
+id: 2370
 tags: ['String', 'Hash Table', 'Dynamic Programming']
 difficulty: Medium
-created: 2024-09-09
 ---
 [Leetcode 2370. Longest Ideal Subsequence](https://leetcode.com/problems/longest-ideal-subsequence)
 

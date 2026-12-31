@@ -1,10 +1,12 @@
 ---
-id: 2484
+topic: Leetcode 2484. Count Palindromic Subsequences
+created: 2025-01-09
+updated: 2025-01-09
 title: Count Palindromic Subsequences
 title_slug: count-palindromic-subsequences
+id: 2484
 tags: ['String', 'Dynamic Programming']
 difficulty: Hard
-created: 2025-01-09
 ---
 [Leetcode 2484. Count Palindromic Subsequences](https://leetcode.com/problems/count-palindromic-subsequences)
 

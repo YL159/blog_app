@@ -1,10 +1,12 @@
 ---
-id: 1387
+topic: Leetcode 1387. Sort Integers by The Power Value
+created: 2024-04-17
+updated: 2024-04-17
 title: Sort Integers by The Power Value
 title_slug: sort-integers-by-the-power-value
+id: 1387
 tags: ['Dynamic Programming', 'Sorting', 'Memoization']
 difficulty: Medium
-created: 2024-04-17
 ---
 [Leetcode 1387. Sort Integers by The Power Value](https://leetcode.com/problems/sort-integers-by-the-power-value)
 

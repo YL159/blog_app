@@ -1,10 +1,12 @@
 ---
-id: 1014
+topic: Leetcode 1014. Best Sightseeing Pair
+created: 2025-05-08
+updated: 2025-05-08
 title: Best Sightseeing Pair
 title_slug: best-sightseeing-pair
+id: 1014
 tags: ['Array', 'Dynamic Programming']
 difficulty: Medium
-created: 2025-05-08
 ---
 [Leetcode 1014. Best Sightseeing Pair](https://leetcode.com/problems/best-sightseeing-pair)
 

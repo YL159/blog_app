@@ -1,10 +1,12 @@
 ---
-id: 930
+topic: Leetcode 930. Binary Subarrays With Sum
+created: 2024-05-16
+updated: 2026-09-01
 title: Binary Subarrays With Sum
 title_slug: binary-subarrays-with-sum
+id: 930
 tags: ['Array', 'Hash Table', 'Prefix Sum', 'Sliding Window']
 difficulty: Medium
-created: 2024-05-16
 ---
 [Leetcode 930. Binary Subarrays With Sum](https://leetcode.com/problems/binary-subarrays-with-sum)
 

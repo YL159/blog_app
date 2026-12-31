@@ -1,10 +1,12 @@
 ---
-id: 3756
+topic: Leetcode 3756. Concatenate Non-Zero Digits and Multiply by Sum II
+created: 2026-07-07
+updated: 2026-10-04
 title: Concatenate Non-Zero Digits and Multiply by Sum II
 title_slug: concatenate-non-zero-digits-and-multiply-by-sum-ii
+id: 3756
 tags: ['String', 'Math', 'Prefix Sum']
 difficulty: Medium
-created: 2026-07-07
 ---
 [Leetcode 3756. Concatenate Non-Zero Digits and Multiply by Sum II](https://leetcode.com/problems/concatenate-non-zero-digits-and-multiply-by-sum-ii)
 

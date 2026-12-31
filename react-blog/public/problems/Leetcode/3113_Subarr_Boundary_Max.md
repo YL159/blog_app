@@ -1,10 +1,12 @@
 ---
-id: 3113
+topic: Leetcode 3113. Find the Number of Subarrays Where Boundary Elements Are Maximum
+created: 2025-04-21
+updated: 2025-04-21
 title: Find the Number of Subarrays Where Boundary Elements Are Maximum
 title_slug: find-the-number-of-subarrays-where-boundary-elements-are-maximum
+id: 3113
 tags: ['Array', 'Binary Search', 'Stack', 'Monotonic Stack']
 difficulty: Hard
-created: 2025-04-21
 ---
 [Leetcode 3113. Find the Number of Subarrays Where Boundary Elements Are Maximum](https://leetcode.com/problems/find-the-number-of-subarrays-where-boundary-elements-are-maximum)
 

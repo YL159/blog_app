@@ -1,10 +1,12 @@
 ---
-id: 3900
+topic: Leetcode 3900. Longest Balanced Substring After One Swap
+created: 2026-04-20
+updated: 2026-04-20
 title: Longest Balanced Substring After One Swap
 title_slug: longest-balanced-substring-after-one-swap
+id: 3900
 tags: ['String', 'Hash Table', 'Prefix Sum']
 difficulty: Medium
-created: 2026-04-20
 ---
 [Leetcode 3900. Longest Balanced Substring After One Swap](https://leetcode.com/problems/longest-balanced-substring-after-one-swap)
 

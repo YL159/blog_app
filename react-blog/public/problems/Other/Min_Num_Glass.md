@@ -1,7 +1,9 @@
 ---
+topic: Codility - Mininum Number of Glasses
+created: 2026-06-09
+updated: 2026-09-05
 title: Mininum Number of Glasses
 title_slug: mininum-number-of-glasses
-created: 2026-06-09
 ---
 Codility
 

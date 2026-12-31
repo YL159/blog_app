@@ -1,10 +1,12 @@
 ---
-id: 2939
+topic: Leetcode 2939. Maximum Xor Product
+created: 2025-10-15
+updated: 2025-10-15
 title: Maximum Xor Product
 title_slug: maximum-xor-product
+id: 2939
 tags: ['Math', 'Greedy', 'Bit Manipulation']
 difficulty: Medium
-created: 2025-10-15
 ---
 [Leetcode 2939. Maximum Xor Product](https://leetcode.com/problems/maximum-xor-product)
 

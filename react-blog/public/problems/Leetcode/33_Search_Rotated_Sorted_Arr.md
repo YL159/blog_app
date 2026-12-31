@@ -1,10 +1,12 @@
 ---
-id: 33
+topic: Leetcode 33. Search in Rotated Sorted Array
+created: 2024-10-02
+updated: 2025-11-05
 title: Search in Rotated Sorted Array
 title_slug: search-in-rotated-sorted-array
+id: 33
 tags: ['Array', 'Binary Search']
 difficulty: Medium
-created: 2024-10-02
 ---
 [Leetcode 33. Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array)
 

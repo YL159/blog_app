@@ -1,10 +1,12 @@
 ---
-id: 1020
+topic: Leetcode 1020. Number of Enclaves
+created: 2024-07-25
+updated: 2024-07-25
 title: Number of Enclaves
 title_slug: number-of-enclaves
+id: 1020
 tags: ['Array', 'Depth-First Search', 'Matrix', 'Breadth-First Search', 'Union-Find']
 difficulty: Medium
-created: 2024-07-25
 ---
 [Leetcode 1020. Number of Enclaves](https://leetcode.com/problems/number-of-enclaves)
 

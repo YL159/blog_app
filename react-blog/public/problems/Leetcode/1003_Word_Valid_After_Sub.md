@@ -1,10 +1,12 @@
 ---
-id: 1003
+topic: Leetcode 1003. Check If Word Is Valid After Substitutions
+created: 2026-09-30
+updated: 2026-09-30
 title: Check If Word Is Valid After Substitutions
 title_slug: check-if-word-is-valid-after-substitutions
+id: 1003
 tags: ['String', 'Stack']
 difficulty: Medium
-created: 2026-09-30
 ---
 [Leetcode 1003. Check If Word Is Valid After Substitutions](https://leetcode.com/problems/check-if-word-is-valid-after-substitutions)
 

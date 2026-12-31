@@ -1,10 +1,12 @@
 ---
-id: 1611
+topic: Leetcode 1611. Minimum One Bit Operations to Make Integers Zero
+created: 2025-11-09
+updated: 2025-11-09
 title: Minimum One Bit Operations to Make Integers Zero
 title_slug: minimum-one-bit-operations-to-make-integers-zero
+id: 1611
 tags: ['Math', 'Dynamic Programming', 'Bit Manipulation', 'Recursion', 'Memoization']
 difficulty: Hard
-created: 2025-11-09
 ---
 [Leetcode 1611. Minimum One Bit Operations to Make Integers Zero](https://leetcode.com/problems/minimum-one-bit-operations-to-make-integers-zero)
 

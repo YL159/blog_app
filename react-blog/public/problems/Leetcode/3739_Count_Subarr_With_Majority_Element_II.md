@@ -1,10 +1,12 @@
 ---
-id: 3739
+topic: Leetcode 3739. Count Subarrays With Majority Element II
+created: 2026-06-25
+updated: 2026-06-26
 title: Count Subarrays With Majority Element II
 title_slug: count-subarrays-with-majority-element-ii
+id: 3739
 tags: ['Array', 'Hash Table', 'Prefix Sum', 'Segment Tree', 'Divide and Conquer', 'Merge Sort']
 difficulty: Hard
-created: 2026-06-26
 ---
 [Leetcode 3739. Count Subarrays With Majority Element II](https://leetcode.com/problems/count-subarrays-with-majority-element-ii)
 

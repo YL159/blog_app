@@ -1,10 +1,12 @@
 ---
-id: 3720
+topic: Leetcode 3720. Lexicographically Smallest Permutation Greater Than Target
+created: 2026-08-27
+updated: 2026-10-04
 title: Lexicographically Smallest Permutation Greater Than Target
 title_slug: lexicographically-smallest-permutation-greater-than-target
+id: 3720
 tags: ['String', 'Hash Table', 'Greedy', 'Counting', 'Enumeration']
 difficulty: Medium
-created: 2026-08-27
 ---
 [Leetcode 3720. Lexicographically Smallest Permutation Greater Than Target](https://leetcode.com/problems/lexicographically-smallest-permutation-greater-than-target)
 

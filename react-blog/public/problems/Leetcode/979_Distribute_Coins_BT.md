@@ -1,10 +1,12 @@
 ---
-id: 979
+topic: Leetcode 979. Distribute Coins in Binary Tree
+created: 2024-07-02
+updated: 2024-07-02
 title: Distribute Coins in Binary Tree
 title_slug: distribute-coins-in-binary-tree
+id: 979
 tags: ['Depth-First Search', 'Tree', 'Binary Tree']
 difficulty: Medium
-created: 2024-07-03
 ---
 [Leetcode 979. Distribute Coins in Binary Tree](https://leetcode.com/problems/distribute-coins-in-binary-tree)
 

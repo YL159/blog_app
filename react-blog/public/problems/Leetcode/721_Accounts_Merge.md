@@ -1,10 +1,12 @@
 ---
-id: 721
+topic: LeetCode 721. Accounts Merge
+created: 2024-01-12
+updated: 2026-06-17
 title: Accounts Merge
 title_slug: accounts-merge
+id: 721
 tags: ['Array', 'String', 'Hash Table', 'Sorting', 'Depth-First Search', 'Breadth-First Search', 'Union-Find']
 difficulty: Medium
-created: 2024-01-12
 ---
 [LeetCode 721. Accounts Merge](https://leetcode.com/problems/accounts-merge)
 

@@ -1,10 +1,12 @@
 ---
-id: 1930
+topic: Leetcode 1930. Unique Length-3 Palindromic Subsequences
+created: 2024-05-14
+updated: 2026-10-04
 title: Unique Length-3 Palindromic Subsequences
 title_slug: unique-length-3-palindromic-subsequences
+id: 1930
 tags: ['String', 'Hash Table', 'Bit Manipulation', 'Prefix Sum']
 difficulty: Medium
-created: 2024-05-14
 ---
 [Leetcode 1930. Unique Length-3 Palindromic Subsequences](https://leetcode.com/problems/unique-length-3-palindromic-subsequences)
 

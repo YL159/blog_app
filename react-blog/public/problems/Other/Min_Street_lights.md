@@ -1,7 +1,9 @@
 ---
+topic: Hackerrank - Minimum street lights
+created: 2024-12-21
+updated: 2026-11-10
 title: Minimum street lights
 title_slug: minimum-street-lights
-created: 2024-12-21
 ---
 Hackerrank
 

@@ -1,10 +1,12 @@
 ---
-id: 2673
+topic: Leetcode 2673. Make Costs of Paths Equal in a Binary Tree
+created: 2024-12-07
+updated: 2024-12-08
 title: Make Costs of Paths Equal in a Binary Tree
 title_slug: make-costs-of-paths-equal-in-a-binary-tree
+id: 2673
 tags: ['Array', 'Dynamic Programming', 'Greedy', 'Tree', 'Binary Tree']
 difficulty: Medium
-created: 2024-12-07
 ---
 [Leetcode 2673. Make Costs of Paths Equal in a Binary Tree](https://leetcode.com/problems/make-costs-of-paths-equal-in-a-binary-tree)
 

@@ -1,10 +1,12 @@
 ---
-id: 1386
+topic: Leetcode 1386. Cinema Seat Allocation
+created: 2026-08-18
+updated: 2026-08-18
 title: Cinema Seat Allocation
 title_slug: cinema-seat-allocation
+id: 1386
 tags: ['Array', 'Hash Table', 'Greedy', 'Bit Manipulation']
 difficulty: Medium
-created: 2026-08-18
 ---
 [Leetcode 1386. Cinema Seat Allocation](https://leetcode.com/problems/cinema-seat-allocation)
 

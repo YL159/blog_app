@@ -1,10 +1,12 @@
 ---
-id: 1269
+topic: Leetcode 1269. Number of Ways to Stay in the Same Place After Some Steps
+created: 2025-05-26
+updated: 2025-05-26
 title: Number of Ways to Stay in the Same Place After Some Steps
 title_slug: number-of-ways-to-stay-in-the-same-place-after-some-steps
+id: 1269
 tags: ['Dynamic Programming']
 difficulty: Hard
-created: 2025-05-26
 ---
 [Leetcode 1269. Number of Ways to Stay in the Same Place After Some Steps](https://leetcode.com/problems/number-of-ways-to-stay-in-the-same-place-after-some-steps)
 

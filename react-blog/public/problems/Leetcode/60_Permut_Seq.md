@@ -1,10 +1,12 @@
 ---
-id: 60
+topic: Leetcode 60. Permutation Sequence
+created: 2026-06-22
+updated: 2026-06-22
 title: Permutation Sequence
 title_slug: permutation-sequence
+id: 60
 tags: ['Math', 'Recursion']
 difficulty: Hard
-created: 2026-06-23
 ---
 [Leetcode 60. Permutation Sequence](https://leetcode.com/problems/permutation-sequence)
 

@@ -1,10 +1,12 @@
 ---
-id: 1442
+topic: Leetcode 1442. Count Triplets That Can Form Two Arrays of Equal XOR
+created: 2025-01-23
+updated: 2025-01-23
 title: Count Triplets That Can Form Two Arrays of Equal XOR
 title_slug: count-triplets-that-can-form-two-arrays-of-equal-xor
+id: 1442
 tags: ['Array', 'Hash Table', 'Math', 'Bit Manipulation', 'Prefix Sum']
 difficulty: Medium
-created: 2025-01-23
 ---
 [Leetcode 1442. Count Triplets That Can Form Two Arrays of Equal XOR](https://leetcode.com/problems/count-triplets-that-can-form-two-arrays-of-equal-xor)
 

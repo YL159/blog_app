@@ -1,10 +1,12 @@
 ---
-id: 1838
+topic: Leetcode 1838. Frequency of the Most Frequent Element
+created: 2025-06-10
+updated: 2025-06-10
 title: Frequency of the Most Frequent Element
 title_slug: frequency-of-the-most-frequent-element
+id: 1838
 tags: ['Array', 'Sorting', 'Greedy', 'Binary Search', 'Prefix Sum', 'Sliding Window']
 difficulty: Medium
-created: 2025-06-10
 ---
 [Leetcode 1838. Frequency of the Most Frequent Element](https://leetcode.com/problems/frequency-of-the-most-frequent-element)
 

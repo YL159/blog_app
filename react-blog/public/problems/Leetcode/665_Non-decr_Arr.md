@@ -1,10 +1,12 @@
 ---
-id: 665
+topic: Leetcode 665. Non-decreasing Array
+created: 2024-12-01
+updated: 2024-12-01
 title: Non-decreasing Array
 title_slug: non-decreasing-array
+id: 665
 tags: ['Array']
 difficulty: Medium
-created: 2024-12-01
 ---
 [Leetcode 665. Non-decreasing Array](https://leetcode.com/problems/non-decreasing-array)
 

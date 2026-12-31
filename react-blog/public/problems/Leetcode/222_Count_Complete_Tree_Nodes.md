@@ -1,10 +1,12 @@
 ---
-id: 222
+topic: Leetcode 222. Count Complete Tree Nodes
+created: 2025-11-16
+updated: 2025-11-16
 title: Count Complete Tree Nodes
 title_slug: count-complete-tree-nodes
+id: 222
 tags: ['Binary Search', 'Bit Manipulation', 'Tree', 'Binary Tree']
 difficulty: Medium
-created: 2025-11-16
 ---
 [Leetcode 222. Count Complete Tree Nodes](https://leetcode.com/problems/count-complete-tree-nodes)
 

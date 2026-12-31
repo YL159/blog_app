@@ -1,10 +1,12 @@
 ---
-id: 300
+topic: Leetcode 300. Longest Increasing Subsequence
+created: 2024-08-09
+updated: 2024-08-09
 title: Longest Increasing Subsequence
 title_slug: longest-increasing-subsequence
+id: 300
 tags: ['Array', 'Dynamic Programming', 'Binary Search']
 difficulty: Medium
-created: 2024-08-09
 ---
 [Leetcode 300. Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence)
 

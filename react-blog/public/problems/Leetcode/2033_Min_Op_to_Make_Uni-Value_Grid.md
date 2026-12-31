@@ -1,10 +1,12 @@
 ---
-id: 2033
+topic: Leetcode 2033. Minimum Operations to Make a Uni-Value Grid
+created: 2025-01-23
+updated: 2026-04-28
 title: Minimum Operations to Make a Uni-Value Grid
 title_slug: minimum-operations-to-make-a-uni-value-grid
+id: 2033
 tags: ['Array', 'Math', 'Sorting', 'Matrix']
 difficulty: Medium
-created: 2025-01-23
 ---
 [Leetcode 2033. Minimum Operations to Make a Uni-Value Grid](https://leetcode.com/problems/minimum-operations-to-make-a-uni-value-grid)
 

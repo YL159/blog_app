@@ -1,10 +1,12 @@
 ---
-id: 2762
+topic: Leetcode 2762. Continuous Subarrays
+created: 2024-12-14
+updated: 2024-12-14
 title: Continuous Subarrays
 title_slug: continuous-subarrays
+id: 2762
 tags: ['Array', 'Heap (Priority Queue)', 'Sliding Window', 'Ordered Set', 'Queue', 'Monotonic Queue']
 difficulty: Medium
-created: 2024-12-14
 ---
 [Leetcode 2762. Continuous Subarrays](https://leetcode.com/problems/continuous-subarrays)
 

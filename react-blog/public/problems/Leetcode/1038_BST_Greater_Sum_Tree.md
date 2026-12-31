@@ -1,10 +1,12 @@
 ---
-id: 1038
+topic: Leetcode 1038. Binary Search Tree to Greater Sum Tree
+created: 2024-06-28
+updated: 2026-06-17
 title: Binary Search Tree to Greater Sum Tree
 title_slug: binary-search-tree-to-greater-sum-tree
+id: 1038
 tags: ['Depth-First Search', 'Tree', 'Binary Tree', 'Binary Search Tree']
 difficulty: Medium
-created: 2024-06-28
 ---
 [Leetcode 1038. Binary Search Tree to Greater Sum Tree](https://leetcode.com/problems/binary-search-tree-to-greater-sum-tree)
 

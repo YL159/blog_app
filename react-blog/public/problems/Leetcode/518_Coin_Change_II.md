@@ -1,10 +1,12 @@
 ---
-id: 518
+topic: Leetcode 518. Coin Change II
+created: 2024-07-25
+updated: 2024-09-11
 title: Coin Change II
 title_slug: coin-change-ii
+id: 518
 tags: ['Array', 'Dynamic Programming']
 difficulty: Medium
-created: 2024-07-25
 ---
 [Leetcode 518. Coin Change II](https://leetcode.com/problems/coin-change-ii)
 

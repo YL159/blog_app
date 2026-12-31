@@ -1,10 +1,12 @@
 ---
-id: 576
+topic: Leetcode 576. Out of Boundary Paths
+created: 2024-08-15
+updated: 2024-08-15
 title: Out of Boundary Paths
 title_slug: out-of-boundary-paths
+id: 576
 tags: ['Dynamic Programming']
 difficulty: Medium
-created: 2024-08-15
 ---
 [Leetcode 576. Out of Boundary Paths](https://leetcode.com/problems/out-of-boundary-paths)
 

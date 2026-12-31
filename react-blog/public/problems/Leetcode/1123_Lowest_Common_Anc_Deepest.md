@@ -1,10 +1,12 @@
 ---
-id: 1123
+topic: Leetcode 1123. Lowest Common Ancestor of Deepest Leaves
+created: 2024-05-10
+updated: 2025-11-04
 title: Lowest Common Ancestor of Deepest Leaves
 title_slug: lowest-common-ancestor-of-deepest-leaves
+id: 1123
 tags: ['Hash Table', 'Depth-First Search', 'Tree', 'Breadth-First Search', 'Binary Tree']
 difficulty: Medium
-created: 2024-05-10
 ---
 [Leetcode 1123. Lowest Common Ancestor of Deepest Leaves](https://leetcode.com/problems/lowest-common-ancestor-of-deepest-leaves)
 

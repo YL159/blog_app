@@ -1,10 +1,12 @@
 ---
-id: 802
+topic: Leetcode 802. Find Eventual Safe States
+created: 2025-01-24
+updated: 2025-01-24
 title: Find Eventual Safe States
 title_slug: find-eventual-safe-states
+id: 802
 tags: ['Depth-First Search', 'Breadth-First Search', 'Graph Theory', 'Topological Sort']
 difficulty: Medium
-created: 2025-01-24
 ---
 [Leetcode 802. Find Eventual Safe States](https://leetcode.com/problems/find-eventual-safe-states)
 

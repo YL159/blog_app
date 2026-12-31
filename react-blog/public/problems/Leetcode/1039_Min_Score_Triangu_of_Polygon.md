@@ -1,10 +1,12 @@
 ---
-id: 1039
+topic: Leetcode 1039. Minimum Score Triangulation of Polygon
+created: 2025-10-01
+updated: 2025-10-01
 title: Minimum Score Triangulation of Polygon
 title_slug: minimum-score-triangulation-of-polygon
+id: 1039
 tags: ['Array', 'Dynamic Programming']
 difficulty: Medium
-created: 2025-10-01
 ---
 [Leetcode 1039. Minimum Score Triangulation of Polygon](https://leetcode.com/problems/minimum-score-triangulation-of-polygon)
 

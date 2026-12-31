@@ -1,10 +1,12 @@
 ---
-id: 1319
+topic: Leetcode 1319. Number of Operations to Make Network Connected
+created: 2024-04-25
+updated: 2024-04-25
 title: Number of Operations to Make Network Connected
 title_slug: number-of-operations-to-make-network-connected
+id: 1319
 tags: ['Depth-First Search', 'Breadth-First Search', 'Graph Theory', 'Union-Find']
 difficulty: Medium
-created: 2024-04-25
 ---
 [Leetcode 1319. Number of Operations to Make Network Connected](https://leetcode.com/problems/number-of-operations-to-make-network-connected)
 

@@ -1,10 +1,12 @@
 ---
-id: 1911
+topic: Leetcode 1911. Maximum Alternating Subsequence Sum
+created: 2024-08-07
+updated: 2024-08-09
 title: Maximum Alternating Subsequence Sum
 title_slug: maximum-alternating-subsequence-sum
+id: 1911
 tags: ['Array', 'Dynamic Programming']
 difficulty: Medium
-created: 2024-08-07
 ---
 [Leetcode 1911. Maximum Alternating Subsequence Sum](https://leetcode.com/problems/maximum-alternating-subsequence-sum)
 

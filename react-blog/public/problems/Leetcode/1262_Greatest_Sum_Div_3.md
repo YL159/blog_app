@@ -1,10 +1,12 @@
 ---
-id: 1262
+topic: Leetcode 1262. Greatest Sum Divisible by Three
+created: 2024-08-09
+updated: 2024-08-10
 title: Greatest Sum Divisible by Three
 title_slug: greatest-sum-divisible-by-three
+id: 1262
 tags: ['Array', 'Dynamic Programming', 'Sorting', 'Greedy']
 difficulty: Medium
-created: 2024-08-10
 ---
 [Leetcode 1262. Greatest Sum Divisible by Three](https://leetcode.com/problems/greatest-sum-divisible-by-three)
 

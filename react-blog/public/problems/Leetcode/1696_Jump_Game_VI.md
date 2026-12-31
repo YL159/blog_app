@@ -1,10 +1,12 @@
 ---
-id: 1696
+topic: Leetcode 1696. Jump Game VI
+created: 2025-06-06
+updated: 2025-06-06
 title: Jump Game VI
 title_slug: jump-game-vi
+id: 1696
 tags: ['Array', 'Dynamic Programming', 'Heap (Priority Queue)', 'Queue', 'Monotonic Queue']
 difficulty: Medium
-created: 2025-06-06
 ---
 [Leetcode 1696. Jump Game VI](https://leetcode.com/problems/jump-game-vi)
 

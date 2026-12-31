@@ -1,10 +1,12 @@
 ---
-id: 2965
+topic: Leetcode 2965. Find Missing and Repeated Values
+created: 2025-03-10
+updated: 2025-03-10
 title: Find Missing and Repeated Values
 title_slug: find-missing-and-repeated-values
+id: 2965
 tags: ['Array', 'Hash Table', 'Math', 'Matrix']
 difficulty: Easy
-created: 2025-03-10
 ---
 [Leetcode 2965. Find Missing and Repeated Values](https://leetcode.com/problems/find-missing-and-repeated-values)
 

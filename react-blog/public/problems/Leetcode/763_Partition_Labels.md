@@ -1,10 +1,12 @@
 ---
-id: 763
+topic: Leetcode 763. Partition Labels
+created: 2024-04-10
+updated: 2024-04-10
 title: Partition Labels
 title_slug: partition-labels
+id: 763
 tags: ['String', 'Hash Table', 'Greedy', 'Two Pointers']
 difficulty: Medium
-created: 2024-04-10
 ---
 [Leetcode 763. Partition Labels](https://leetcode.com/problems/partition-labels)
 

@@ -1,10 +1,12 @@
 ---
-id: 30
+topic: Leetcode 30. Substring with Concatenation of All Words
+created: 2025-01-15
+updated: 2025-01-23
 title: Substring with Concatenation of All Words
 title_slug: substring-with-concatenation-of-all-words
+id: 30
 tags: ['String', 'Hash Table', 'Sliding Window']
 difficulty: Hard
-created: 2025-01-15
 ---
 [Leetcode 30. Substring with Concatenation of All Words](https://leetcode.com/problems/substring-with-concatenation-of-all-words)
 

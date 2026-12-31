@@ -1,10 +1,12 @@
 ---
-id: 386
+topic: Leetcode 386. Lexicographical Numbers
+created: 2025-06-08
+updated: 2025-06-08
 title: Lexicographical Numbers
 title_slug: lexicographical-numbers
+id: 386
 tags: ['Depth-First Search', 'Trie']
 difficulty: Medium
-created: 2025-06-08
 ---
 [Leetcode 386. Lexicographical Numbers](https://leetcode.com/problems/lexicographical-numbers)
 

@@ -1,10 +1,12 @@
 ---
-id: 611
+topic: Leetcode 611. Valid Triangle Number
+created: 2025-09-25
+updated: 2026-10-04
 title: Valid Triangle Number
 title_slug: valid-triangle-number
+id: 611
 tags: ['Array', 'Sorting', 'Greedy', 'Binary Search', 'Two Pointers']
 difficulty: Medium
-created: 2025-09-25
 ---
 [Leetcode 611. Valid Triangle Number](https://leetcode.com/problems/valid-triangle-number)
 

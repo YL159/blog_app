@@ -1,10 +1,12 @@
 ---
-id: 1606
+topic: Leetcode 1606. Find Servers That Handled Most Number of Requests
+created: 2026-11-09
+updated: 2026-11-09
 title: Find Servers That Handled Most Number of Requests
 title_slug: find-servers-that-handled-most-number-of-requests
+id: 1606
 tags: ['Array', 'Heap (Priority Queue)', 'Simulation', 'Ordered Set']
 difficulty: Hard
-created: 2026-11-09
 ---
 [Leetcode 1606. Find Servers That Handled Most Number of Requests](https://leetcode.com/problems/find-servers-that-handled-most-number-of-requests)
 

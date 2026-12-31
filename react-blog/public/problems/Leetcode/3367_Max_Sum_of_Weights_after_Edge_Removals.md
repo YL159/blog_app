@@ -1,10 +1,12 @@
 ---
-id: 3367
+topic: Leetcode 3367. Maximize Sum of Weights after Edge Removals
+created: 2025-01-10
+updated: 2025-01-10
 title: Maximize Sum of Weights after Edge Removals
 title_slug: maximize-sum-of-weights-after-edge-removals
+id: 3367
 tags: ['Dynamic Programming', 'Sorting', 'Depth-First Search', 'Tree']
 difficulty: Hard
-created: 2025-01-10
 ---
 [Leetcode 3367. Maximize Sum of Weights after Edge Removals](https://leetcode.com/problems/maximize-sum-of-weights-after-edge-removals)
 

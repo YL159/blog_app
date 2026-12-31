@@ -1,10 +1,12 @@
 ---
-id: 1027
+topic: Leetcode 1027. Longest Arithmetic Subsequence
+created: 2025-11-04
+updated: 2025-11-04
 title: Longest Arithmetic Subsequence
 title_slug: longest-arithmetic-subsequence
+id: 1027
 tags: ['Array', 'Hash Table', 'Dynamic Programming', 'Binary Search']
 difficulty: Medium
-created: 2025-11-04
 ---
 [Leetcode 1027. Longest Arithmetic Subsequence](https://leetcode.com/problems/longest-arithmetic-subsequence)
 

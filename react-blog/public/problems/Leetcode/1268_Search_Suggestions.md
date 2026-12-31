@@ -1,10 +1,12 @@
 ---
-id: 1268
+topic: Leetcode 1268. Search Suggestions System
+created: 2024-04-25
+updated: 2024-04-25
 title: Search Suggestions System
 title_slug: search-suggestions-system
+id: 1268
 tags: ['Array', 'String', 'Sorting', 'Binary Search', 'Heap (Priority Queue)', 'Trie']
 difficulty: Medium
-created: 2024-04-25
 ---
 [Leetcode 1268. Search Suggestions System](https://leetcode.com/problems/search-suggestions-system)
 

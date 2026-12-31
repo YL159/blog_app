@@ -1,10 +1,12 @@
 ---
-id: 11
+topic: Leetcode 11. Container With Most Water
+created: 2026-07-30
+updated: 2026-07-30
 title: Container With Most Water
 title_slug: container-with-most-water
+id: 11
 tags: ['Array', 'Greedy', 'Two Pointers']
 difficulty: Medium
-created: 2026-07-30
 ---
 [Leetcode 11. Container With Most Water](https://leetcode.com/problems/container-with-most-water)
 

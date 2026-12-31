@@ -1,10 +1,12 @@
 ---
-id: 2182
+topic: Leetcode 2182. Construct String With Repeat Limit
+created: 2024-10-11
+updated: 2024-10-12
 title: Construct String With Repeat Limit
 title_slug: construct-string-with-repeat-limit
+id: 2182
 tags: ['String', 'Hash Table', 'Greedy', 'Heap (Priority Queue)', 'Counting']
 difficulty: Medium
-created: 2024-10-12
 ---
 [Leetcode 2182. Construct String With Repeat Limit](https://leetcode.com/problems/construct-string-with-repeat-limit)
 

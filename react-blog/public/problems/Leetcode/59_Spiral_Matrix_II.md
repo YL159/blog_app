@@ -1,10 +1,12 @@
 ---
-id: 59
+topic: Leetcode 59. Spiral Matrix II
+created: 2026-03-19
+updated: 2026-03-19
 title: Spiral Matrix II
 title_slug: spiral-matrix-ii
+id: 59
 tags: ['Array', 'Matrix', 'Simulation']
 difficulty: Medium
-created: 2026-03-20
 ---
 [Leetcode 59. Spiral Matrix II](https://leetcode.com/problems/spiral-matrix-ii)
 

@@ -1,10 +1,12 @@
 ---
-id: 1547
+topic: Leetcode 1547. Minimum Cost to Cut a Stick
+created: 2026-03-12
+updated: 2026-03-12
 title: Minimum Cost to Cut a Stick
 title_slug: minimum-cost-to-cut-a-stick
+id: 1547
 tags: ['Array', 'Dynamic Programming', 'Sorting']
 difficulty: Hard
-created: 2026-03-12
 ---
 [Leetcode 1547. Minimum Cost to Cut a Stick](https://leetcode.com/problems/minimum-cost-to-cut-a-stick)
 

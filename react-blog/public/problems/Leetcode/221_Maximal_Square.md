@@ -1,10 +1,12 @@
 ---
-id: 221
+topic: Leetcode 221. Maximal Square
+created: 2024-08-19
+updated: 2026-10-04
 title: Maximal Square
 title_slug: maximal-square
+id: 221
 tags: ['Array', 'Dynamic Programming', 'Matrix']
 difficulty: Medium
-created: 2024-08-19
 ---
 [Leetcode 221. Maximal Square](https://leetcode.com/problems/maximal-square)
 

@@ -1,10 +1,12 @@
 ---
-id: 55
+topic: Leetcode 55. Jump Game
+created: 2026-05-04
+updated: 2026-05-04
 title: Jump Game
 title_slug: jump-game
+id: 55
 tags: ['Array', 'Dynamic Programming', 'Greedy']
 difficulty: Medium
-created: 2026-05-05
 ---
 [Leetcode 55. Jump Game](https://leetcode.com/problems/jump-game)
 

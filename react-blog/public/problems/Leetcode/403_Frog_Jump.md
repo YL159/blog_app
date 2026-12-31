@@ -1,10 +1,12 @@
 ---
-id: 403
+topic: Leetcode 403. Frog Jump
+created: 2025-08-25
+updated: 2025-08-25
 title: Frog Jump
 title_slug: frog-jump
+id: 403
 tags: ['Array', 'Dynamic Programming']
 difficulty: Hard
-created: 2025-08-25
 ---
 [Leetcode 403. Frog Jump](https://leetcode.com/problems/frog-jump)
 

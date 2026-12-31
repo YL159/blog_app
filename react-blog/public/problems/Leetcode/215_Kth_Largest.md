@@ -1,10 +1,12 @@
 ---
-id: 215
+topic: Leetcode 215. Kth Largest Element in an Array
+created: 2025-03-30
+updated: 2025-03-30
 title: Kth Largest Element in an Array
 title_slug: kth-largest-element-in-an-array
+id: 215
 tags: ['Array', 'Sorting', 'Heap (Priority Queue)', 'Divide and Conquer', 'Quickselect']
 difficulty: Medium
-created: 2025-03-30
 ---
 [Leetcode 215. Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array)
 

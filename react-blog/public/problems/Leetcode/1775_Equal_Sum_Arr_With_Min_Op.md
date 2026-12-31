@@ -1,10 +1,12 @@
 ---
-id: 1775
+topic: Leetcode 1775. Equal Sum Arrays With Minimum Number of Operations
+created: 2024-12-04
+updated: 2024-12-04
 title: Equal Sum Arrays With Minimum Number of Operations
 title_slug: equal-sum-arrays-with-minimum-number-of-operations
+id: 1775
 tags: ['Array', 'Hash Table', 'Greedy', 'Counting']
 difficulty: Medium
-created: 2024-12-04
 ---
 [Leetcode 1775. Equal Sum Arrays With Minimum Number of Operations](https://leetcode.com/problems/equal-sum-arrays-with-minimum-number-of-operations)
 

@@ -1,10 +1,12 @@
 ---
-id: 3041
+topic: Leetcode 3041. Maximize Consecutive Elements in an Array After Modification
+created: 2026-11-21
+updated: 2026-11-21
 title: Maximize Consecutive Elements in an Array After Modification
 title_slug: maximize-consecutive-elements-in-an-array-after-modification
+id: 3041
 tags: ['Array', 'Dynamic Programming', 'Sorting']
 difficulty: Hard
-created: 2026-11-21
 ---
 [Leetcode 3041. Maximize Consecutive Elements in an Array After Modification](https://leetcode.com/problems/maximize-consecutive-elements-in-an-array-after-modification)
 

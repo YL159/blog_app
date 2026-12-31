@@ -1,10 +1,12 @@
 ---
-id: 1545
+topic: Leetcode 1545. Find Kth Bit in Nth Binary String
+created: 2024-12-17
+updated: 2026-06-15
 title: Find Kth Bit in Nth Binary String
 title_slug: find-kth-bit-in-nth-binary-string
+id: 1545
 tags: ['String', 'Simulation', 'Recursion']
 difficulty: Medium
-created: 2024-12-17
 ---
 [Leetcode 1545. Find Kth Bit in Nth Binary String](https://leetcode.com/problems/find-kth-bit-in-nth-binary-string)
 

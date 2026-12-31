@@ -1,10 +1,12 @@
 ---
-id: 648
+topic: Leetcode 648. Replace Words
+created: 2024-06-21
+updated: 2024-06-21
 title: Replace Words
 title_slug: replace-words
+id: 648
 tags: ['Array', 'String', 'Hash Table', 'Trie']
 difficulty: Medium
-created: 2024-06-21
 ---
 [Leetcode 648. Replace Words](https://leetcode.com/problems/replace-words)
 

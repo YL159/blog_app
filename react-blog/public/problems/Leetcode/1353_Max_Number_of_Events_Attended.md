@@ -1,10 +1,12 @@
 ---
-id: 1353
+topic: Leetcode 1353. Maximum Number of Events That Can Be Attended
+created: 2025-06-27
+updated: 2025-07-06
 title: Maximum Number of Events That Can Be Attended
 title_slug: maximum-number-of-events-that-can-be-attended
+id: 1353
 tags: ['Array', 'Sorting', 'Greedy', 'Heap (Priority Queue)']
 difficulty: Medium
-created: 2025-06-27
 ---
 [Leetcode 1353. Maximum Number of Events That Can Be Attended](https://leetcode.com/problems/maximum-number-of-events-that-can-be-attended)
 

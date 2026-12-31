@@ -1,10 +1,12 @@
 ---
-id: 790
+topic: Leetcode 790. Domino and Tromino Tiling
+created: 2024-08-16
+updated: 2024-08-16
 title: Domino and Tromino Tiling
 title_slug: domino-and-tromino-tiling
+id: 790
 tags: ['Dynamic Programming']
 difficulty: Medium
-created: 2024-08-16
 ---
 [Leetcode 790. Domino and Tromino Tiling](https://leetcode.com/problems/domino-and-tromino-tiling)
 

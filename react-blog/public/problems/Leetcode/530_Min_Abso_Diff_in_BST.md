@@ -1,10 +1,12 @@
 ---
-id: 530
+topic: Leetcode 530. Minimum Absolute Difference in BST
+created: 2025-12-13
+updated: 2025-12-13
 title: Minimum Absolute Difference in BST
 title_slug: minimum-absolute-difference-in-bst
+id: 530
 tags: ['Depth-First Search', 'Tree', 'Breadth-First Search', 'Binary Tree', 'Binary Search Tree']
 difficulty: Easy
-created: 2025-12-13
 ---
 [Leetcode 530. Minimum Absolute Difference in BST](https://leetcode.com/problems/minimum-absolute-difference-in-bst)
 

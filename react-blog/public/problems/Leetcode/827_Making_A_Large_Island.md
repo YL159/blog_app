@@ -1,10 +1,12 @@
 ---
-id: 827
+topic: Leetcode 827. Making A Large Island
+created: 2025-02-01
+updated: 2025-02-01
 title: Making A Large Island
 title_slug: making-a-large-island
+id: 827
 tags: ['Array', 'Depth-First Search', 'Matrix', 'Breadth-First Search', 'Union-Find']
 difficulty: Hard
-created: 2025-02-01
 ---
 [Leetcode 827. Making A Large Island](https://leetcode.com/problems/making-a-large-island)
 

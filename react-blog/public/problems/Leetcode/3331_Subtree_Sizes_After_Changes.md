@@ -1,10 +1,12 @@
 ---
-id: 3331
+topic: Leetcode 3331. Find Subtree Sizes After Changes
+created: 2026-11-20
+updated: 2026-11-20
 title: Find Subtree Sizes After Changes
 title_slug: find-subtree-sizes-after-changes
+id: 3331
 tags: ['Array', 'String', 'Hash Table', 'Depth-First Search', 'Tree']
 difficulty: Medium
-created: 2026-11-20
 ---
 [Leetcode 3331. Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes)
 

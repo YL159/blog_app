@@ -1,10 +1,12 @@
 ---
-id: 862
+topic: Leetcode 862. Shortest Subarray with Sum at Least K
+created: 2024-11-17
+updated: 2026-08-29
 title: Shortest Subarray with Sum at Least K
 title_slug: shortest-subarray-with-sum-at-least-k
+id: 862
 tags: ['Array', 'Binary Search', 'Prefix Sum', 'Heap (Priority Queue)', 'Sliding Window', 'Queue', 'Monotonic Queue']
 difficulty: Hard
-created: 2024-11-17
 ---
 [Leetcode 862. Shortest Subarray with Sum at Least K](https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k)
 

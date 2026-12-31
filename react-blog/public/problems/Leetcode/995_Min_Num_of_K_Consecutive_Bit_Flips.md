@@ -1,10 +1,12 @@
 ---
-id: 995
+topic: Leetcode 995. Minimum Number of K Consecutive Bit Flips
+created: 2025-03-18
+updated: 2025-03-19
 title: Minimum Number of K Consecutive Bit Flips
 title_slug: minimum-number-of-k-consecutive-bit-flips
+id: 995
 tags: ['Array', 'Bit Manipulation', 'Prefix Sum', 'Sliding Window', 'Queue']
 difficulty: Hard
-created: 2025-03-18
 ---
 [Leetcode 995. Minimum Number of K Consecutive Bit Flips](https://leetcode.com/problems/minimum-number-of-k-consecutive-bit-flips)
 

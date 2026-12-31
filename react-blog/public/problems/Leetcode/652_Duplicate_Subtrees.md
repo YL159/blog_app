@@ -1,10 +1,12 @@
 ---
-id: 652
+topic: Leetcode 652. Find Duplicate Subtrees
+created: 2024-07-07
+updated: 2026-10-04
 title: Find Duplicate Subtrees
 title_slug: find-duplicate-subtrees
+id: 652
 tags: ['Hash Table', 'Depth-First Search', 'Tree', 'Binary Tree']
 difficulty: Medium
-created: 2024-07-07
 ---
 [Leetcode 652. Find Duplicate Subtrees](https://leetcode.com/problems/find-duplicate-subtrees)
 

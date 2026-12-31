@@ -1,10 +1,12 @@
 ---
-id: 331
+topic: Leetcode 331. Verify Preorder Serialization of a Binary Tree
+created: 2024-07-13
+updated: 2024-07-13
 title: Verify Preorder Serialization of a Binary Tree
 title_slug: verify-preorder-serialization-of-a-binary-tree
+id: 331
 tags: ['String', 'Tree', 'Binary Tree', 'Stack']
 difficulty: Medium
-created: 2024-07-13
 ---
 [Leetcode 331. Verify Preorder Serialization of a Binary Tree](https://leetcode.com/problems/verify-preorder-serialization-of-a-binary-tree)
 

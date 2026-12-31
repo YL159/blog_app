@@ -1,10 +1,12 @@
 ---
-id: 2116
+topic: Leetcode 2116. Check if a Parentheses String Can Be Valid
+created: 2025-01-12
+updated: 2025-01-12
 title: Check if a Parentheses String Can Be Valid
 title_slug: check-if-a-parentheses-string-can-be-valid
+id: 2116
 tags: ['String', 'Greedy', 'Stack']
 difficulty: Medium
-created: 2025-01-12
 ---
 [Leetcode 2116. Check if a Parentheses String Can Be Valid](https://leetcode.com/problems/check-if-a-parentheses-string-can-be-valid)
 

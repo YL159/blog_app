@@ -1,10 +1,12 @@
 ---
-id: 3307
+topic: Leetcode 3307. Find the K-th Character in String Game II
+created: 2025-07-06
+updated: 2025-07-06
 title: Find the K-th Character in String Game II
 title_slug: find-the-k-th-character-in-string-game-ii
+id: 3307
 tags: ['Math', 'Bit Manipulation', 'Recursion']
 difficulty: Hard
-created: 2025-07-06
 ---
 [Leetcode 3307. Find the K-th Character in String Game II](https://leetcode.com/problems/find-the-k-th-character-in-string-game-ii)
 

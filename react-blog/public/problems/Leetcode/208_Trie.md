@@ -1,10 +1,12 @@
 ---
-id: 208
+topic: LeetCode 208. Implement Trie (prefix tree)
+created: 2024-01-12
+updated: 2026-06-17
 title: Implement Trie (prefix tree)
 title_slug: implement-trie-prefix-tree
+id: 208
 tags: ['String', 'Hash Table', 'Design', 'Trie']
 difficulty: Medium
-created: 2024-01-12
 ---
 [LeetCode 208. Implement Trie (prefix tree)](https://leetcode.com/problems/implement-trie-prefix-tree)
 

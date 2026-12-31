@@ -1,10 +1,12 @@
 ---
-id: 1438
+topic: Leetcode 1438. Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit
+created: 2025-01-29
+updated: 2025-01-29
 title: Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit
 title_slug: longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit
+id: 1438
 tags: ['Array', 'Heap (Priority Queue)', 'Sliding Window', 'Ordered Set', 'Queue', 'Monotonic Queue']
 difficulty: Medium
-created: 2025-01-29
 ---
 [Leetcode 1438. Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit](https://leetcode.com/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit)
 

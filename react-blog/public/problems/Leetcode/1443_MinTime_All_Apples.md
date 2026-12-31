@@ -1,10 +1,12 @@
 ---
-id: 1443
+topic: Leetcode 1443. Minimum Time to Collect All Apples in a Tree
+created: 2024-05-19
+updated: 2024-05-19
 title: Minimum Time to Collect All Apples in a Tree
 title_slug: minimum-time-to-collect-all-apples-in-a-tree
+id: 1443
 tags: ['Hash Table', 'Depth-First Search', 'Tree', 'Breadth-First Search']
 difficulty: Medium
-created: 2024-05-19
 ---
 [Leetcode 1443. Minimum Time to Collect All Apples in a Tree](https://leetcode.com/problems/minimum-time-to-collect-all-apples-in-a-tree)
 

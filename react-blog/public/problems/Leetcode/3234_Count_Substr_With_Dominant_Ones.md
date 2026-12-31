@@ -1,10 +1,12 @@
 ---
-id: 3234
+topic: Leetcode 3234. Count the Number of Substrings With Dominant Ones
+created: 2025-11-16
+updated: 2025-11-16
 title: Count the Number of Substrings With Dominant Ones
 title_slug: count-the-number-of-substrings-with-dominant-ones
+id: 3234
 tags: ['String', 'Enumeration']
 difficulty: Medium
-created: 2025-11-16
 ---
 [Leetcode 3234. Count the Number of Substrings With Dominant Ones](https://leetcode.com/problems/count-the-number-of-substrings-with-dominant-ones)
 

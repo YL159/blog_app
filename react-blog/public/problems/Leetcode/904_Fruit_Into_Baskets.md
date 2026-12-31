@@ -1,10 +1,12 @@
 ---
-id: 904
+topic: Leetcode 904. Fruit Into Baskets
+created: 2025-04-17
+updated: 2025-04-17
 title: Fruit Into Baskets
 title_slug: fruit-into-baskets
+id: 904
 tags: ['Array', 'Hash Table', 'Sliding Window']
 difficulty: Medium
-created: 2025-04-17
 ---
 [Leetcode 904. Fruit Into Baskets](https://leetcode.com/problems/fruit-into-baskets)
 

@@ -1,10 +1,12 @@
 ---
-id: 146
+topic: Leetcode 146. LRU Cache
+created: 2024-10-20
+updated: 2026-09-06
 title: LRU Cache
 title_slug: lru-cache
+id: 146
 tags: ['Hash Table', 'Design', 'Linked List', 'Doubly-Linked List']
 difficulty: Medium
-created: 2024-10-20
 ---
 [Leetcode 146. LRU Cache](https://leetcode.com/problems/lru-cache)
 

@@ -1,10 +1,12 @@
 ---
-id: 3
+topic: Leetcode 3. Longest Substring Without Repeating Characters
+created: 2024-09-25
+updated: 2026-01-13
 title: Longest Substring Without Repeating Characters
 title_slug: longest-substring-without-repeating-characters
+id: 3
 tags: ['String', 'Hash Table', 'Sliding Window']
 difficulty: Medium
-created: 2024-09-25
 ---
 [Leetcode 3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters)
 

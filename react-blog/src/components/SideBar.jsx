@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Box, Drawer, Fab, Typography, Divider } from '@mui/material';
 import MenuIcon from '@mui/icons-material/Menu';
 import TreeItem from './TreeItem.jsx';
-import fileMap from "../data/fileMap.js"
+import fileMap from "../data/fileMap.json"
 
 
 export const drawerWidth = 280;

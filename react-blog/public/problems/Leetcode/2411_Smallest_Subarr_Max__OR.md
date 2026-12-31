@@ -1,10 +1,12 @@
 ---
-id: 2411
+topic: Leetcode 2411. Smallest Subarrays With Maximum Bitwise OR
+created: 2025-07-29
+updated: 2026-10-04
 title: Smallest Subarrays With Maximum Bitwise OR
 title_slug: smallest-subarrays-with-maximum-bitwise-or
+id: 2411
 tags: ['Array', 'Binary Search', 'Bit Manipulation', 'Sliding Window']
 difficulty: Medium
-created: 2025-07-29
 ---
 [Leetcode 2411. Smallest Subarrays With Maximum Bitwise OR](https://leetcode.com/problems/smallest-subarrays-with-maximum-bitwise-or)
 

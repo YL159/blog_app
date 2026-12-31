@@ -1,10 +1,12 @@
 ---
-id: 377
+topic: Leetcode 377. Combination Sum IV
+created: 2024-04-24
+updated: 2024-04-24
 title: Combination Sum IV
 title_slug: combination-sum-iv
+id: 377
 tags: ['Array', 'Dynamic Programming']
 difficulty: Medium
-created: 2024-04-24
 ---
 [Leetcode 377. Combination Sum IV](https://leetcode.com/problems/combination-sum-iv)
 

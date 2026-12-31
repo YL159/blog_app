@@ -1,10 +1,12 @@
 ---
-id: 1335
+topic: Leetcode 1335. Minimum Difficulty of a Job Schedule
+created: 2025-07-10
+updated: 2025-07-10
 title: Minimum Difficulty of a Job Schedule
 title_slug: minimum-difficulty-of-a-job-schedule
+id: 1335
 tags: ['Array', 'Dynamic Programming']
 difficulty: Hard
-created: 2025-07-10
 ---
 [Leetcode 1335. Minimum Difficulty of a Job Schedule](https://leetcode.com/problems/minimum-difficulty-of-a-job-schedule)
 

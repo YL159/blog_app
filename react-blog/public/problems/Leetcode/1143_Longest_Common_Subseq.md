@@ -1,10 +1,12 @@
 ---
-id: 1143
+topic: Leetcode 1143. Longest Common Subsequence
+created: 2024-08-02
+updated: 2024-08-02
 title: Longest Common Subsequence
 title_slug: longest-common-subsequence
+id: 1143
 tags: ['String', 'Dynamic Programming']
 difficulty: Medium
-created: 2024-08-02
 ---
 [Leetcode 1143. Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence)
 

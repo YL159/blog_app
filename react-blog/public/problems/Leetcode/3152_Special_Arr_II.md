@@ -1,10 +1,12 @@
 ---
-id: 3152
+topic: Leetcode 3152. Special Array II
+created: 2024-12-08
+updated: 2024-12-08
 title: Special Array II
 title_slug: special-array-ii
+id: 3152
 tags: ['Array', 'Binary Search', 'Prefix Sum']
 difficulty: Medium
-created: 2024-12-08
 ---
 [Leetcode 3152. Special Array II](https://leetcode.com/problems/special-array-ii)
 

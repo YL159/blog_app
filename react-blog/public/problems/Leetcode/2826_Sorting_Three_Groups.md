@@ -1,10 +1,12 @@
 ---
-id: 2826
+topic: Leetcode 2826. Sorting Three Groups
+created: 2025-10-27
+updated: 2025-10-27
 title: Sorting Three Groups
 title_slug: sorting-three-groups
+id: 2826
 tags: ['Array', 'Dynamic Programming', 'Binary Search']
 difficulty: Medium
-created: 2025-10-27
 ---
 [Leetcode 2826. Sorting Three Groups](https://leetcode.com/problems/sorting-three-groups)
 

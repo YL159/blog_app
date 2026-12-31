@@ -1,10 +1,12 @@
 ---
-id: 990
+topic: Leetcode 990. Satisfiability of Equality Equations
+created: 2025-02-20
+updated: 2025-02-21
 title: Satisfiability of Equality Equations
 title_slug: satisfiability-of-equality-equations
+id: 990
 tags: ['Array', 'String', 'Graph Theory', 'Union-Find']
 difficulty: Medium
-created: 2025-02-20
 ---
 [Leetcode 990. Satisfiability of Equality Equations](https://leetcode.com/problems/satisfiability-of-equality-equations)
 

@@ -1,10 +1,12 @@
 ---
-id: 2477
+topic: Leetcode 2477. Minimum Fuel Cost to Report to the Capital
+created: 2024-07-04
+updated: 2024-07-04
 title: Minimum Fuel Cost to Report to the Capital
 title_slug: minimum-fuel-cost-to-report-to-the-capital
+id: 2477
 tags: ['Depth-First Search', 'Tree', 'Breadth-First Search', 'Graph Theory']
 difficulty: Medium
-created: 2024-07-04
 ---
 [Leetcode 2477. Minimum Fuel Cost to Report to the Capital](https://leetcode.com/problems/minimum-fuel-cost-to-report-to-the-capital)
 

@@ -1,10 +1,12 @@
 ---
-id: 2958
+topic: Leetcode 2958. Length of Longest Subarray With at Most K Frequency
+created: 2026-08-11
+updated: 2026-08-11
 title: Length of Longest Subarray With at Most K Frequency
 title_slug: length-of-longest-subarray-with-at-most-k-frequency
+id: 2958
 tags: ['Array', 'Hash Table', 'Sliding Window']
 difficulty: Medium
-created: 2026-08-11
 ---
 [Leetcode 2958. Length of Longest Subarray With at Most K Frequency](https://leetcode.com/problems/length-of-longest-subarray-with-at-most-k-frequency)
 
