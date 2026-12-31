@@ -26,22 +26,17 @@ export default function Article({ filePath, variant='regular', info=true }) {
   const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   const variantClass = variant === 'mono' ? 'main-mono' : 'main-regular';
 
-  // gray-matter parse attr into objects, save str -> obj parsing effort
-  const overwrite = (data, other) => {
-    for (const key of Object.keys(other)) data[key] = other[key];
-  }
-
   useEffect(() => {
     // Fetch the file from the public directory
     async function fetchMD() {
       try {
         const response = await fetch(base + mdfile);
         if (!response.ok) throw new Error(`${mdfile} file fetch error`);
-
+        
         const content = await response.text();
         const {data: mdData, content: mdContent } = matter(content);
-        const meta = pathMap[decodedPath] ?? {}
-        overwrite(meta, mdData);
+        // gray-matter parse attr into objects, save str -> obj parsing effort
+        const meta = {...pathMap[decodedPath], ...mdData}
         
         setMetaData(meta);
         setMDFileContent(mdContent);

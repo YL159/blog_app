@@ -15,8 +15,8 @@ function FileItem({ node, lvl }) {
   return (
     <ListItem disablePadding>
       <ListItemButton 
-        component={Link} 
-        to={node.path} 
+        component={Link}
+        to={node.path}
         className={`file-button ${isActive ? 'active' : ''}`}
         sx={buttonSx(lvl)}>
         <ListItemText className='file-txt' primary={getTitle(node)}/>
@@ -49,7 +49,10 @@ export default function TreeItem({ node, lvl = 0 }) {
         <Box sx={ needScroll ? { maxHeight: '50dvh', overflowY: 'auto'} : {}}>
           <List component="div" disablePadding>
             {node.children.map((child, idx) => (
-              <TreeItem key={child.folderName} node={child} lvl={lvl + 1}/>
+              <TreeItem 
+                key={child.folderName ?? child.title ?? idx}
+                node={child}
+                lvl={lvl + 1}/>
             ))}
           </List>
         </Box>

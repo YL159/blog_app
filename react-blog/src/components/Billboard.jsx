@@ -10,6 +10,11 @@ export default function Billboard({ section, latest }) {
     let parts = file.split('/').filter((x) => x)
     return parts.slice(1, -1).join('/')
   }
+
+  const date = (value) => {
+    if (value instanceof Date) return value.toLocalDateString()
+    return value.toString()
+  }
   
   // 2-col table template
   return (
@@ -32,7 +37,7 @@ export default function Billboard({ section, latest }) {
             </TableCell>
 
             <TableCell align="center" sx={{pl: 1, pr: 1, width: '7em'}}>
-              {item.updated ?? item.created}
+              {date(item.updated ?? item.created)}
             </TableCell>
           </TableRow>
         ))}
