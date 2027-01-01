@@ -34,6 +34,14 @@ export default function TreeItem({ node, lvl = 0 }) {
     return <FileItem node={node} lvl={lvl}/>
   };
 
+  // // Sort children sub-folders, assume no same level files & folders
+  // // except _*.md or .*/, yet fileMap would skip them
+  // const sortedChildre = useMemo(() => {
+  //   if (!node.children?.[0]?.folderName) return node.children
+  //   console.log(`sorting ${node.folderName} sub folders`);
+  //   return [...node.children].sort((a, b) => 
+  //     a.folderName.localeCompare(b.folderName, undefined, {sensitivity: 'base'}))
+  // }, [node.children])
   
   const toggleOpen = () => setIsOpen((prev) => !prev);
   const folderDisplay = `${isOpen ? '📂' : '📁'} ${getTitle(node)}`;
